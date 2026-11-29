@@ -2183,8 +2183,8 @@
       },
       "AE": {
         "brand": "Imodium",
-        "status": "RX",
-        "confidence": "medium",
+        "status": "OTC",
+        "confidence": "high",
         "note": null,
         "source": null,
         "verified": {
@@ -2196,7 +2196,8 @@
             "brand",
             "ingredient"
           ]
-        }
+        },
+        "reviewed": "2026-11-29"
       },
       "AU": {
         "brand": "Imodium",
@@ -2549,9 +2550,9 @@
       },
       "AE": {
         "brand": "Losec / Risek",
-        "status": "RX",
+        "status": "OTC",
         "confidence": "high",
-        "note": null,
+        "note": "Stronger strengths need a prescription.",
         "source": null,
         "verified": {
           "registry": "DoH Abu Dhabi drug list (UAE)",
@@ -2560,10 +2561,10 @@
           "checked": "2026-11-27",
           "checks": [
             "brand",
-            "ingredient",
-            "status"
+            "ingredient"
           ]
-        }
+        },
+        "reviewed": "2026-11-29"
       },
       "AU": {
         "brand": "Losec",
@@ -2909,7 +2910,7 @@
         "brand": "Sudogest",
         "status": "RX",
         "confidence": "high",
-        "note": "Plain pseudoephedrine needs a prescription.",
+        "note": "Sudafed isn’t sold here. Plain pseudoephedrine (Sudogest) needs a prescription. Some cold medicines that combine it with other ingredients are sold by the pharmacist.",
         "source": null,
         "verified": {
           "registry": "DoH Abu Dhabi drug list (UAE)",
@@ -22909,9 +22910,9 @@
       },
       "AE": {
         "brand": "Afrin / Nasivin",
-        "status": "RX",
+        "status": "OTC",
         "confidence": "high",
-        "note": null,
+        "note": "Stronger strengths need a prescription.",
         "source": null,
         "verified": {
           "registry": "DoH Abu Dhabi drug list (UAE)",
@@ -22920,10 +22921,10 @@
           "checked": "2026-11-27",
           "checks": [
             "brand",
-            "ingredient",
-            "status"
+            "ingredient"
           ]
-        }
+        },
+        "reviewed": "2026-11-29"
       },
       "AU": {
         "brand": "Drixine",
@@ -25735,9 +25736,9 @@
       },
       "AE": {
         "brand": "Sold generic",
-        "status": "RX",
+        "status": "OTC",
         "confidence": "high",
-        "note": null,
+        "note": "Stronger strengths need a prescription.",
         "source": null,
         "verified": {
           "registry": "DoH Abu Dhabi drug list (UAE)",
@@ -25745,10 +25746,10 @@
           "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
           "checked": "2026-11-27",
           "checks": [
-            "ingredient",
-            "status"
+            "ingredient"
           ]
-        }
+        },
+        "reviewed": "2026-11-29"
       },
       "AU": {
         "brand": "DermAid / Sigmacort",
@@ -26115,9 +26116,9 @@
       },
       "AE": {
         "brand": "Canesten",
-        "status": "RX",
+        "status": "OTC",
         "confidence": "high",
-        "note": null,
+        "note": "Stronger strengths need a prescription.",
         "source": null,
         "verified": {
           "registry": "DoH Abu Dhabi drug list (UAE)",
@@ -26126,10 +26127,10 @@
           "checked": "2026-11-27",
           "checks": [
             "brand",
-            "ingredient",
-            "status"
+            "ingredient"
           ]
-        }
+        },
+        "reviewed": "2026-11-29"
       },
       "AU": {
         "brand": "Canesten",

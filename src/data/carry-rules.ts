@@ -36,7 +36,30 @@ const jpPsychotropic = (limit: string): Rule => ({
   maxSupply: `One month, and up to ${limit} in total without a certificate`,
   documents: `A doctor’s certificate if you carry more than ${limit}`,
 });
+const AE_PERMIT = 'https://www.ede.gov.ae/en/w/issue-of-permit-to-import-medicines-for-personal-use';
+const AE_LISTED: Rule = {
+  text: 'Controlled here. Bring no more than you need for your stay, up to three months. Carry your prescription and a medical report. You can also apply ahead for a free permit from the Emirates Drug Establishment (EDE), which takes about one working day.',
+  source: AE_PERMIT,
+  permit: 'Optional, from the Emirates Drug Establishment (EDE)',
+  maxSupply: 'Your stay, up to three months',
+  documents: 'Your prescription (issued in the last 3 months) and a medical report (issued in the last year)',
+};
+// Semi-controlled medicines are dispensed under extra rules in UAE pharmacies but aren't on the EDE list for travelers.
+const AE_SEMI: Rule = {
+  text: 'Semi-controlled here, which limits how pharmacies dispense it. It isn’t on the list of medicines travelers need approval for, so carry your prescription and bring no more than three months’ supply.',
+  source: AE_PERMIT,
+  permit: false,
+  maxSupply: 'Up to three months',
+  documents: 'Your prescription',
+};
 export const CONTROLLED_RULE: Partial<Record<CountryCode, Rule & { byDrug?: Record<string, Rule> }>> = {
+  AE: {
+    ...AE_LISTED,
+    byDrug: {
+      pseudoephedrine: AE_LISTED,
+      ...Object.fromEntries(['sertraline', 'escitalopram', 'fluoxetine', 'duloxetine', 'bupropion', 'trazodone', 'dextromethorphan'].map((id) => [id, AE_SEMI])),
+    },
+  },
   DE: {
     text: 'Controlled here. Officially, you need a doctor’s certificate giving the dose, the active substance and the length of your trip, endorsed by your home health authority, for trips of up to 30 days. At the least, carry it in its original labeled container with your prescription.',
     source: 'https://www.bfarm.de/EN/Federal-Opium-Agency/Narcotic-drugs/Travelling-with-narcotic-drugs/_node.html',
