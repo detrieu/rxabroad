@@ -14,11 +14,16 @@ import SG from 'country-flag-icons/react/3x2/SG';
 import TR from 'country-flag-icons/react/3x2/TR';
 import US from 'country-flag-icons/react/3x2/US';
 import VN from 'country-flag-icons/react/3x2/VN';
+import NL from 'country-flag-icons/react/3x2/NL';
+import IE from 'country-flag-icons/react/3x2/IE';
+import AU from 'country-flag-icons/react/3x2/AU';
+import KR from 'country-flag-icons/react/3x2/KR';
+import AE from 'country-flag-icons/react/3x2/AE';
 import { cn } from '@/lib/utils';
 import type { CountryCode } from '@/data';
 
 // SVG flags (emoji flags don't render on Windows). Imported one by one to keep the bundle small.
-const FLAGS = { CA, DE, ES, ET, FR, GB, IN, IT, JP, MA, MX, PT, SG, TR, US, VN } satisfies Record<CountryCode, unknown>;
+const FLAGS = { AE, AU, CA, DE, ES, ET, FR, GB, IE, IN, IT, JP, KR, MA, MX, NL, PT, SG, TR, US, VN } satisfies Record<CountryCode, unknown>;
 
 export function Flag({ code, className, title }: { code: CountryCode; className?: string; title?: string }) {
   const Svg = FLAGS[code];

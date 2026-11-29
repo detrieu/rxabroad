@@ -83,5 +83,30 @@ export const COUNTRIES = [
     "code": "ES",
     "name": "Spain",
     "slug": "spain"
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "slug": "netherlands"
+  },
+  {
+    "code": "IE",
+    "name": "Ireland",
+    "slug": "ireland"
+  },
+  {
+    "code": "AU",
+    "name": "Australia",
+    "slug": "australia"
+  },
+  {
+    "code": "KR",
+    "name": "South Korea",
+    "slug": "south-korea"
+  },
+  {
+    "code": "AE",
+    "name": "United Arab Emirates",
+    "slug": "united-arab-emirates"
   }
 ] as const satisfies readonly Country[];

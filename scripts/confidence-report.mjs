@@ -18,7 +18,7 @@ const DRUGS = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/drugs.json'),
 const COUNTRY_NAMES = {
   US: 'United States', GB: 'United Kingdom', CA: 'Canada', DE: 'Germany', FR: 'France', MX: 'Mexico',
   IN: 'India', ET: 'Ethiopia', JP: 'Japan', VN: 'Vietnam', SG: 'Singapore', MA: 'Morocco', PT: 'Portugal', TR: 'Türkiye',
-  IT: 'Italy', ES: 'Spain',
+  IT: 'Italy', ES: 'Spain', NL: 'Netherlands', IE: 'Ireland', AU: 'Australia', KR: 'South Korea', AE: 'United Arab Emirates',
 };
 
 export const TIER_1 = [

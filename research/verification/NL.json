@@ -1,0 +1,5771 @@
+{
+  "country": "NL",
+  "registry": "CBG Medicines Information Bank (Netherlands)",
+  "registryVersion": "19592 registered products",
+  "checked": "2026-11-27",
+  "summary": {
+    "entries": 82,
+    "brandEntries": 60,
+    "brandEntriesConfirmed": 60,
+    "brandNames": 81,
+    "brandNamesConfirmed": 81,
+    "verified": 80,
+    "verifiedAbsent": 4,
+    "statusAgree": 69,
+    "statusDiffer": 2,
+    "statusNotComparable": 11,
+    "confidenceRaised": 74,
+    "flagged": 4
+  },
+  "entries": [
+    {
+      "id": "paracetamol",
+      "generic": "Paracetamol",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "127861=22876",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg127861",
+        "registeredProducts": 219,
+        "searched": "N02BE01"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK SEMICOLON UITSLUITEND": 185,
+            "UITSLUITEND APOTHEEK": 15,
+            "UITSLUITEND RECEPT": 16,
+            "UITSLUITEND APOTHEEK OF DROGIST": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "127861=22876",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg127861",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ibuprofen",
+      "generic": "Ibuprofen",
+      "brand": "Nurofen / Advil",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Nurofen",
+          "id": "104647",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg104647",
+          "confirmed": true,
+          "note": null,
+          "matched": "Nurofen voor Kinderen Sinaasappel suspensie, suspensie 200mg/5ml",
+          "products": [
+            {
+              "licence": "104647",
+              "product": "Nurofen voor Kinderen Sinaasappel suspensie, suspensie 200mg/5ml",
+              "legal": "OTC"
+            },
+            {
+              "licence": "33132",
+              "product": "Nurofen voor Kinderen Zetpil-60, zetpillen 60 mg",
+              "legal": "OTC"
+            },
+            {
+              "licence": "133051//104637",
+              "product": "Nurofen voor Kinderen Aardbei suspensie, suspensie 200 mg/5ml",
+              "legal": "OTC"
+            },
+            {
+              "licence": "104637",
+              "product": "Nurofen voor Kinderen Aardbei suspensie, suspensie 200mg/5ml",
+              "legal": "OTC"
+            },
+            {
+              "licence": "128689",
+              "product": "Nurofen Retard 300 mg tabletten met verlengde afgifte",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "135215",
+              "product": "Nurofen Fastine Zavance 200 mg zachte capsules",
+              "legal": "OTC"
+            }
+          ]
+        },
+        {
+          "name": "Advil",
+          "id": "25940",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg25940",
+          "confirmed": true,
+          "note": null,
+          "matched": "Advil Reliva Forte Oval-Tabs, filmomhulde tabletten 400 mg",
+          "products": [
+            {
+              "licence": "25940",
+              "product": "Advil Reliva Forte Oval-Tabs, filmomhulde tabletten 400 mg",
+              "legal": "OTC"
+            },
+            {
+              "licence": "28320",
+              "product": "Advil Reliva Forte Liquid Caps, zachte capsules 400 mg",
+              "legal": "OTC"
+            },
+            {
+              "licence": "25572",
+              "product": "Advil Reliva Liquid-Caps, zachte capsules 200 mg",
+              "legal": "OTC"
+            },
+            {
+              "licence": "12471",
+              "product": "Advil, dragees 200 mg",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "28755=23761",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg28755",
+        "registeredProducts": 172,
+        "searched": "M01AE01"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 6,
+            "UITSLUITEND APOTHEEK SEMICOLON UITSLUITEND": 18,
+            "UITSLUITEND APOTHEEK": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "104647",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg104647",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "loratadine",
+      "generic": "Loratadine",
+      "brand": "Claritine (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Claritine",
+          "id": "13388",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg13388",
+          "confirmed": true,
+          "note": null,
+          "matched": "Claritine, tabletten 10 mg",
+          "products": [
+            {
+              "licence": "13388",
+              "product": "Claritine, tabletten 10 mg",
+              "legal": "OTC"
+            },
+            {
+              "licence": "13492",
+              "product": "Claritine, stroop 1 mg/ml",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "30120",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg30120",
+        "registeredProducts": 22,
+        "searched": "R06AX13"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "13388",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg13388",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "cetirizine",
+      "generic": "Cetirizine",
+      "brand": "Zyrtec (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zyrtec",
+          "id": "133995//13010",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg133995",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zyrtec 10 mg, filmomhulde tabletten",
+          "products": [
+            {
+              "licence": "133995//13010",
+              "product": "Zyrtec 10 mg, filmomhulde tabletten",
+              "legal": "OTC"
+            },
+            {
+              "licence": "129578//14635",
+              "product": "Zyrtec 1 mg/ml drank",
+              "legal": "OTC"
+            },
+            {
+              "licence": "13010",
+              "product": "Zyrtec 10 mg filmomhulde tabletten",
+              "legal": "OTC"
+            },
+            {
+              "licence": "134024//13010",
+              "product": "Zyrtec 10 mg, filmomhulde tabletten",
+              "legal": "OTC"
+            },
+            {
+              "licence": "120211//14635",
+              "product": "Zyrtec 1 mg/ml drank",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "133070=111430",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg133070",
+        "registeredProducts": 26,
+        "searched": "R06AE07"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "133995//13010",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg133995",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "diphenhydramine",
+      "generic": "Diphenhydramine",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://www.geneesmiddeleninformatiebank.nl/",
+        "registeredProducts": 0,
+        "searched": "DIPHENHYDRAM, DIFENHYDRAMINE"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "DIPHENHYDRAM, DIFENHYDRAMINE",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "loperamide",
+      "generic": "Loperamide",
+      "brand": "Imodium (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Imodium",
+          "id": "33724",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg33724",
+          "confirmed": true,
+          "note": null,
+          "matched": "Imodium Instant smelttablet 2 mg orodispergeerbare tabletten",
+          "products": [
+            {
+              "licence": "33724",
+              "product": "Imodium Instant smelttablet 2 mg orodispergeerbare tabletten",
+              "legal": "OTC"
+            },
+            {
+              "licence": "06945",
+              "product": "Imodium 2 mg harde capsules",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "121134",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg121134",
+        "registeredProducts": 29,
+        "searched": "A07DA03"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "ALGEMENE VERKOOP CONFORM VOORWAARDEN": 1,
+            "UITSLUITEND APOTHEEK OF DROGIST": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "33724",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg33724",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "omeprazole",
+      "generic": "Omeprazole",
+      "brand": "Losec (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Losec",
+          "id": "21684",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg21684",
+          "confirmed": true,
+          "note": null,
+          "matched": "Losec MUPS 20 mg, maagsapresistente tabletten",
+          "products": [
+            {
+              "licence": "21684",
+              "product": "Losec MUPS 20 mg, maagsapresistente tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "129270//21684",
+              "product": "Losec MUPS 20 mg, maagsapresistente tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "25213",
+              "product": "Losecosan 20 mg, maagsapresistente tablet",
+              "legal": "OTC"
+            },
+            {
+              "licence": "21685",
+              "product": "Losec MUPS 40 mg, maagsapresistente tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "25212",
+              "product": "Losecosan 10 mg, maagsapresistente tablet",
+              "legal": "OTC"
+            },
+            {
+              "licence": "129014//21684",
+              "product": "Losec MUPS 20 mg, maagsapresistente tabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "104961",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg104961",
+        "registeredProducts": 83,
+        "searched": "A02BC01"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 10,
+            "UITSLUITEND APOTHEEK OF DROGIST": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "21684",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg21684",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "pseudoephedrine",
+      "generic": "Pseudoephedrine",
+      "brand": "Aerinaze (with desloratadine)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Aerinaze",
+          "id": "EU/1/07/399",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp73401",
+          "confirmed": true,
+          "note": null,
+          "matched": "Aerinaze 2,5 mg/120 mg, tabletten met gereguleerde afgifte",
+          "products": [
+            {
+              "licence": "EU/1/07/399",
+              "product": "Aerinaze 2,5 mg/120 mg, tabletten met gereguleerde afgifte",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/07/399",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp73401",
+        "registeredProducts": 1,
+        "searched": "PSEUDOEPHEDR, PSEUDO EFEDRINE, PSEUDOEFEDRINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/07/399",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp73401",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "melatonin",
+      "generic": "Melatonin",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "124634",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg124634",
+        "registeredProducts": 38,
+        "searched": "N05CH01"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 30,
+            "UITSLUITEND RECEPT": 8
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "124634",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg124634",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "dimenhydrinate",
+      "generic": "Dimenhydrinate",
+      "brand": "Arlevert (with cinnarizine)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Arlevert",
+          "id": "34875",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg34875",
+          "confirmed": true,
+          "note": null,
+          "matched": "Arlevert 20 mg/40 mg tabletten",
+          "products": [
+            {
+              "licence": "34875",
+              "product": "Arlevert 20 mg/40 mg tabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "34875",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg34875",
+        "registeredProducts": 1,
+        "searched": "DIMENHYDRINA"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "34875",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg34875",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amoxicillin",
+      "generic": "Amoxicillin",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "117002",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg117002",
+        "registeredProducts": 38,
+        "searched": "J01CA04"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 37
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "117002",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg117002",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "metformin",
+      "generic": "Metformin",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "103638",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg103638",
+        "registeredProducts": 32,
+        "searched": "A10BA02"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 32
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "103638",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg103638",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "sertraline",
+      "generic": "Sertraline",
+      "brand": "Zoloft (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zoloft",
+          "id": "105254",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg105254",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zoloft 25, filmomhulde tabletten 25 mg",
+          "products": [
+            {
+              "licence": "105254",
+              "product": "Zoloft 25, filmomhulde tabletten 25 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "16292",
+              "product": "Zoloft 50, filmomhulde tabletten 50 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "120697//24641",
+              "product": "Zoloft 20 mg/ml, concentraat voor oplossing voor oraal gebruik",
+              "legal": "RX"
+            },
+            {
+              "licence": "136541//24641",
+              "product": "Zoloft 20 mg/ml, concentraat voor oplossing voor oraal gebruik",
+              "legal": "RX"
+            },
+            {
+              "licence": "105255",
+              "product": "Zoloft 100, filmomhulde tabletten 100 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "24641",
+              "product": "Zoloft 20 mg/ml, concentraat voor oplossing voor oraal gebruik",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "105254",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg105254",
+        "registeredProducts": 33,
+        "searched": "N06AB06"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "105254",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg105254",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "albuterol",
+      "generic": "Salbutamol",
+      "brand": "Ventolin / Airomir",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ventolin",
+          "id": "06676",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg06676",
+          "confirmed": true,
+          "note": null,
+          "matched": "Ventolin 5 mg/ml verneveloplossing",
+          "products": [
+            {
+              "licence": "06676",
+              "product": "Ventolin 5 mg/ml verneveloplossing",
+              "legal": "RX"
+            },
+            {
+              "licence": "12587",
+              "product": "Ventolin 2,5 Nebules,verneveloplossing 1 mg/ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "14590",
+              "product": "Ventolin 5,0 Nebules, verneveloplossing 2 mg/ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "21440",
+              "product": "Ventolin 100 Inhalator CFK-vrij, aerosol, suspensie 100 microgram/dosis",
+              "legal": "RX"
+            },
+            {
+              "licence": "19496",
+              "product": "Ventolin Diskus 200 microgram/dosis, inhalatiepoeder, voorverdeeld",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Airomir",
+          "id": "22393",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg22393",
+          "confirmed": true,
+          "note": null,
+          "matched": "Airomir Autohaler, aerosol 100 microgram/dosis",
+          "products": [
+            {
+              "licence": "22393",
+              "product": "Airomir Autohaler, aerosol 100 microgram/dosis",
+              "legal": "RX"
+            },
+            {
+              "licence": "18353",
+              "product": "Airomir inhalator, aerosol 100 microgram/dosis",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "134891",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg134891",
+        "registeredProducts": 21,
+        "searched": "R03AC02"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 7
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "06676",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg06676",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "atorvastatin",
+      "generic": "Atorvastatin",
+      "brand": "Lipitor (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lipitor",
+          "id": "107608",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg107608",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lipitor 20 mg, kauwtabletten",
+          "products": [
+            {
+              "licence": "107608",
+              "product": "Lipitor 20 mg, kauwtabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "21081",
+              "product": "Lipitor 10, filmomhulde tabletten 10 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "21083",
+              "product": "Lipitor 40, filmomhulde tabletten 40 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "107610",
+              "product": "Lipitor 40 mg, kauwtabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "27148",
+              "product": "Lipitor 80, filmomhulde tabletten 80 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "107607",
+              "product": "Lipitor 10 mg, kauwtabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "104254",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg104254",
+        "registeredProducts": 86,
+        "searched": "C10AA05"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 8
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "107608",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg107608",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "levothyroxine",
+      "generic": "Levothyroxine",
+      "brand": "Euthyrox / Thyrax Duotab",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Euthyrox",
+          "id": "135805//11345",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg135805",
+          "confirmed": true,
+          "note": null,
+          "matched": "Euthyrox 150 microgram, tabletten",
+          "products": [
+            {
+              "licence": "135805//11345",
+              "product": "Euthyrox 150 microgram, tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "11345",
+              "product": "Euthyrox 150 microgram, tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "135811//26174",
+              "product": "Euthyrox 200 microgram, tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "101393",
+              "product": "Euthyrox 112 microgram, tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "101394",
+              "product": "Euthyrox 137 microgram, tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "26174",
+              "product": "Euthyrox 200 microgram, tabletten",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Thyrax Duotab",
+          "id": "09334",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg09334",
+          "confirmed": true,
+          "note": null,
+          "matched": "Thyrax Duotab 0,025 mg, tabletten",
+          "products": [
+            {
+              "licence": "09334",
+              "product": "Thyrax Duotab 0,025 mg, tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "08389",
+              "product": "Thyrax Duotab 0,100 mg, tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "13683",
+              "product": "Thyrax Duotab 0,150 mg, tabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "135805//11345",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg135805",
+        "registeredProducts": 107,
+        "searched": "H03AA01"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 17
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "135805//11345",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg135805",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "lisinopril",
+      "generic": "Lisinopril",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "133947",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg133947",
+        "registeredProducts": 28,
+        "searched": "C09AA03"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 28
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "133947",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg133947",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amlodipine",
+      "generic": "Amlodipine",
+      "brand": "Norvasc (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Norvasc",
+          "id": "13349",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg13349",
+          "confirmed": true,
+          "note": null,
+          "matched": "Norvasc 10, tabletten 10 mg",
+          "products": [
+            {
+              "licence": "13349",
+              "product": "Norvasc 10, tabletten 10 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "13348",
+              "product": "Norvasc 5, tabletten 5 mg",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "13349",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg13349",
+        "registeredProducts": 41,
+        "searched": "C08CA01"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "13349",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg13349",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "metoprolol",
+      "generic": "Metoprolol",
+      "brand": "Selokeen (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Selokeen",
+          "id": "112532//12149",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg112532",
+          "confirmed": true,
+          "note": null,
+          "matched": "Selokeen ZOC 100, tabletten met gereguleerde afgifte 95 mg",
+          "products": [
+            {
+              "licence": "112532//12149",
+              "product": "Selokeen ZOC 100, tabletten met gereguleerde afgifte 95 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "114885//13197",
+              "product": "Selokeen ZOC 50, tabletten met gereguleerde afgifte 47,5 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "13197",
+              "product": "Selokeen ZOC 50, tabletten met gereguleerde afgifte 47,5 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "25209",
+              "product": "Selokeen ZOC 25, tabletten met gereguleerde afgifte 23,75 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "12149",
+              "product": "Selokeen ZOC 100, tabletten met gereguleerde afgifte 95 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "08700",
+              "product": "Selokeen I.V., oplossing voor injectie 1 mg/ml",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "100448",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg100448",
+        "registeredProducts": 30,
+        "searched": "C07AB02"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 7
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "112532//12149",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg112532",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "losartan",
+      "generic": "Losartan",
+      "brand": "Cozaar (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Cozaar",
+          "id": "101836",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg101836",
+          "confirmed": true,
+          "note": null,
+          "matched": "Cozaar 12,5 mg, filmomhulde tabletten",
+          "products": [
+            {
+              "licence": "101836",
+              "product": "Cozaar 12,5 mg, filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "26791",
+              "product": "Cozaar 100 mg, filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "17617",
+              "product": "Cozaar 50 mg, filmomhulde tabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "103651",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg103651",
+        "registeredProducts": 38,
+        "searched": "C09CA01"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "101836",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg101836",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "gabapentin",
+      "generic": "Gabapentin",
+      "brand": "Neurontin (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Neurontin",
+          "id": "25247",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg25247",
+          "confirmed": true,
+          "note": null,
+          "matched": "Neurontin 600, filmomhulde tabletten 600 mg",
+          "products": [
+            {
+              "licence": "25247",
+              "product": "Neurontin 600, filmomhulde tabletten 600 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "22481",
+              "product": "Neurontin 100, harde capsules 100 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "22482",
+              "product": "Neurontin 300, harde capsules 300 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "22483",
+              "product": "Neurontin 400, harde capsules 400 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "25248",
+              "product": "Neurontin 800, filmomhulde tabletten 800 mg",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "100396",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg100396",
+        "registeredProducts": 44,
+        "searched": "N02BF01"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "25247",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg25247",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "rosuvastatin",
+      "generic": "Rosuvastatin",
+      "brand": "Crestor (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Crestor",
+          "id": "26874",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg26874",
+          "confirmed": true,
+          "note": null,
+          "matched": "Crestor 40, filmomhulde tabletten 40 mg",
+          "products": [
+            {
+              "licence": "26874",
+              "product": "Crestor 40, filmomhulde tabletten 40 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "26872",
+              "product": "Crestor 10, filmomhulde tabletten 10 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "111388//26874",
+              "product": "Crestor 40, filmomhulde tabletten 40 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "31036//26874",
+              "product": "Crestor 40, filmomhulde tabletten 40 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "125070//30823",
+              "product": "Crestor 5, filmomhulde tabletten 5 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "31034//26872",
+              "product": "Crestor 10, filmomhulde tabletten 10 mg",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "115414",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg115414",
+        "registeredProducts": 97,
+        "searched": "C10AA07"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "26874",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg26874",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "pantoprazole",
+      "generic": "Pantoprazole",
+      "brand": "Pantozol (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Pantozol",
+          "id": "18300",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg18300",
+          "confirmed": true,
+          "note": null,
+          "matched": "Pantozol 40, maagsapresistente tabletten 40 mg",
+          "products": [
+            {
+              "licence": "18300",
+              "product": "Pantozol 40, maagsapresistente tabletten 40 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/09/517",
+              "product": "Pantozol Control 20 mg maagsapresistente tabletten",
+              "legal": "OTC"
+            },
+            {
+              "licence": "23513",
+              "product": "Pantozol 20, maagsapresistente tabletten 20 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "22084",
+              "product": "Pantozol i.v., poeder voor oplossing voor injectie 40 mg",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "130352=105945",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg130352",
+        "registeredProducts": 49,
+        "searched": "A02BC02"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 3,
+            "UITSLUITEND APOTHEEK OF DROGIST": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "18300",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg18300",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "escitalopram",
+      "generic": "Escitalopram",
+      "brand": "Lexapro (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lexapro",
+          "id": "125039//35339",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg125039",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lexapro 20 mg/ml druppels voor oraal gebruik, oplossing",
+          "products": [
+            {
+              "licence": "125039//35339",
+              "product": "Lexapro 20 mg/ml druppels voor oraal gebruik, oplossing",
+              "legal": "RX"
+            },
+            {
+              "licence": "30494",
+              "product": "Lexapro 5 mg, filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "30495",
+              "product": "Lexapro 10 mg, filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "30497",
+              "product": "Lexapro 20 mg, filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "30496",
+              "product": "Lexapro 15 mg, filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "35339",
+              "product": "Lexapro 20 mg/ml druppels voor oraal gebruik, oplossing",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "111201",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg111201",
+        "registeredProducts": 38,
+        "searched": "N06AB10"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "125039//35339",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg125039",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amphetamine",
+      "generic": "Amphetamine / Dextroamphetamine",
+      "brand": "Tentin (dexamfetamine) / Elvanse (lisdexamfetamine)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tentin",
+          "id": "126116",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg126116",
+          "confirmed": true,
+          "note": null,
+          "matched": "Tentin 20 mg tabletten",
+          "products": [
+            {
+              "licence": "126116",
+              "product": "Tentin 20 mg tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "124800",
+              "product": "Tentin 5 mg tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "126113",
+              "product": "Tentin 10 mg tabletten",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Elvanse",
+          "id": "134887//124497",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg134887",
+          "confirmed": true,
+          "note": null,
+          "matched": "Elvanse 70 mg, harde capsules",
+          "products": [
+            {
+              "licence": "134887//124497",
+              "product": "Elvanse 70 mg, harde capsules",
+              "legal": "RX"
+            },
+            {
+              "licence": "129244//124489",
+              "product": "Elvanse 30 mg, harde capsules",
+              "legal": "RX"
+            },
+            {
+              "licence": "132467//124489",
+              "product": "Elvanse 30 mg, harde capsules",
+              "legal": "RX"
+            },
+            {
+              "licence": "124499",
+              "product": "Elvanse 40 mg, harde capsules",
+              "legal": "RX"
+            },
+            {
+              "licence": "132474//124496",
+              "product": "Elvanse 50 mg, harde capsules",
+              "legal": "RX"
+            },
+            {
+              "licence": "134886//124500",
+              "product": "Elvanse 60 mg, harde capsules",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "134887//124497",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg134887",
+        "registeredProducts": 74,
+        "searched": "AMPHETAMINE, AMFETAMINE, DEXAMFETAMINE, DEXTROAMPHETAMINE, DEXAMFETAMINE, LISDEXAMFETAMINE"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "RX",
+        "result": "na",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 17
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "126116",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg126116",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrochlorothiazide",
+      "generic": "Hydrochlorothiazide",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "112549",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg112549",
+        "registeredProducts": 12,
+        "searched": "C03AA03"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 12
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "112549",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg112549",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bupropion",
+      "generic": "Bupropion",
+      "brand": "Wellbutrin / Zyban",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Wellbutrin",
+          "id": "135181//33668",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg135181",
+          "confirmed": true,
+          "note": null,
+          "matched": "Wellbutrin XR 150 mg tabletten met gereguleerde afgifte",
+          "products": [
+            {
+              "licence": "135181//33668",
+              "product": "Wellbutrin XR 150 mg tabletten met gereguleerde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "33668",
+              "product": "Wellbutrin XR 150 mg, tabletten met gereguleerde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "33669",
+              "product": "Wellbutrin XR 300 mg, tabletten met gereguleerde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "129673//33668",
+              "product": "Wellbutrin XR 150 mg, tabletten met gereguleerde afgifte",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Zyban",
+          "id": "136402//24160",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg136402",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zyban, tabletten met verlengde afgifte 150 mg",
+          "products": [
+            {
+              "licence": "136402//24160",
+              "product": "Zyban, tabletten met verlengde afgifte 150 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "24160",
+              "product": "Zyban, tabletten met verlengde afgifte 150 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "134914//24160",
+              "product": "Zyban, tabletten met verlengde afgifte 150 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "135612//24160",
+              "product": "Zyban, tabletten met verlengde afgifte 150 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "129949//24160",
+              "product": "Zyban, tabletten met verlengde afgifte 150 mg",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "136402//24160",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg136402",
+        "registeredProducts": 25,
+        "searched": "N06AX12"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "135181//33668",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg135181",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fluoxetine",
+      "generic": "Fluoxetine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "24609",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg24609",
+        "registeredProducts": 9,
+        "searched": "N06AB03"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "24609",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg24609",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "semaglutide",
+      "generic": "Semaglutide",
+      "brand": "Ozempic / Wegovy",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ozempic",
+          "id": "EU/1/17/1251",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp127832",
+          "confirmed": true,
+          "note": null,
+          "matched": "Ozempic 2 mg, oplossing voor injectie in een voorgevulde pen",
+          "products": [
+            {
+              "licence": "EU/1/17/1251",
+              "product": "Ozempic 2 mg, oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/17/1251",
+              "product": "Ozempic 0,25 mg oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/17/1251",
+              "product": "Ozempic 0,5 mg oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/17/1251",
+              "product": "Ozempic 1 mg oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Wegovy",
+          "id": "EU/1/21/1608",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp135808",
+          "confirmed": true,
+          "note": null,
+          "matched": "Wegovy 4 mg tablet",
+          "products": [
+            {
+              "licence": "EU/1/21/1608",
+              "product": "Wegovy 4 mg tablet",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/21/1608",
+              "product": "Wegovy 25 mg tablet",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/21/1608",
+              "product": "Wegovy 2,4 mg FlexTouch oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/21/1608",
+              "product": "Wegovy 1,7 mg oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/21/1608",
+              "product": "Wegovy 1 mg FlexTouch oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/21/1608",
+              "product": "Wegovy 0,5 mg FlexTouch oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/21/1608",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp135808",
+        "registeredProducts": 32,
+        "searched": "A10BJ06"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 16
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/17/1251",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp127832",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "montelukast",
+      "generic": "Montelukast",
+      "brand": "Singulair (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Singulair",
+          "id": "104604",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg104604",
+          "confirmed": true,
+          "note": null,
+          "matched": "Singulair 4 mg granulaat",
+          "products": [
+            {
+              "licence": "104604",
+              "product": "Singulair 4 mg granulaat",
+              "legal": "RX"
+            },
+            {
+              "licence": "23164",
+              "product": "Singulair 10 mg filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "25800",
+              "product": "Singulair 4 mg kauwtabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "23165",
+              "product": "Singulair 5 mg kauwtabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "100911",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg100911",
+        "registeredProducts": 33,
+        "searched": "R03DC03"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "104604",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg104604",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "trazodone",
+      "generic": "Trazodone",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "125027",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg125027",
+        "registeredProducts": 10,
+        "searched": "N06AX05"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 10
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "125027",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg125027",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "simvastatin",
+      "generic": "Simvastatin",
+      "brand": "Zocor (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zocor",
+          "id": "126682//13193",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg126682",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zocor 10 mg filmomhulde tabletten",
+          "products": [
+            {
+              "licence": "126682//13193",
+              "product": "Zocor 10 mg filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "126681//13194",
+              "product": "Zocor 20 mg filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "13193",
+              "product": "Zocor 10 mg, filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "13195",
+              "product": "Zocor 40 mg, filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "126687//13195",
+              "product": "Zocor 40 mg filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "13194",
+              "product": "Zocor 20 mg, filmomhulde tabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "126682//13193",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg126682",
+        "registeredProducts": 33,
+        "searched": "C10AA01"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "126682//13193",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg126682",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "tamsulosin",
+      "generic": "Tamsulosin",
+      "brand": "Omnic (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Omnic",
+          "id": "30565",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg30565",
+          "confirmed": true,
+          "note": null,
+          "matched": "Omnic Ocas 0,4, tabletten met verlengde afgifte 0,4 mg",
+          "products": [
+            {
+              "licence": "30565",
+              "product": "Omnic Ocas 0,4, tabletten met verlengde afgifte 0,4 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "17931",
+              "product": "Omnic 0,4, capsules met gereguleerde afgifte 0,4 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "129432//30565",
+              "product": "Omnic Ocas 0,4, tabletten met verlengde afgifte 0,4 mg",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "130999",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg130999",
+        "registeredProducts": 28,
+        "searched": "G04CA02"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "30565",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg30565",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrocodone",
+      "generic": "Hydrocodone / Paracetamol combination",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://www.geneesmiddeleninformatiebank.nl/",
+        "registeredProducts": 0,
+        "searched": "HYDROCODONE"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "HYDROCODONE",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fluticasone",
+      "generic": "Fluticasone",
+      "brand": "Flixonase",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Flixonase",
+          "id": "14424",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg14424",
+          "confirmed": true,
+          "note": null,
+          "matched": "Flixonase 50 microgram per dosis, neusspray suspensie",
+          "products": [
+            {
+              "licence": "14424",
+              "product": "Flixonase 50 microgram per dosis, neusspray suspensie",
+              "legal": "RX"
+            },
+            {
+              "licence": "126706//14424",
+              "product": "Flixonase 50 microgram per dosis, neusspray suspensie",
+              "legal": "RX"
+            },
+            {
+              "licence": "115221",
+              "product": "Flixonase Haleon 50 microgram/dosis, neusspray suspensie",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "127253",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg127253",
+        "registeredProducts": 8,
+        "searched": "R01AD08"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "14424",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg14424",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "meloxicam",
+      "generic": "Meloxicam",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "100494",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg100494",
+        "registeredProducts": 4,
+        "searched": "M01AC06"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "100494",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg100494",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "apixaban",
+      "generic": "Apixaban",
+      "brand": "Eliquis",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Eliquis",
+          "id": "EU/1/11/691",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp132024",
+          "confirmed": true,
+          "note": null,
+          "matched": "Eliquis 1,5 mg omhuld granulaat in sachet",
+          "products": [
+            {
+              "licence": "EU/1/11/691",
+              "product": "Eliquis 1,5 mg omhuld granulaat in sachet",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/11/691",
+              "product": "Eliquis 2 mg omhuld granulaat in sachet",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/11/691",
+              "product": "Eliquis 0,15 mg granulaat in capsules die moeten worden geopend",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/11/691",
+              "product": "Eliquis 0,5 mg omhuld granulaat in sachet",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/11/691",
+              "product": "Eliquis 2,5 mg filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/11/691",
+              "product": "Eliquis 5 mg filmomhulde tabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "125128",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg125128",
+        "registeredProducts": 78,
+        "searched": "B01AF02"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/11/691",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp132024",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "furosemide",
+      "generic": "Furosemide",
+      "brand": "Lasix (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lasix",
+          "id": "121093//15018",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg121093",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lasix 500 mg, tabletten",
+          "products": [
+            {
+              "licence": "121093//15018",
+              "product": "Lasix 500 mg, tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "135883//15018",
+              "product": "Lasix 500 mg, tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "15018",
+              "product": "Lasix 500, tabletten 500 mg",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "121093//15018",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg121093",
+        "registeredProducts": 33,
+        "searched": "C03CA01"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "121093//15018",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg121093",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-glargine",
+      "generic": "Insulin Glargine",
+      "brand": "Lantus / Abasaglar",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lantus",
+          "id": "EU/1/00/134",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp71062",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lantus 100 eenheden/ml oplossing voor injectie in een patroon",
+          "products": [
+            {
+              "licence": "EU/1/00/134",
+              "product": "Lantus 100 eenheden/ml oplossing voor injectie in een patroon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/00/134",
+              "product": "Lantus SoloStar 100 eenheden/ml oplossing voor injectie in voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/00/134",
+              "product": "Lantus 100 eenheden/ml oplossing voor injectie in een injectieflacon",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Abasaglar",
+          "id": "EU/1/14/944",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp113935",
+          "confirmed": true,
+          "note": null,
+          "matched": "ABASAGLAR 100 E/ml, oplossing voor injectie in een patroon",
+          "products": [
+            {
+              "licence": "EU/1/14/944",
+              "product": "ABASAGLAR 100 E/ml, oplossing voor injectie in een patroon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/14/944",
+              "product": "ABASAGLAR 100 E/ml, oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/18/1270",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp119836",
+        "registeredProducts": 8,
+        "searched": "A10AE04"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/00/134",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp71062",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-lispro",
+      "generic": "Insulin Lispro",
+      "brand": "Humalog / Liprolog",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Humalog",
+          "id": "EU/1/96/007",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp70094",
+          "confirmed": true,
+          "note": null,
+          "matched": "Humalog 100 E/ml, oplossing voor injectie in injectieflacon",
+          "products": [
+            {
+              "licence": "EU/1/96/007",
+              "product": "Humalog 100 E/ml, oplossing voor injectie in injectieflacon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/96/007",
+              "product": "Humalog 200 eenheden/ml KwikPen, oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/96/007",
+              "product": "Humalog 100 E/ml Junior KwikPen, oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/96/007",
+              "product": "Humalog KwikPen 100 E/ml, oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/96/007",
+              "product": "Humalog 100 E/ml, oplossing voor injectie in patronen",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Liprolog",
+          "id": "EU/1/01/195",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp122341",
+          "confirmed": true,
+          "note": null,
+          "matched": "Liprolog 100 E/ml Junior KwikPen, oplossing voor injectie in een voorgevulde pen",
+          "products": [
+            {
+              "licence": "EU/1/01/195",
+              "product": "Liprolog 100 E/ml Junior KwikPen, oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/01/195",
+              "product": "Liprolog 200 eenheden/ml KwikPen, oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/01/195",
+              "product": "Liprolog 100 E/ml, oplossing voor injectie in patronen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/01/195",
+              "product": "Liprolog 100 E/ml, oplossing voor injectie in injectieflacon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/01/195",
+              "product": "Liprolog 100 E/ml KwikPen, oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/01/195",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp122341",
+        "registeredProducts": 19,
+        "searched": "A10AB04"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 10
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/96/007",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp70094",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-aspart",
+      "generic": "Insulin Aspart",
+      "brand": "NovoRapid / Fiasp",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "NovoRapid",
+          "id": "EU/1/99/119",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp72901",
+          "confirmed": true,
+          "note": null,
+          "matched": "NovoRapid InnoLet 100 eenheden/ml oplossing voor injectie in voorgevulde pen",
+          "products": [
+            {
+              "licence": "EU/1/99/119",
+              "product": "NovoRapid InnoLet 100 eenheden/ml oplossing voor injectie in voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/99/119",
+              "product": "NovoRapid FlexTouch 100 eenheden/ml oplossing voor injectie in voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/99/119",
+              "product": "NovoRapid FlexPen 100 eenheden/ml oplossing voor injectie in voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/99/119",
+              "product": "NovoRapid Penfill 100 eenheden/ml oplossing voor injectie in patroon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/99/119",
+              "product": "NovoRapid PumpCart 100 eenheden/ml oplossing voor injectie in patroon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/99/119",
+              "product": "NovoRapid 100 eenheden/ml oplossing voor injectie in injectieflacon",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Fiasp",
+          "id": "EU/1/16/1160",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp118568",
+          "confirmed": true,
+          "note": null,
+          "matched": "Fiasp 100 eenheden/ml oplossing voor injectie in een voorgevulde pen",
+          "products": [
+            {
+              "licence": "EU/1/16/1160",
+              "product": "Fiasp 100 eenheden/ml oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/16/1160",
+              "product": "Fiasp 100 eenheden/ml oplossing voor injectie in een patroon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/16/1160",
+              "product": "Fiasp 100 eenheden/ml oplossing voor injectie in een injectieflacon",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/20/1506",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp125762",
+        "registeredProducts": 14,
+        "searched": "A10AB05"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/99/119",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp72901",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-regular",
+      "generic": "Insulin Human (Regular)",
+      "brand": "Actrapid / Humuline Regular / Insuman Rapid",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Actrapid",
+          "id": "EU/1/02/230",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp71535",
+          "confirmed": true,
+          "note": null,
+          "matched": "Actrapid 100 internationale eenheden/ml oplossing voor injectie in injectieflacon",
+          "products": [
+            {
+              "licence": "EU/1/02/230",
+              "product": "Actrapid 100 internationale eenheden/ml oplossing voor injectie in injectieflacon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/230",
+              "product": "Actrapid FlexPen 100 internationale eenheden/ml oplossing voor injectie in voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/230",
+              "product": "Actrapid 40 internationale eenheden/ml oplossing voor injectie in injectieflacon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/230",
+              "product": "Actrapid Penfill 100 internationale eenheden/ml oplossing voor injectie in patroon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/230",
+              "product": "Actrapid InnoLet 100 internationale eenheden/ml oplossing voor injectie in voorgevulde pen",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Humuline Regular",
+          "id": "135945//115445",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg135945",
+          "confirmed": true,
+          "note": null,
+          "matched": "Humuline Regular patroon, oplossing voor injectie 100 IE/ml, 3,0 ml",
+          "products": [
+            {
+              "licence": "135945//115445",
+              "product": "Humuline Regular patroon, oplossing voor injectie 100 IE/ml, 3,0 ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "115007//13040",
+              "product": "Humuline Regular patroon, oplossing voor injectie 100 IE/ml, 3,0 ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "115445",
+              "product": "Humuline Regular patroon, oplossing voor injectie 100 IE/ml, 3,0 ml",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Insuman Rapid",
+          "id": "EU/1/97/030",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp70318",
+          "confirmed": true,
+          "note": null,
+          "matched": "Insuman Rapid 40 IE/ml oplossing voor injectie in een injectieflacon",
+          "products": [
+            {
+              "licence": "EU/1/97/030",
+              "product": "Insuman Rapid 40 IE/ml oplossing voor injectie in een injectieflacon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/97/030",
+              "product": "Insuman Rapid SoloStar 100 IE/ml oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/97/030",
+              "product": "Insuman Rapid 100 IE/ml oplossing voor injectie in een injectieflacon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/97/030",
+              "product": "Insuman Rapid 100 IE/ml oplossing voor injectie in een patroon",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/97/030",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp70318",
+        "registeredProducts": 15,
+        "searched": "A10AB01"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 12
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/02/230",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp71535",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-nph",
+      "generic": "Insulin Isophane (NPH)",
+      "brand": "Insulatard / Humuline NPH / Protaphane",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Insulatard",
+          "id": "EU/1/02/233",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp71505",
+          "confirmed": true,
+          "note": null,
+          "matched": "Insulatard Penfill 100 internationale eenheden/ml suspensie voor injectie in patroon",
+          "products": [
+            {
+              "licence": "EU/1/02/233",
+              "product": "Insulatard Penfill 100 internationale eenheden/ml suspensie voor injectie in patroon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/233",
+              "product": "Insulatard 100 internationale eenheden/ml suspensie voor injectie in injectieflacon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/233",
+              "product": "Insulatard FlexPen 100 internationale eenheden/ml suspensie voor injectie in voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/233",
+              "product": "Insulatard 40 internationale eenheden/ml suspensie voor injectie in injectieflacon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/233",
+              "product": "Insulatard InnoLet 100 internationale eenheden/ml suspensie voor injectie in voorgevulde pen",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Humuline NPH",
+          "id": "131941//115444",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg131941",
+          "confirmed": true,
+          "note": null,
+          "matched": "Humuline NPH KwikPen, suspensie voor injectie 100 IE/ml, 3 ml",
+          "products": [
+            {
+              "licence": "131941//115444",
+              "product": "Humuline NPH KwikPen, suspensie voor injectie 100 IE/ml, 3 ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "115443",
+              "product": "Humuline NPH patroon, suspensie voor injectie 100 IE/ml, 3,0 ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "135894//115443",
+              "product": "Humuline NPH patroon, suspensie voor injectie 100 IE/ml, 3,0 ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "112641//14896",
+              "product": "Humuline NPH patroon, suspensie voor injectie 100 IE/ml, 3,0 ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "115444",
+              "product": "Humuline NPH KwikPen, suspensie voor injectie 100 IE/ml, 3 ml",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Protaphane",
+          "id": "EU/1/02/234",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp71514",
+          "confirmed": true,
+          "note": null,
+          "matched": "Protaphane Flexpen 100 internationale eenheden/ml suspensie voor injectie in voorgevulde pen",
+          "products": [
+            {
+              "licence": "EU/1/02/234",
+              "product": "Protaphane Flexpen 100 internationale eenheden/ml suspensie voor injectie in voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/234",
+              "product": "Protaphane InnoLet 100 internationale eenheden/ml suspensie voor injectie in voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/234",
+              "product": "Protaphane 100 internationale eenheden/ml suspensie voor injectie in injectieflacon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/234",
+              "product": "Protaphane Penfill 100 internationale eenheden/ml suspensie voor injectie in patroon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/234",
+              "product": "Protaphane 40 internationale eenheden/ml suspensie voor injectie in injectieflacon",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "131941//115444",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg131941",
+        "registeredProducts": 19,
+        "searched": "A10AC01"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 15
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/02/233",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp71505",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-detemir",
+      "generic": "Insulin Detemir",
+      "brand": "Levemir",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Levemir",
+          "id": "EU/1/04/278",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp71817",
+          "confirmed": true,
+          "note": null,
+          "matched": "Levemir Penfill 100 eenheden/ml oplossing voor injectie in een patroon",
+          "products": [
+            {
+              "licence": "EU/1/04/278",
+              "product": "Levemir Penfill 100 eenheden/ml oplossing voor injectie in een patroon",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/04/0278",
+              "product": "Levemir Flexpen 100 eenheden/ml oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/04/278",
+              "product": "Levemir FlexTouch 100 eenheden/ml oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/04/278",
+              "product": "Levemir InnoLet 100 eenheden/ml oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/04/278",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp71817",
+        "registeredProducts": 4,
+        "searched": "A10AE05"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/04/278",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp71817",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-degludec",
+      "generic": "Insulin Degludec",
+      "brand": "Tresiba",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tresiba",
+          "id": "EU/1/12/807",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp112715",
+          "confirmed": true,
+          "note": null,
+          "matched": "Tresiba 200 eenheden/ml oplossing voor injectie in voorgevulde pen",
+          "products": [
+            {
+              "licence": "EU/1/12/807",
+              "product": "Tresiba 200 eenheden/ml oplossing voor injectie in voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/12/807",
+              "product": "Tresiba 100 eenheden/ml oplossing voor injectie in voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/12/807",
+              "product": "Tresiba 100 eenheden/ml oplossing voor injectie in patroon",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/12/807",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp112715",
+        "registeredProducts": 3,
+        "searched": "A10AE06"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/12/807",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp112715",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "duloxetine",
+      "generic": "Duloxetine",
+      "brand": "Cymbalta (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Cymbalta",
+          "id": "EU/1/04/296",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp72130",
+          "confirmed": true,
+          "note": null,
+          "matched": "Cymbalta 30 mg, maagsapresistente capsule, hard",
+          "products": [
+            {
+              "licence": "EU/1/04/296",
+              "product": "Cymbalta 30 mg, maagsapresistente capsule, hard",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/04/296",
+              "product": "Cymbalta 60 mg, maagsapresistente capsules, hard",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "116063",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg116063",
+        "registeredProducts": 53,
+        "searched": "N06AX21"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/04/296",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp72130",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "famotidine",
+      "generic": "Famotidine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "25579",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg25579",
+        "registeredProducts": 22,
+        "searched": "A02BA03"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "RX",
+        "result": "differ",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 2,
+            "UITSLUITEND RECEPT": 20
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "25579",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg25579",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry MIXED, registry RX"
+      ]
+    },
+    {
+      "id": "empagliflozin",
+      "generic": "Empagliflozin",
+      "brand": "Jardiance",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Jardiance",
+          "id": "EU/1/14/930",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp114607",
+          "confirmed": true,
+          "note": null,
+          "matched": "Jardiance 10 mg filmomhulde tabletten",
+          "products": [
+            {
+              "licence": "EU/1/14/930",
+              "product": "Jardiance 10 mg filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/14/930",
+              "product": "Jardiance 25 mg filmomhulde tabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "133396",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg133396",
+        "registeredProducts": 18,
+        "searched": "A10BK03"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/14/930",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp114607",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "carvedilol",
+      "generic": "Carvedilol",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "28745",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg28745",
+        "registeredProducts": 16,
+        "searched": "C07AG02"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 16
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "28745",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg28745",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "tramadol",
+      "generic": "Tramadol",
+      "brand": "Tramal (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tramal",
+          "id": "15510",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg15510",
+          "confirmed": true,
+          "note": null,
+          "matched": "Tramal 100, injectievloeistof 100 mg/2 ml",
+          "products": [
+            {
+              "licence": "15510",
+              "product": "Tramal 100, injectievloeistof 100 mg/2 ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "15513",
+              "product": "Tramal, druppels voor oraal gebruik, oplossing 100 mg/ml",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "109064",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg109064",
+        "registeredProducts": 44,
+        "searched": "N02AX02"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "15510",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg15510",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "alprazolam",
+      "generic": "Alprazolam",
+      "brand": "Xanax (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Xanax",
+          "id": "19886",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg19886",
+          "confirmed": true,
+          "note": null,
+          "matched": "Xanax Retard 0,5, tabletten met gereguleerde afgifte 0,5 mg",
+          "products": [
+            {
+              "licence": "19886",
+              "product": "Xanax Retard 0,5, tabletten met gereguleerde afgifte 0,5 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "19887",
+              "product": "Xanax Retard 1, tabletten met gereguleerde afgifte 1 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "14410",
+              "product": "Xanax 0,5, tabletten 0,5 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "14409",
+              "product": "Xanax 0,25, tabletten 0,25 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "19888",
+              "product": "Xanax Retard 2, tabletten met gereguleerde afgifte 2 mg",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "117984",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg117984",
+        "registeredProducts": 23,
+        "searched": "N05BA12"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "RX",
+        "result": "na",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "19886",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg19886",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": []
+    },
+    {
+      "id": "prednisone",
+      "generic": "Prednisone",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "52249",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg52249",
+        "registeredProducts": 2,
+        "searched": "H02AB07"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "52249",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg52249",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "clopidogrel",
+      "generic": "Clopidogrel",
+      "brand": "Plavix (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Plavix",
+          "id": "EU/1/98/069",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp100988",
+          "confirmed": true,
+          "note": null,
+          "matched": "Plavix 300 mg filmomhulde tabletten",
+          "products": [
+            {
+              "licence": "EU/1/98/069",
+              "product": "Plavix 300 mg filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/98/069",
+              "product": "Plavix, filmomhulde tabletten 75 mg",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "129903",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg129903",
+        "registeredProducts": 26,
+        "searched": "B01AC04"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "EU/1/98/069",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/cp100988",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "aspirin",
+      "generic": "Acetylsalicylic acid (Aspirin)",
+      "brand": "Aspirine / Aspro",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Aspirine",
+          "id": "16362",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg16362",
+          "confirmed": true,
+          "note": null,
+          "matched": "Aspirine kauwtablet, kauwtabletten 500 mg",
+          "products": [
+            {
+              "licence": "16362",
+              "product": "Aspirine kauwtablet, kauwtabletten 500 mg",
+              "legal": "OTC"
+            },
+            {
+              "licence": "109714//16362",
+              "product": "Aspirine 500 mg, kauwtablet",
+              "legal": "OTC"
+            },
+            {
+              "licence": "113912//28834",
+              "product": "Aspirine Granulaat 500 mg",
+              "legal": "OTC"
+            },
+            {
+              "licence": "00613",
+              "product": "Aspirine 500 mg, tabletten 500 mg",
+              "legal": "OTC"
+            },
+            {
+              "licence": "01414",
+              "product": "Aspirine 100, tabletten 100 mg",
+              "legal": "OTC"
+            }
+          ]
+        },
+        {
+          "name": "Aspro",
+          "id": "08186",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg08186",
+          "confirmed": true,
+          "note": null,
+          "matched": "Aspro 500 Bruis, bruistabletten 500 mg",
+          "products": [
+            {
+              "licence": "08186",
+              "product": "Aspro 500 Bruis, bruistabletten 500 mg",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "16362",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg16362",
+        "registeredProducts": 12,
+        "searched": "N02BA01"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK SEMICOLON UITSLUITEND": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "16362",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg16362",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oxycodone",
+      "generic": "Oxycodone",
+      "brand": "OxyContin / OxyNorm",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "OxyContin",
+          "id": "27536",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg27536",
+          "confirmed": true,
+          "note": null,
+          "matched": "OxyContin Retard 5 mg, tabletten met verlengde afgifte",
+          "products": [
+            {
+              "licence": "27536",
+              "product": "OxyContin Retard 5 mg, tabletten met verlengde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "100825",
+              "product": "OxyContin Retard 160 mg, tabletten met verlengde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "22109",
+              "product": "OxyContin Retard 40 mg, tabletten met verlengde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "22107",
+              "product": "OxyContin Retard 10 mg, tabletten met verlengde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "22108",
+              "product": "OxyContin Retard 20 mg, tabletten met verlengde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "22110",
+              "product": "OxyContin Retard 80 mg, tabletten met verlengde afgifte",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "OxyNorm",
+          "id": "34777",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg34777",
+          "confirmed": true,
+          "note": null,
+          "matched": "OxyNorm Instant 20 mg, orodispergeerbare tabletten",
+          "products": [
+            {
+              "licence": "34777",
+              "product": "OxyNorm Instant 20 mg, orodispergeerbare tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "27940",
+              "product": "OxyNorm drank 10 mg/ml, drank",
+              "legal": "RX"
+            },
+            {
+              "licence": "27510",
+              "product": "OxyNorm 10 mg, harde capsules",
+              "legal": "RX"
+            },
+            {
+              "licence": "27511",
+              "product": "OxyNorm 20 mg, harde capsules",
+              "legal": "RX"
+            },
+            {
+              "licence": "29031",
+              "product": "OxyNorm injectie 10 mg/ml, oplossing voor injectie of infusie",
+              "legal": "RX"
+            },
+            {
+              "licence": "34775",
+              "product": "OxyNorm Instant 5 mg, orodispergeerbare tabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "106668",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg106668",
+        "registeredProducts": 70,
+        "searched": "N02AA05"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "RX",
+        "result": "na",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 18
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "27536",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg27536",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": []
+    },
+    {
+      "id": "methylphenidate",
+      "generic": "Methylphenidate",
+      "brand": "Ritalin / Concerta / Medikinet",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ritalin",
+          "id": "116381",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg116381",
+          "confirmed": true,
+          "note": null,
+          "matched": "Ritalin LA 40 mg, harde capsules met gereguleerde afgifte",
+          "products": [
+            {
+              "licence": "116381",
+              "product": "Ritalin LA 40 mg, harde capsules met gereguleerde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "03957",
+              "product": "Ritalin, tabletten 10 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "116379",
+              "product": "Ritalin LA 20 mg, harde capsules met gereguleerde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "116377",
+              "product": "Ritalin LA 10 mg, harde capsules met gereguleerde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "116382",
+              "product": "Ritalin LA 60 mg, harde capsules met gereguleerde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "116380",
+              "product": "Ritalin LA 30 mg, harde capsules met gereguleerde afgifte",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Concerta",
+          "id": "28075",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg28075",
+          "confirmed": true,
+          "note": null,
+          "matched": "Concerta 54 mg, tabletten met verlengde afgifte",
+          "products": [
+            {
+              "licence": "28075",
+              "product": "Concerta 54 mg, tabletten met verlengde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "101739",
+              "product": "Concerta 27 mg, tabletten met verlengde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "28073",
+              "product": "Concerta 18 mg, tabletten met verlengde afgifte",
+              "legal": "RX"
+            },
+            {
+              "licence": "28074",
+              "product": "Concerta 36 mg, tabletten met verlengde afgifte",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Medikinet",
+          "id": "34029",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg34029",
+          "confirmed": true,
+          "note": null,
+          "matched": "Medikinet CR 30 mg, capsules met gereguleerde afgifte, hard",
+          "products": [
+            {
+              "licence": "34029",
+              "product": "Medikinet CR 30 mg, capsules met gereguleerde afgifte, hard",
+              "legal": "RX"
+            },
+            {
+              "licence": "34025",
+              "product": "Medikinet 10 mg, tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "120717//108026",
+              "product": "Medikinet CR 5 mg, capsule met gereguleerde afgifte, hard",
+              "legal": "RX"
+            },
+            {
+              "licence": "34028",
+              "product": "Medikinet CR 20 mg, capsules met gereguleerde afgifte, hard",
+              "legal": "RX"
+            },
+            {
+              "licence": "128506//34028",
+              "product": "Medikinet CR 20 mg capsules met gereguleerde afgifte, hard",
+              "legal": "RX"
+            },
+            {
+              "licence": "34027",
+              "product": "Medikinet CR 10 mg, capsules met gereguleerde afgifte, hard",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "128162//117654",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg128162",
+        "registeredProducts": 106,
+        "searched": "N06BA04"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "RX",
+        "result": "na",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 25
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "116381",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg116381",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": []
+    },
+    {
+      "id": "naproxen",
+      "generic": "Naproxen",
+      "brand": "Aleve",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Aleve",
+          "id": "09006",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg09006",
+          "confirmed": true,
+          "note": null,
+          "matched": "Aleve Feminax bij menstruatiepijn 275, filmomhulde tabletten",
+          "products": [
+            {
+              "licence": "09006",
+              "product": "Aleve Feminax bij menstruatiepijn 275, filmomhulde tabletten",
+              "legal": "OTC"
+            },
+            {
+              "licence": "09007",
+              "product": "Aleve Select 275 mg, omhulde tabletten",
+              "legal": "OTC"
+            },
+            {
+              "licence": "19630",
+              "product": "Aleve Classic bij pijn en koorts 220, omhulde tabletten 220 mg",
+              "legal": "OTC"
+            },
+            {
+              "licence": "14484",
+              "product": "Aleve Intense 550 mg, omhulde tablet",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "108254",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg108254",
+        "registeredProducts": 46,
+        "searched": "M01AE02"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "NO_RX",
+        "result": "differ",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK SEMICOLON UITSLUITEND": 3,
+            "UITSLUITEND APOTHEEK": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "09006",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg09006",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry MIXED, registry NO_RX"
+      ]
+    },
+    {
+      "id": "diclofenac-gel",
+      "generic": "Diclofenac (topical gel)",
+      "brand": "Voltaren Emulgel",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Voltaren Emulgel",
+          "id": "104102//31377",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg104102",
+          "confirmed": true,
+          "note": null,
+          "matched": "Voltaren Emulgel 1.16 % gel, gel 11.6 mg/g",
+          "products": [
+            {
+              "licence": "104102//31377",
+              "product": "Voltaren Emulgel 1.16 % gel, gel 11.6 mg/g",
+              "legal": "OTC"
+            },
+            {
+              "licence": "107774//31377",
+              "product": "Voltaren Emulgel 1.16 % gel, gel 11,6 mg/g",
+              "legal": "OTC"
+            },
+            {
+              "licence": "125664//31377",
+              "product": "Voltaren Emulgel 1,16% gel",
+              "legal": "OTC"
+            },
+            {
+              "licence": "126445//117734",
+              "product": "Voltaren Emulgel Extra Sterk 2,32%, gel",
+              "legal": "OTC"
+            },
+            {
+              "licence": "102612//31377",
+              "product": "Voltaren Emulgel 1.16 %, gel 11.6 mg/g",
+              "legal": "OTC"
+            },
+            {
+              "licence": "31377",
+              "product": "Voltaren Emulgel 1.16 % gel, gel 11.6 mg/g",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "134059=122124",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg134059",
+        "registeredProducts": 27,
+        "searched": "M02AA15"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "104102//31377",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg104102",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fexofenadine",
+      "generic": "Fexofenadine",
+      "brand": "Allegra / Telfast",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Allegra",
+          "id": "21624",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg21624",
+          "confirmed": true,
+          "note": null,
+          "matched": "Allegra fexotabs, 120 mg filmomhulde tabletten",
+          "products": [
+            {
+              "licence": "21624",
+              "product": "Allegra fexotabs, 120 mg filmomhulde tabletten",
+              "legal": "OTC"
+            }
+          ]
+        },
+        {
+          "name": "Telfast",
+          "id": "28085",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg28085",
+          "confirmed": true,
+          "note": null,
+          "matched": "Telfast Junior 30 mg, filmomhulde tabletten",
+          "products": [
+            {
+              "licence": "28085",
+              "product": "Telfast Junior 30 mg, filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "21625",
+              "product": "Telfast 180 mg, filmomhulde tabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "127015",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg127015",
+        "registeredProducts": 18,
+        "searched": "R06AX26"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 1,
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "21624",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg21624",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "guaifenesin",
+      "generic": "Guaifenesin",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://www.geneesmiddeleninformatiebank.nl/",
+        "registeredProducts": 0,
+        "searched": "GUAIFENESIN, GUAIPHENESIN"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "GUAIFENESIN, GUAIPHENESIN",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "dextromethorphan",
+      "generic": "Dextromethorphan",
+      "brand": "Tussipect",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tussipect",
+          "id": "19939",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg19939",
+          "confirmed": true,
+          "note": null,
+          "matched": "Tussipect, drank 1,5 mg/ml",
+          "products": [
+            {
+              "licence": "19939",
+              "product": "Tussipect, drank 1,5 mg/ml",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "19939",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg19939",
+        "registeredProducts": 1,
+        "searched": "R05DA09"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "19939",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg19939",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oxymetazoline",
+      "generic": "Oxymetazoline (nasal spray)",
+      "brand": "Nasivin / Afrin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Nasivin",
+          "id": "26124",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg26124",
+          "confirmed": true,
+          "note": null,
+          "matched": "Nasivin zonder conserveermiddelen 0,25 mg/ml doseerspray, neusspray",
+          "products": [
+            {
+              "licence": "26124",
+              "product": "Nasivin zonder conserveermiddelen 0,25 mg/ml doseerspray, neusspray",
+              "legal": "OTC"
+            },
+            {
+              "licence": "22718",
+              "product": "Nasivin zonder conserveermiddel 0,5 mg/ml doseerspray, neusspray",
+              "legal": "OTC"
+            },
+            {
+              "licence": "29857",
+              "product": "Nasivin zonder conserveermiddelen 0,1 mg/ml, neusdruppels, oplossing",
+              "legal": "OTC"
+            }
+          ]
+        },
+        {
+          "name": "Afrin",
+          "id": "107438",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg107438",
+          "confirmed": true,
+          "note": null,
+          "matched": "Afrin 0,5 mg/ml neusspray, oplossing",
+          "products": [
+            {
+              "licence": "107438",
+              "product": "Afrin 0,5 mg/ml neusspray, oplossing",
+              "legal": "OTC"
+            },
+            {
+              "licence": "107440",
+              "product": "Afrin 0,5 mg/ml neusspray, oplossing met glycerol",
+              "legal": "OTC"
+            },
+            {
+              "licence": "107439",
+              "product": "Afrin 0,5 mg/ml neusspray, oplossing met menthol",
+              "legal": "OTC"
+            },
+            {
+              "licence": "107441",
+              "product": "Afrin 0,5 mg/ml neusspray, oplossing met kamille",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "25847",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg25847",
+        "registeredProducts": 8,
+        "searched": "R01AA05"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 7
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "26124",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg26124",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bismuth-subsalicylate",
+      "generic": "Bismuth subsalicylate",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://www.geneesmiddeleninformatiebank.nl/",
+        "registeredProducts": 0,
+        "searched": "BISMUTH SUBS"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "BISMUTH SUBS",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "calcium-carbonate",
+      "generic": "Calcium carbonate (antacid)",
+      "brand": "Rennie",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Rennie",
+          "id": "127333",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg127333",
+          "confirmed": true,
+          "note": null,
+          "matched": "Rennie kauwgom calciumcarbonaat 750 mg suikervrij",
+          "products": [
+            {
+              "licence": "127333",
+              "product": "Rennie kauwgom calciumcarbonaat 750 mg suikervrij",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "127333",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg127333",
+        "registeredProducts": 1,
+        "searched": "A02AC01"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "ALGEMENE VERKOOP CONFORM VOORWAARDEN": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "127333",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg127333",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "simeticone",
+      "generic": "Simeticone",
+      "brand": "Sold generic as \"Simeticon\"",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "117485",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg117485",
+        "registeredProducts": 4,
+        "searched": "SIMETICONE, SIMETHICONE, SIMETICON"
+      },
+      "status": {
+        "entry": "UNCONFIRMED",
+        "registry": "MIXED",
+        "result": "na",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 1,
+            "ALGEMENE VERKOOP NAAR AANLEIDING": 1,
+            "UITSLUITEND APOTHEEK OF DROGIST": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "117485",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg117485",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "low",
+        "to": "medium"
+      },
+      "flags": []
+    },
+    {
+      "id": "oral-rehydration-salts",
+      "generic": "Oral rehydration salts",
+      "brand": "Sold generic as \"ORS\"",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://www.geneesmiddeleninformatiebank.nl/",
+        "registeredProducts": 0,
+        "searched": "ORAL REHYDRA"
+      },
+      "status": {
+        "entry": "UNCONFIRMED",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": null,
+      "confidence": {
+        "from": "low",
+        "to": "low"
+      },
+      "flags": [
+        "Ingredient not found in this registry"
+      ]
+    },
+    {
+      "id": "bisacodyl",
+      "generic": "Bisacodyl",
+      "brand": "Dulcolax",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dulcolax",
+          "id": "03843",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg03843",
+          "confirmed": true,
+          "note": null,
+          "matched": "Dulcolax maagsapresistente tabletten 5 mg, maagsapresistente tabletten",
+          "products": [
+            {
+              "licence": "03843",
+              "product": "Dulcolax maagsapresistente tabletten 5 mg, maagsapresistente tabletten",
+              "legal": "OTC"
+            },
+            {
+              "licence": "03844",
+              "product": "Dulcolax zetpillen 10 mg, zetpillen",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "03843",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg03843",
+        "registeredProducts": 8,
+        "searched": "A06AB02"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "03843",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg03843",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "polyethylene-glycol",
+      "generic": "Polyethylene glycol 3350 (macrogol)",
+      "brand": "Forlax",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Forlax",
+          "id": "33837//23013",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg33837",
+          "confirmed": true,
+          "note": null,
+          "matched": "Forlax 10 g, poeder voor drank in sachets",
+          "products": [
+            {
+              "licence": "33837//23013",
+              "product": "Forlax 10 g, poeder voor drank in sachets",
+              "legal": "OTC"
+            },
+            {
+              "licence": "28913",
+              "product": "Forlax  Junior 4 g, poeder voor drank in sachet 4 g",
+              "legal": "RX"
+            },
+            {
+              "licence": "128902//23013",
+              "product": "Forlax 10 g, poeder voor drank in sachet",
+              "legal": "OTC"
+            },
+            {
+              "licence": "34506//28913",
+              "product": "Forlax Junior 4 g, poeder voor drank in sachet",
+              "legal": "RX"
+            },
+            {
+              "licence": "134006//23013",
+              "product": "Forlax 10 g, poeder voor drank in sachets",
+              "legal": "OTC"
+            },
+            {
+              "licence": "23013",
+              "product": "Forlax 10 g, poeder voor drank in sachet 10 g",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "128672//23013",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg128672",
+        "registeredProducts": 11,
+        "searched": "A06AD15"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 4,
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "33837//23013",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg33837",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "meclozine",
+      "generic": "Meclozine",
+      "brand": "Suprimal",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Suprimal",
+          "id": "03189",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg03189",
+          "confirmed": true,
+          "note": null,
+          "matched": "Suprimal, tabletten 12,5 mg",
+          "products": [
+            {
+              "licence": "03189",
+              "product": "Suprimal, tabletten 12,5 mg",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "03189",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg03189",
+        "registeredProducts": 1,
+        "searched": "R06AE05"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "03189",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg03189",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrocortisone-cream",
+      "generic": "Hydrocortisone (cream)",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "20729",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg20729",
+        "registeredProducts": 4,
+        "searched": "D07AA02"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "20729",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg20729",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "clotrimazole",
+      "generic": "Clotrimazole",
+      "brand": "Canesten",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Canesten",
+          "id": "135988//06515",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg135988",
+          "confirmed": true,
+          "note": null,
+          "matched": "Canesten Skin, 10mg/g crème",
+          "products": [
+            {
+              "licence": "135988//06515",
+              "product": "Canesten Skin, 10mg/g crème",
+              "legal": "OTC"
+            },
+            {
+              "licence": "105601//23319",
+              "product": "Canesten foot crème 10 mg/g, crème",
+              "legal": "OTC"
+            },
+            {
+              "licence": "23319",
+              "product": "Canesten foot crème, crème 10 mg/g",
+              "legal": "OTC"
+            },
+            {
+              "licence": "08933",
+              "product": "Canesten foot strooipoeder, strooipoeder 10 mg/g",
+              "legal": "OTC"
+            },
+            {
+              "licence": "06515",
+              "product": "Canesten skin, creme 10 mg/g",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "135988//06515",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg135988",
+        "registeredProducts": 6,
+        "searched": "D01AC01"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "ALGEMENE VERKOOP CONFORM VOORWAARDEN": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "135988//06515",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg135988",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "antibiotic-ointment",
+      "generic": "Bacitracin / Neomycin / Polymyxin B (antibiotic ointment)",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "123148",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg123148",
+        "registeredProducts": 2,
+        "searched": "BACITRACIN"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": "RX",
+        "result": "na",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": null,
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Entry says \"Not sold here\" but the registry lists products with this ingredient"
+      ]
+    },
+    {
+      "id": "doxylamine",
+      "generic": "Doxylamine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "130094",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg130094",
+        "registeredProducts": 2,
+        "searched": "R06AA09"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "130094",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg130094",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "levonorgestrel",
+      "generic": "Levonorgestrel (emergency contraception)",
+      "brand": "NorLevo / Postinor",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "NorLevo",
+          "id": "32303",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg32303",
+          "confirmed": true,
+          "note": null,
+          "matched": "NorLevo 1,5 mg, tabletten",
+          "products": [
+            {
+              "licence": "32303",
+              "product": "NorLevo 1,5 mg, tabletten",
+              "legal": "OTC"
+            }
+          ]
+        },
+        {
+          "name": "Postinor",
+          "id": "32253",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg32253",
+          "confirmed": true,
+          "note": null,
+          "matched": "Postinor 1500 microgram, tablet",
+          "products": [
+            {
+              "licence": "32253",
+              "product": "Postinor 1500 microgram, tablet",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "118175",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg118175",
+        "registeredProducts": 12,
+        "searched": "G03AD01"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND APOTHEEK OF DROGIST": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "32303",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg32303",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "atovaquone-proguanil",
+      "generic": "Atovaquone / Proguanil",
+      "brand": "Malarone (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Malarone",
+          "id": "28319",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg28319",
+          "confirmed": true,
+          "note": null,
+          "matched": "Malarone Junior 62,5/25 mg filmomhulde tabletten",
+          "products": [
+            {
+              "licence": "28319",
+              "product": "Malarone Junior 62,5/25 mg filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "25386",
+              "product": "Malarone 250/100 mg, filmomhulde tabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "111744",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg111744",
+        "registeredProducts": 9,
+        "searched": "P01BB51"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "28319",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg28319",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "doxycycline",
+      "generic": "Doxycycline",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "15344",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg15344",
+        "registeredProducts": 8,
+        "searched": "J01AA02"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 8
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "15344",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg15344",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "azithromycin",
+      "generic": "Azithromycin",
+      "brand": "Zithromax (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zithromax",
+          "id": "14999",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg14999",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zithromax, suspensie (poeder voor) 200 mg/5 ml",
+          "products": [
+            {
+              "licence": "14999",
+              "product": "Zithromax, suspensie (poeder voor) 200 mg/5 ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "19433",
+              "product": "Zithromax 500, 500 mg Filmomhulde tabletten",
+              "legal": "RX"
+            },
+            {
+              "licence": "19432",
+              "product": "Zithromax 250, 250 mg Filmomhulde tabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "117670",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg117670",
+        "registeredProducts": 20,
+        "searched": "J01FA10"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "14999",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg14999",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ciprofloxacin",
+      "generic": "Ciprofloxacin",
+      "brand": "Ciproxin (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ciproxin",
+          "id": "106526//19341",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg106526",
+          "confirmed": true,
+          "note": null,
+          "matched": "Ciproxin 50 mg/ml, granulaat en oplosmiddel voor orale suspensie",
+          "products": [
+            {
+              "licence": "106526//19341",
+              "product": "Ciproxin 50 mg/ml, granulaat en oplosmiddel voor orale suspensie",
+              "legal": "RX"
+            },
+            {
+              "licence": "123827//19341",
+              "product": "Ciproxin 50 mg/ml, granulaat en oplosmiddel voor orale suspenie",
+              "legal": "RX"
+            },
+            {
+              "licence": "19342",
+              "product": "Ciproxine 100 mg/ml, granulaat en oplosmiddel voor orale suspensie",
+              "legal": "RX"
+            },
+            {
+              "licence": "136534//19341",
+              "product": "Ciproxine 50 mg/ml, granulaat en oplosmiddel voor orale suspensie",
+              "legal": "RX"
+            },
+            {
+              "licence": "19341",
+              "product": "Ciproxine 50 mg/ml, granulaat en oplosmiddel voor orale suspensie",
+              "legal": "RX"
+            },
+            {
+              "licence": "128026//19342",
+              "product": "Ciproxin 100 mg/ml, granulaat en oplosmiddel voor orale suspensie",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "108261",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg108261",
+        "registeredProducts": 36,
+        "searched": "J01MA02"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "106526//19341",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg106526",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "acetazolamide",
+      "generic": "Acetazolamide",
+      "brand": "Diamox",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Diamox",
+          "id": "00643",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg00643",
+          "confirmed": true,
+          "note": null,
+          "matched": "Diamox, tabletten 250 mg",
+          "products": [
+            {
+              "licence": "00643",
+              "product": "Diamox, tabletten 250 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "00644",
+              "product": "Diamox parenteraal 500 mg, poeder voor injectievloeistof",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "00643",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg00643",
+        "registeredProducts": 2,
+        "searched": "S01EC01"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "00643",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg00643",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "scopolamine",
+      "generic": "Scopolamine (motion-sickness patch)",
+      "brand": "Scopoderm",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Scopoderm",
+          "id": "09709",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg09709",
+          "confirmed": true,
+          "note": null,
+          "matched": "Scopoderm 1 mg/72 uur, pleister voor transdermaal gebruik",
+          "products": [
+            {
+              "licence": "09709",
+              "product": "Scopoderm 1 mg/72 uur, pleister voor transdermaal gebruik",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "09709",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg09709",
+        "registeredProducts": 1,
+        "searched": "A04AD01"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "09709",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg09709",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ondansetron",
+      "generic": "Ondansetron",
+      "brand": "Zofran (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zofran",
+          "id": "128432//19922",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg128432",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zofran 4 mg/5 ml, stroop",
+          "products": [
+            {
+              "licence": "128432//19922",
+              "product": "Zofran 4 mg/5 ml, stroop",
+              "legal": "RX"
+            },
+            {
+              "licence": "133195//21471",
+              "product": "Zofran 4 Zydis, smelttabletten 4 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "130398//21472",
+              "product": "Zofran 8 Zydis, smelttabletten 8 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "134273//21472",
+              "product": "Zofran 8 Zydis, smelttabletten 8 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "21471",
+              "product": "Zofran 4 Zydis, smelttabletten 4 mg",
+              "legal": "RX"
+            },
+            {
+              "licence": "120923//21471",
+              "product": "Zofran Zydis 4 mg, smelttabletten",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "128432//19922",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg128432",
+        "registeredProducts": 42,
+        "searched": "A04AA01"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 18
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "128432//19922",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg128432",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "epinephrine",
+      "generic": "Epinephrine (adrenaline auto-injector)",
+      "brand": "EpiPen / Jext",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "EpiPen",
+          "id": "133498",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg133498",
+          "confirmed": true,
+          "note": null,
+          "matched": "EpiPen Evo Junior 150 microgram, oplossing voor injectie in een voorgevulde pen 0,5 mg/ml",
+          "products": [
+            {
+              "licence": "133498",
+              "product": "EpiPen Evo Junior 150 microgram, oplossing voor injectie in een voorgevulde pen 0,5 mg/ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "32727",
+              "product": "EpiPen 300 microgram/dosis, oplossing voor injectie in een voorgevulde pen 1 mg/ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "32726",
+              "product": "EpiPen Junior 150 microgram/dosis, oplossing voor injectie in een voorgevulde pen 0,5 mg/ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "133497",
+              "product": "EpiPen Evo 300 microgram, oplossing voor injectie in een voorgevulde pen 1 mg/ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "126367//32726",
+              "product": "EpiPen Junior 150 microgram/dosis, oplossing voor injectie in een voorgevulde pen 0,5 mg/ml",
+              "legal": "RX"
+            },
+            {
+              "licence": "135536//32726",
+              "product": "EpiPen Junior 150 microgram/dosis, oplossing voor injectie in een voorgevulde pen 0,5 mg/ml",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Jext",
+          "id": "129259//106309",
+          "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg129259",
+          "confirmed": true,
+          "note": null,
+          "matched": "Jext 300 microgram, oplossing voor injectie in een voorgevulde pen",
+          "products": [
+            {
+              "licence": "129259//106309",
+              "product": "Jext 300 microgram, oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "134920//106309",
+              "product": "Jext 300 microgram, oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "106307",
+              "product": "Jext 150 microgram oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "131022//106309",
+              "product": "Jext 300 microgram, oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            },
+            {
+              "licence": "106309",
+              "product": "Jext 300 microgram oplossing voor injectie in een voorgevulde pen",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "133498",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg133498",
+        "registeredProducts": 23,
+        "searched": "C01CA24"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "CBG dispensing status (afleverstatus)",
+          "products": {
+            "UITSLUITEND RECEPT": 13
+          }
+        }
+      },
+      "verified": {
+        "registry": "CBG Medicines Information Bank (Netherlands)",
+        "id": "133498",
+        "url": "https://www.geneesmiddeleninformatiebank.nl/nl/rvg133498",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    }
+  ]
+}

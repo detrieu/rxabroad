@@ -1,6 +1,6 @@
 // Checks one country's entries in src/data/drugs.json against that country's official drug registry.
 //
-// Usage: node scripts/verify/run.mjs <US|CA|SG|FR|GB|JP|DE|MX|IT|ES|TR|VN|ET|PT|MA> [--write] [--no-cache]
+// Usage: node scripts/verify/run.mjs <US|CA|SG|FR|GB|JP|DE|MX|IT|ES|TR|VN|ET|PT|MA|NL|IE|KR|AE|AU> [--write] [--no-cache]
 //
 // Without --write this is a dry run: it only writes research/verification/<CC>.json (the evidence and
 // every mismatch). With --write it also updates drugs.json, under these rules:
@@ -39,6 +39,11 @@ const ADAPTERS = {
   ET: './et-eris.mjs',
   PT: './pt-infomed.mjs',
   MA: './ma-ammps.mjs',
+  NL: './nl-cbg.mjs',
+  IE: './ie-hpra.mjs',
+  KR: './kr-mfds.mjs',
+  AE: './ae-doh.mjs',
+  AU: './au-amt.mjs',
 };
 
 const args = process.argv.slice(2);

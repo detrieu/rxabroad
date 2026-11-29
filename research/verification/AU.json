@@ -1,0 +1,4938 @@
+{
+  "country": "AU",
+  "registry": "Australian Medicines Terminology and Poisons Standard",
+  "registryVersion": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 (F2026L01327), 3883 index entries",
+  "checked": "2026-11-27",
+  "summary": {
+    "entries": 82,
+    "brandEntries": 75,
+    "brandEntriesConfirmed": 75,
+    "brandNames": 105,
+    "brandNamesConfirmed": 105,
+    "verified": 82,
+    "verifiedAbsent": 4,
+    "statusAgree": 56,
+    "statusDiffer": 21,
+    "statusNotComparable": 5,
+    "confidenceRaised": 60,
+    "flagged": 21
+  },
+  "entries": [
+    {
+      "id": "paracetamol",
+      "generic": "Paracetamol",
+      "brand": "Panadol / Panamax",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Panadol",
+          "id": "5292011000036109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Panadol 500 mg suppository",
+          "products": [
+            "Panadol 500 mg suppository",
+            "Panadol 500 mg tablet",
+            "Panadol Allergy Sinus tablet",
+            "Panadol Back and Neck Long Lasting 665 mg modified release tablet",
+            "Panadol Back and Neck Pain Relief 500 mg tablet",
+            "Panadol Caplet 500 mg tablet"
+          ]
+        },
+        {
+          "name": "Panamax",
+          "id": "1565171000168107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Panamax 120 Elixir 24 mg/mL oral liquid",
+          "products": [
+            "Panamax 120 Elixir 24 mg/mL oral liquid",
+            "Panamax 240 Elixir 48 mg/mL oral liquid",
+            "Panamax 500 mg tablet",
+            "Panamax Co tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387517004",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 724,
+        "searched": "paracetamol"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5292011000036109",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "ibuprofen",
+      "generic": "Ibuprofen",
+      "brand": "Nurofen / Advil",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Nurofen",
+          "id": "54111011000036104",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Nurofen 200 mg tablet",
+          "products": [
+            "Nurofen 200 mg tablet",
+            "Nurofen 5% gel",
+            "Nurofen Back Pain 200 mg tablet",
+            "Nurofen Caplet 200 mg tablet",
+            "Nurofen Cold and Flu PE tablet",
+            "Nurofen Cold and Flu with Decongestant tablet"
+          ]
+        },
+        {
+          "name": "Advil",
+          "id": "1566311000168107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Advil 12 Hour 600 mg modified release tablet",
+          "products": [
+            "Advil 12 Hour 600 mg modified release tablet",
+            "Advil 200 mg capsule",
+            "Advil 200 mg effervescent tablet",
+            "Advil 200 mg tablet",
+            "Advil Childrens Pain and Fever 2 to 7 Years 100 mg chewable tablet",
+            "Advil Childrens Pain and Fever 7 to 12 Years 100 mg chewable tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387207008",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 196,
+        "searched": "ibuprofen"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "54111011000036104",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "loratadine",
+      "generic": "Loratadine",
+      "brand": "Claratyne",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Claratyne",
+          "id": "54112011000036105",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Claratyne 10 mg effervescent tablet",
+          "products": [
+            "Claratyne 10 mg effervescent tablet",
+            "Claratyne 10 mg tablet",
+            "Claratyne Children's Bubblegum 5 mg chewable tablet",
+            "Claratyne Children's Grape 1 mg/mL oral liquid",
+            "Claratyne Children's Grape 5 mg chewable tablet",
+            "Claratyne Children's Peach 1 mg/mL oral liquid"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "386884002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 35,
+        "searched": "loratadine"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "54112011000036105",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "cetirizine",
+      "generic": "Cetirizine",
+      "brand": "Zyrtec",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zyrtec",
+          "id": "6402011000036109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zyrtec 10 mg tablet",
+          "products": [
+            "Zyrtec 10 mg tablet",
+            "Zyrtec 10 mg/mL oral liquid",
+            "Zyrtec 5 mg/5 mL oral liquid, 5 mL",
+            "Zyrtec Kids 5 mg chewable tablet",
+            "Zyrtec Kids Grape 5 mg/5 mL oral liquid, 5 mL"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372523007",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 41,
+        "searched": "cetirizine"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6402011000036109",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "diphenhydramine",
+      "generic": "Diphenhydramine",
+      "brand": "Snuzaid",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Snuzaid",
+          "id": "53724011000036104",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Snuzaid Gel 50 mg capsule",
+          "products": [
+            "Snuzaid Gel 50 mg capsule",
+            "Snuzaid Tab 50 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372682005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 23,
+        "searched": "diphenhydramine"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "53724011000036104",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry PHARMACY, registry MIXED"
+      ]
+    },
+    {
+      "id": "loperamide",
+      "generic": "Loperamide",
+      "brand": "Imodium",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Imodium",
+          "id": "5937011000036101",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Imodium 2 mg capsule",
+          "products": [
+            "Imodium 2 mg capsule",
+            "Imodium Advanced chewable tablet",
+            "Imodium Caplet 2 mg tablet",
+            "Imodium Melt 2 mg orally disintegrating tablet",
+            "Imodium Zapid 2 mg orally disintegrating tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387040009",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 41,
+        "searched": "loperamide"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5937011000036101",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "omeprazole",
+      "generic": "Omeprazole",
+      "brand": "Losec",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Losec",
+          "id": "6347011000036106",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Losec 10 mg enteric tablet",
+          "products": [
+            "Losec 10 mg enteric tablet",
+            "Losec 20 mg enteric tablet",
+            "Losec 40 mg enteric tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387137007",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 45,
+        "searched": "omeprazole"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6347011000036106",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "pseudoephedrine",
+      "generic": "Pseudoephedrine",
+      "brand": "Sudafed",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Sudafed",
+          "id": "54225011000036105",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Sudafed Sinus 12 Hour Relief 120 mg tablet",
+          "products": [
+            "Sudafed Sinus 12 Hour Relief 120 mg tablet",
+            "Sudafed Sinus and Nasal Congestion 60 mg tablet",
+            "Sudafed Sinus and Nasal Decongestant 60 mg tablet",
+            "Sudafed Sinus Day plus Night Relief (Day) tablet",
+            "Sudafed Sinus Day plus Night Relief (Night) tablet",
+            "Sudafed Sinus plus Allergy and Pain Relief tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372900003",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 183,
+        "searched": "pseudoephedrine"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "54225011000036105",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry PHARMACY, registry MIXED"
+      ]
+    },
+    {
+      "id": "melatonin",
+      "generic": "Melatonin",
+      "brand": "Circadin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Circadin",
+          "id": "923021011000036105",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Circadin 2 mg modified release tablet",
+          "products": [
+            "Circadin 2 mg modified release tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "41199001",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 39,
+        "searched": "melatonin"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "923021011000036105",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "dimenhydrinate",
+      "generic": "Dimenhydrinate",
+      "brand": "Travacalm",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Travacalm",
+          "id": "1163971000168103",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Travacalm Original tablet",
+          "products": [
+            "Travacalm Original tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387469006",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 3,
+        "searched": "dimenhydrinate"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "1163971000168103",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry PHARMACY, registry MIXED"
+      ]
+    },
+    {
+      "id": "amoxicillin",
+      "generic": "Amoxicillin",
+      "brand": "Amoxil (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Amoxil",
+          "id": "36117011000036105",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Amoxil 1 g powder for injection, vial",
+          "products": [
+            "Amoxil 1 g powder for injection, vial",
+            "Amoxil 250 mg capsule",
+            "Amoxil 250 mg chewable tablet",
+            "Amoxil 3 g powder for oral liquid, 3 g sachet",
+            "Amoxil 500 mg capsule",
+            "Amoxil Duo 1 g tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372687004",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 200,
+        "searched": "amoxicillin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "36117011000036105",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "metformin",
+      "generic": "Metformin",
+      "brand": "Diabex / Diaformin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Diabex",
+          "id": "7117011000036109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Diabex 1 g tablet",
+          "products": [
+            "Diabex 1 g tablet",
+            "Diabex 500 mg tablet",
+            "Diabex 850 mg tablet",
+            "Diabex XR 1 g modified release tablet",
+            "Diabex XR 500 mg modified release tablet",
+            "Diabex XR 750 mg modified release tablet"
+          ]
+        },
+        {
+          "name": "Diaformin",
+          "id": "1214691000168109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Diaformin 1 g tablet",
+          "products": [
+            "Diaformin 1 g tablet",
+            "Diaformin 500 mg tablet",
+            "Diaformin 850 mg tablet",
+            "Diaformin Alphapharm XR 1 g modified release tablet",
+            "Diaformin Alphapharm XR 500 mg modified release tablet",
+            "Diaformin Viatris 1 g tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372567009",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 229,
+        "searched": "metformin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "7117011000036109",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "sertraline",
+      "generic": "Sertraline",
+      "brand": "Zoloft",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zoloft",
+          "id": "4788011000036106",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zoloft 100 mg tablet",
+          "products": [
+            "Zoloft 100 mg tablet",
+            "Zoloft 50 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372594008",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 72,
+        "searched": "sertraline"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "4788011000036106",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "albuterol",
+      "generic": "Salbutamol",
+      "brand": "Ventolin / Asmol",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ventolin",
+          "id": "1714351000168103",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Ventolin 200 microgram/actuation powder for inhalation, actuation",
+          "products": [
+            "Ventolin 200 microgram/actuation powder for inhalation, actuation",
+            "Ventolin 4 mg tablet",
+            "Ventolin 5 mg/5 mL injection, 5 mL ampoule",
+            "Ventolin 500 microgram/mL injection, ampoule",
+            "Ventolin Inhaler CFC-Free 100 microgram/actuation inhalation, actuation",
+            "Ventolin Inhaler CFC-Free with Counter 100 microgram/actuation inhalation, actuation"
+          ]
+        },
+        {
+          "name": "Asmol",
+          "id": "6422011000036102",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Asmol CFC-Free 100 microgram/actuation inhalation, actuation",
+          "products": [
+            "Asmol CFC-Free 100 microgram/actuation inhalation, actuation",
+            "Asmol CFC-Free with Counter 100 microgram/actuation inhalation, actuation",
+            "Asmol Uni-Dose 2.5 mg/2.5 mL inhalation solution, 2.5 mL ampoule",
+            "Asmol Uni-Dose 5 mg/2.5 mL inhalation solution, 2.5 mL ampoule"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372897005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 55,
+        "searched": "salbutamol"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "1714351000168103",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry PHARMACY, registry MIXED"
+      ]
+    },
+    {
+      "id": "atorvastatin",
+      "generic": "Atorvastatin",
+      "brand": "Lipitor",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lipitor",
+          "id": "6204011000036101",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lipitor 10 mg tablet",
+          "products": [
+            "Lipitor 10 mg tablet",
+            "Lipitor 20 mg tablet",
+            "Lipitor 40 mg tablet",
+            "Lipitor 80 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "373444002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 287,
+        "searched": "atorvastatin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6204011000036101",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "levothyroxine",
+      "generic": "Levothyroxine",
+      "brand": "Eutroxsig / Oroxine",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Eutroxsig",
+          "id": "7220011000036103",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Eutroxsig 100 microgram tablet",
+          "products": [
+            "Eutroxsig 100 microgram tablet",
+            "Eutroxsig 200 microgram tablet",
+            "Eutroxsig 50 microgram tablet",
+            "Eutroxsig 75 microgram tablet"
+          ]
+        },
+        {
+          "name": "Oroxine",
+          "id": "4757011000036104",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Oroxine 100 microgram tablet",
+          "products": [
+            "Oroxine 100 microgram tablet",
+            "Oroxine 200 microgram tablet",
+            "Oroxine 50 microgram tablet",
+            "Oroxine 75 microgram tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "710809001",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 62,
+        "searched": "levothyroxine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "7220011000036103",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "lisinopril",
+      "generic": "Lisinopril",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "386873009",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 109,
+        "searched": "lisinopril"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "386873009",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amlodipine",
+      "generic": "Amlodipine",
+      "brand": "Norvasc",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Norvasc",
+          "id": "5645011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Norvasc 10 mg tablet",
+          "products": [
+            "Norvasc 10 mg tablet",
+            "Norvasc 5 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "386864001",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 384,
+        "searched": "amlodipine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5645011000036108",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "metoprolol",
+      "generic": "Metoprolol",
+      "brand": "Betaloc",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Betaloc",
+          "id": "5980011000036105",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Betaloc 100 mg tablet",
+          "products": [
+            "Betaloc 100 mg tablet",
+            "Betaloc 5 mg/5 mL injection, 5 mL ampoule",
+            "Betaloc 50 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372826007",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 70,
+        "searched": "metoprolol"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5980011000036105",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "losartan",
+      "generic": "Losartan",
+      "brand": "Cozaar",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Cozaar",
+          "id": "40122011000036109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Cozaar 50 mg tablet",
+          "products": [
+            "Cozaar 50 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "373567002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 8,
+        "searched": "losartan"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "40122011000036109",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "gabapentin",
+      "generic": "Gabapentin",
+      "brand": "Neurontin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Neurontin",
+          "id": "6710011000036100",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Neurontin 100 mg capsule",
+          "products": [
+            "Neurontin 100 mg capsule",
+            "Neurontin 300 mg capsule",
+            "Neurontin 400 mg capsule",
+            "Neurontin 600 mg tablet",
+            "Neurontin 800 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "386845007",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 153,
+        "searched": "gabapentin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6710011000036100",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "rosuvastatin",
+      "generic": "Rosuvastatin",
+      "brand": "Crestor",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Crestor",
+          "id": "5500011000036104",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Crestor 10 mg tablet",
+          "products": [
+            "Crestor 10 mg tablet",
+            "Crestor 20 mg tablet",
+            "Crestor 40 mg tablet",
+            "Crestor 5 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "700067006",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 151,
+        "searched": "rosuvastatin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5500011000036104",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "pantoprazole",
+      "generic": "Pantoprazole",
+      "brand": "Somac",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Somac",
+          "id": "6596011000036102",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Somac 20 mg enteric tablet",
+          "products": [
+            "Somac 20 mg enteric tablet",
+            "Somac 40 mg enteric coated granules, 40 mg sachet",
+            "Somac 40 mg enteric tablet",
+            "Somac 40 mg powder for injection, 40 mg vial",
+            "Somac Heartburn Relief 20 mg enteric tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "395821003",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 91,
+        "searched": "pantoprazole"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6596011000036102",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "escitalopram",
+      "generic": "Escitalopram",
+      "brand": "Lexapro",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lexapro",
+          "id": "7290011000036109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lexapro 10 mg tablet",
+          "products": [
+            "Lexapro 10 mg tablet",
+            "Lexapro 10 mg/mL oral liquid",
+            "Lexapro 20 mg tablet",
+            "Lexapro 20 mg/mL oral liquid"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "400447003",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 117,
+        "searched": "escitalopram"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "7290011000036109",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amphetamine",
+      "generic": "Amphetamine / Dextroamphetamine",
+      "brand": "Vyvanse (lisdexamfetamine)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Vyvanse",
+          "id": "1073081000168101",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Vyvanse 20 mg capsule",
+          "products": [
+            "Vyvanse 20 mg capsule",
+            "Vyvanse 30 mg capsule",
+            "Vyvanse 40 mg capsule",
+            "Vyvanse 50 mg capsule",
+            "Vyvanse 60 mg capsule",
+            "Vyvanse 70 mg capsule"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "425597005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 12,
+        "searched": "lisdexamfetamine"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            8
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "1073081000168101",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrochlorothiazide",
+      "generic": "Hydrochlorothiazide",
+      "brand": "Dithiazide",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dithiazide",
+          "id": "7292011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Dithiazide 25 mg tablet",
+          "products": [
+            "Dithiazide 25 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387525002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 413,
+        "searched": "hydrochlorothiazide"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "7292011000036108",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bupropion",
+      "generic": "Bupropion",
+      "brand": "Zyban",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zyban",
+          "id": "6765011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zyban SR 150 mg modified release tablet",
+          "products": [
+            "Zyban SR 150 mg modified release tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387564004",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 5,
+        "searched": "bupropion"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6765011000036108",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fluoxetine",
+      "generic": "Fluoxetine",
+      "brand": "Lovan / Prozac",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lovan",
+          "id": "6042011000036105",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lovan 20 mg capsule",
+          "products": [
+            "Lovan 20 mg capsule",
+            "Lovan 20 mg/5 mL oral liquid, 5 mL",
+            "Lovan Dispersible 20 mg tablet"
+          ]
+        },
+        {
+          "name": "Prozac",
+          "id": "4888011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Prozac 20 mg capsule",
+          "products": [
+            "Prozac 20 mg capsule",
+            "Prozac 20 mg tablet",
+            "Prozac 20 mg/5 mL oral liquid, 5 mL"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372767007",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 37,
+        "searched": "fluoxetine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6042011000036105",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "semaglutide",
+      "generic": "Semaglutide",
+      "brand": "Ozempic / Wegovy",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ozempic",
+          "id": "933483351000036105",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Ozempic 0.68 mg/mL injection, 3 mL pen device",
+          "products": [
+            "Ozempic 0.68 mg/mL injection, 3 mL pen device",
+            "Ozempic 1.34 mg/mL injection, 1.5 mL pen device",
+            "Ozempic 1.34 mg/mL injection, 3 mL pen device"
+          ]
+        },
+        {
+          "name": "Wegovy",
+          "id": "933468041000036104",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Wegovy 0.25 mg Multidose Flextouch 0.68 mg/mL injection, 1.5 mL pen device",
+          "products": [
+            "Wegovy 0.25 mg Multidose Flextouch 0.68 mg/mL injection, 1.5 mL pen device",
+            "Wegovy 0.25 mg/0.5 mL injection, 0.5 mL pen device",
+            "Wegovy 0.25 mg/0.5 mL injection, 0.5 mL syringe",
+            "Wegovy 0.5 mg Multidose Flextouch 1.34 mg/mL injection, 1.5 mL pen device",
+            "Wegovy 0.5 mg/0.5 mL injection, 0.5 mL pen device",
+            "Wegovy 0.5 mg/0.5 mL injection, 0.5 mL syringe"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "764283003",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 25,
+        "searched": "semaglutide"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "933483351000036105",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "montelukast",
+      "generic": "Montelukast",
+      "brand": "Singulair",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Singulair",
+          "id": "40173011000036103",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Singulair 10 mg tablet",
+          "products": [
+            "Singulair 10 mg tablet",
+            "Singulair 4 mg chewable tablet",
+            "Singulair 4 mg granules, 4 g sachet",
+            "Singulair 5 mg chewable tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "373728005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 75,
+        "searched": "montelukast"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "40173011000036103",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "trazodone",
+      "generic": "Trazodone",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": "372829000",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 0,
+        "searched": "trazodone"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": "RX",
+        "result": "na",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "trazodone",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "simvastatin",
+      "generic": "Simvastatin",
+      "brand": "Zocor",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zocor",
+          "id": "6429011000036107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zocor 10 mg tablet",
+          "products": [
+            "Zocor 10 mg tablet",
+            "Zocor 20 mg tablet",
+            "Zocor 40 mg tablet",
+            "Zocor 5 mg tablet",
+            "Zocor 80 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387584000",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 238,
+        "searched": "simvastatin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6429011000036107",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "tamsulosin",
+      "generic": "Tamsulosin",
+      "brand": "Flomaxtra",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Flomaxtra",
+          "id": "33006011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Flomaxtra 400 microgram modified release tablet",
+          "products": [
+            "Flomaxtra 400 microgram modified release tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372509005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 16,
+        "searched": "tamsulosin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "33006011000036108",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrocodone",
+      "generic": "Hydrocodone / Paracetamol combination",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": "372671002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 0,
+        "searched": "hydrocodone"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": "CONTROLLED",
+        "result": "na",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            8
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "hydrocodone",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fluticasone",
+      "generic": "Fluticasone",
+      "brand": "Flixonase / Flixotide",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Flixonase",
+          "id": "683291000168109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Flixonase Allergy and Hayfever 24 Hour 0.05% (50 microgram/actuation) nasal spray, actuation",
+          "products": [
+            "Flixonase Allergy and Hayfever 24 Hour 0.05% (50 microgram/actuation) nasal spray, actuation",
+            "Flixonase Nasule 400 microgram/0.4 mL nasal drops, 0.4 mL ampoule"
+          ]
+        },
+        {
+          "name": "Flixotide",
+          "id": "6159011000036107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Flixotide Accuhaler 250 microgram/actuation powder for inhalation, actuation",
+          "products": [
+            "Flixotide Accuhaler 250 microgram/actuation powder for inhalation, actuation",
+            "Flixotide Accuhaler 500 microgram/actuation powder for inhalation, actuation",
+            "Flixotide CFC-Free 125 microgram/actuation inhalation, actuation",
+            "Flixotide CFC-Free 250 microgram/actuation inhalation, actuation",
+            "Flixotide Junior Accuhaler 100 microgram/actuation powder for inhalation, actuation",
+            "Flixotide Junior Accuhaler 50 microgram/actuation powder for inhalation, actuation"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "397192001",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 84,
+        "searched": "fluticasone"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "RX",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "683291000168109",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry MIXED, registry RX"
+      ]
+    },
+    {
+      "id": "meloxicam",
+      "generic": "Meloxicam",
+      "brand": "Mobic",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Mobic",
+          "id": "6916011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Mobic 15 mg capsule",
+          "products": [
+            "Mobic 15 mg capsule",
+            "Mobic 15 mg tablet",
+            "Mobic 7.5 mg capsule",
+            "Mobic 7.5 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387055000",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 80,
+        "searched": "meloxicam"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": null,
+        "result": "na",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            6
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6916011000036108",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": []
+    },
+    {
+      "id": "apixaban",
+      "generic": "Apixaban",
+      "brand": "Eliquis",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Eliquis",
+          "id": "933234631000036103",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Eliquis 2.5 mg tablet",
+          "products": [
+            "Eliquis 2.5 mg tablet",
+            "Eliquis 5 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "698090000",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 34,
+        "searched": "apixaban"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "933234631000036103",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "furosemide",
+      "generic": "Furosemide",
+      "brand": "Lasix / Urex",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lasix",
+          "id": "4746011000036104",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lasix 10 mg/mL oral liquid",
+          "products": [
+            "Lasix 10 mg/mL oral liquid",
+            "Lasix 20 mg/2 mL injection, 2 mL ampoule",
+            "Lasix 40 mg tablet",
+            "Lasix 40 mg/4 mL injection, 4 mL ampoule",
+            "Lasix High Dose 250 mg/25 mL injection, 25 mL ampoule",
+            "Lasix M 20 mg tablet"
+          ]
+        },
+        {
+          "name": "Urex",
+          "id": "5341011000036100",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Urex 40 mg tablet",
+          "products": [
+            "Urex 40 mg tablet",
+            "Urex Forte 500 mg tablet",
+            "Urex-M 20 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387475002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 68,
+        "searched": "furosemide"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "4746011000036104",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-glargine",
+      "generic": "Insulin Glargine",
+      "brand": "Lantus / Optisulin / Toujeo",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lantus",
+          "id": "39901011000036107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lantus 100 units/mL injection, 10 mL vial",
+          "products": [
+            "Lantus 100 units/mL injection, 10 mL vial",
+            "Lantus 100 units/mL injection, 3 mL cartridge",
+            "Lantus Solostar 100 units/mL injection, 3 mL pen device"
+          ]
+        },
+        {
+          "name": "Optisulin",
+          "id": "1427311000168107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Optisulin 100 units/mL injection, 10 mL vial",
+          "products": [
+            "Optisulin 100 units/mL injection, 10 mL vial",
+            "Optisulin 100 units/mL injection, 3 mL cartridge",
+            "Optisulin Solostar 100 units/mL injection, 3 mL pen device"
+          ]
+        },
+        {
+          "name": "Toujeo",
+          "id": "1425601000168107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Toujeo Max Solostar 300 units/mL injection, 3 mL pen device",
+          "products": [
+            "Toujeo Max Solostar 300 units/mL injection, 3 mL pen device",
+            "Toujeo Solostar 300 units/mL injection, 1.5 mL pen device"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "411529005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 13,
+        "searched": "insulin glargine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "39901011000036107",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-lispro",
+      "generic": "Insulin Lispro",
+      "brand": "Humalog",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Humalog",
+          "id": "5523011000036100",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Humalog 100 units/mL injection, 10 mL vial",
+          "products": [
+            "Humalog 100 units/mL injection, 10 mL vial",
+            "Humalog 100 units/mL injection, 3 mL cartridge",
+            "Humalog Kwikpen 100 units/mL injection, 3 mL pen device",
+            "Humalog Kwikpen 200 units/mL injection, 3 mL pen device",
+            "Humalog Mix25 injection, 3 mL cartridge",
+            "Humalog Mix25 Kwikpen injection, 3 mL pen device"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "412210000",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 8,
+        "searched": "insulin lispro"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5523011000036100",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-aspart",
+      "generic": "Insulin Aspart",
+      "brand": "NovoRapid / Fiasp",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "NovoRapid",
+          "id": "6558011000036107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Novorapid 100 units/mL injection, 10 mL vial",
+          "products": [
+            "Novorapid 100 units/mL injection, 10 mL vial",
+            "Novorapid Flexpen 100 units/mL injection, 3 mL pen device",
+            "Novorapid Innolet 100 units/mL injection, 3 mL cartridge",
+            "Novorapid Penfill 100 units/mL injection, 3 mL cartridge"
+          ]
+        },
+        {
+          "name": "Fiasp",
+          "id": "950781000168101",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Fiasp 100 units/mL injection, 10 mL vial",
+          "products": [
+            "Fiasp 100 units/mL injection, 10 mL vial",
+            "Fiasp Flextouch 100 units/mL injection, 3 mL pen device",
+            "Fiasp Penfill 100 units/mL injection, 3 mL cartridge"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "325072002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 18,
+        "searched": "insulin aspart"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6558011000036107",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-regular",
+      "generic": "Insulin Human (Regular)",
+      "brand": "Actrapid / Humulin R",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Actrapid",
+          "id": "5863011000036107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Actrapid 100 units/mL injection, 10 mL vial",
+          "products": [
+            "Actrapid 100 units/mL injection, 10 mL vial",
+            "Actrapid Flexpen 100 units/mL injection, 3 mL cartridge",
+            "Actrapid Innolet 100 units/mL injection, 3 mL cartridge",
+            "Actrapid Penfill 100 units/mL injection, 3 mL cartridge"
+          ]
+        },
+        {
+          "name": "Humulin R",
+          "id": "979881000168103",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Humulin R Kwikpen 100 units/mL injection, 3 mL syringe",
+          "products": [
+            "Humulin R Kwikpen 100 units/mL injection, 3 mL syringe",
+            "Humulin R Regular 100 units/mL injection, 10 mL vial",
+            "Humulin R Regular 100 units/mL injection, 3 mL cartridge"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "420609005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 17,
+        "searched": "insulin neutral human"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5863011000036107",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-nph",
+      "generic": "Insulin Isophane (NPH)",
+      "brand": "Protaphane / Humulin NPH",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Protaphane",
+          "id": "5964011000036103",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Protaphane 100 units/mL injection, 10 mL vial",
+          "products": [
+            "Protaphane 100 units/mL injection, 10 mL vial",
+            "Protaphane Innolet 100 units/mL injection, 3 mL pen device",
+            "Protaphane Novolet 100 units/mL injection, 3 mL pen device",
+            "Protaphane Penfill 100 units/mL injection, 3 mL cartridge"
+          ]
+        },
+        {
+          "name": "Humulin NPH",
+          "id": "5370011000036106",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Humulin NPH Isophane 100 units/mL injection, 10 mL vial",
+          "products": [
+            "Humulin NPH Isophane 100 units/mL injection, 10 mL vial",
+            "Humulin NPH Isophane 100 units/mL injection, 3 mL cartridge",
+            "Humulin NPH Kwikpen 100 units/mL injection, 3 mL pen device"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "421367005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 17,
+        "searched": "insulin isophane human"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5964011000036103",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-detemir",
+      "generic": "Insulin Detemir",
+      "brand": "Levemir",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Levemir",
+          "id": "1241621000168100",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Levemir Flexpen 100 units/mL injection, 3 mL pen device",
+          "products": [
+            "Levemir Flexpen 100 units/mL injection, 3 mL pen device",
+            "Levemir Penfill 100 units/mL injection, 3 mL cartridge"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "414515005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 2,
+        "searched": "insulin detemir"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "1241621000168100",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-degludec",
+      "generic": "Insulin Degludec",
+      "brand": "Tresiba",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tresiba",
+          "id": "1434851000168105",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Tresiba Flextouch 100 units/mL injection, 3 mL pen device",
+          "products": [
+            "Tresiba Flextouch 100 units/mL injection, 3 mL pen device",
+            "Tresiba Flextouch 200 units/mL injection, 3 mL pen device",
+            "Tresiba Penfill 100 units/mL injection, 3 mL cartridge"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "710281005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 6,
+        "searched": "insulin degludec"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "1434851000168105",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "duloxetine",
+      "generic": "Duloxetine",
+      "brand": "Cymbalta",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Cymbalta",
+          "id": "36128011000036100",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Cymbalta 30 mg enteric capsule",
+          "products": [
+            "Cymbalta 30 mg enteric capsule",
+            "Cymbalta 60 mg enteric capsule"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "407032004",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 62,
+        "searched": "duloxetine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "36128011000036100",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "famotidine",
+      "generic": "Famotidine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "387211002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 29,
+        "searched": "famotidine"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "387211002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "empagliflozin",
+      "generic": "Empagliflozin",
+      "brand": "Jardiance",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Jardiance",
+          "id": "682211000168105",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Jardiance 10 mg tablet",
+          "products": [
+            "Jardiance 10 mg tablet",
+            "Jardiance 25 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "703894008",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 10,
+        "searched": "empagliflozin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "682211000168105",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "carvedilol",
+      "generic": "Carvedilol",
+      "brand": "Dilatrend",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dilatrend",
+          "id": "6262011000036109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Dilatrend 12.5 mg tablet",
+          "products": [
+            "Dilatrend 12.5 mg tablet",
+            "Dilatrend 25 mg tablet",
+            "Dilatrend 3.125 mg tablet",
+            "Dilatrend 6.25 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "386870007",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 95,
+        "searched": "carvedilol"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6262011000036109",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "tramadol",
+      "generic": "Tramadol",
+      "brand": "Tramal",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tramal",
+          "id": "6365011000036109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Tramal 100 mg/2 mL injection, 2 mL ampoule",
+          "products": [
+            "Tramal 100 mg/2 mL injection, 2 mL ampoule",
+            "Tramal 50 mg capsule",
+            "Tramal 50 mg/mL injection, ampoule",
+            "Tramal Drops 100 mg/mL oral liquid, 1 drop",
+            "Tramal SR 100 mg modified release tablet",
+            "Tramal SR 150 mg modified release tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "386858008",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 99,
+        "searched": "tramadol"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6365011000036109",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "alprazolam",
+      "generic": "Alprazolam",
+      "brand": "Xanax / Kalma",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Xanax",
+          "id": "5976011000036101",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Xanax 1 mg tablet",
+          "products": [
+            "Xanax 1 mg tablet",
+            "Xanax 250 microgram tablet",
+            "Xanax 500 microgram tablet",
+            "Xanax Tri-Score 2 mg tablet"
+          ]
+        },
+        {
+          "name": "Kalma",
+          "id": "5340011000036107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Kalma 1 mg tablet",
+          "products": [
+            "Kalma 1 mg tablet",
+            "Kalma 2 mg tablet",
+            "Kalma 250 microgram tablet",
+            "Kalma 500 microgram tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "386983007",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 32,
+        "searched": "alprazolam"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            8
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5976011000036101",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "prednisone",
+      "generic": "Prednisone",
+      "brand": "Panafcort / Sone",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Panafcort",
+          "id": "5401011000036100",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Panafcort 1 mg tablet",
+          "products": [
+            "Panafcort 1 mg tablet",
+            "Panafcort 25 mg tablet",
+            "Panafcort 5 mg tablet"
+          ]
+        },
+        {
+          "name": "Sone",
+          "id": "5886011000036104",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Sone 25 mg tablet",
+          "products": [
+            "Sone 25 mg tablet",
+            "Sone 5 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "116602009",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 6,
+        "searched": "prednisone"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5401011000036100",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "clopidogrel",
+      "generic": "Clopidogrel",
+      "brand": "Plavix / Iscover",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Plavix",
+          "id": "920165011000036109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Plavix 300 mg tablet",
+          "products": [
+            "Plavix 300 mg tablet",
+            "Plavix 75 mg tablet"
+          ]
+        },
+        {
+          "name": "Iscover",
+          "id": "80195011000036101",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Iscover 300 mg tablet",
+          "products": [
+            "Iscover 300 mg tablet",
+            "Iscover 75 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "386952008",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 65,
+        "searched": "clopidogrel"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "920165011000036109",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "aspirin",
+      "generic": "Acetylsalicylic acid (Aspirin)",
+      "brand": "Disprin / Aspro Clear",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Disprin",
+          "id": "65492011000036103",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Disprin Direct 300 mg chewable tablet",
+          "products": [
+            "Disprin Direct 300 mg chewable tablet",
+            "Disprin Extra Strength 500 mg dispersible tablet",
+            "Disprin Forte tablet",
+            "Disprin Max 500 mg tablet",
+            "Disprin Original 300 mg tablet",
+            "Disprin Regular 300 mg dispersible tablet"
+          ]
+        },
+        {
+          "name": "Aspro Clear",
+          "id": "54084011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Aspro Clear 300 mg effervescent tablet",
+          "products": [
+            "Aspro Clear 300 mg effervescent tablet",
+            "Aspro Clear Extra Strength 500 mg effervescent tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387458008",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 86,
+        "searched": "aspirin"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            6,
+            5,
+            4,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "65492011000036103",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "oxycodone",
+      "generic": "Oxycodone",
+      "brand": "OxyContin / Endone",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "OxyContin",
+          "id": "6511011000036106",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Oxycontin 10 mg modified release tablet",
+          "products": [
+            "Oxycontin 10 mg modified release tablet",
+            "Oxycontin 15 mg modified release tablet",
+            "Oxycontin 20 mg modified release tablet",
+            "Oxycontin 30 mg modified release tablet",
+            "Oxycontin 40 mg modified release tablet",
+            "Oxycontin 5 mg modified release tablet"
+          ]
+        },
+        {
+          "name": "Endone",
+          "id": "5776011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Endone 5 mg tablet",
+          "products": [
+            "Endone 5 mg tablet",
+            "Endone XR 10 mg modified release tablet",
+            "Endone XR 20 mg modified release tablet",
+            "Endone XR 40 mg modified release tablet",
+            "Endone XR 5 mg modified release tablet",
+            "Endone XR 80 mg modified release tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "55452001",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 232,
+        "searched": "oxycodone"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            8
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6511011000036106",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "methylphenidate",
+      "generic": "Methylphenidate",
+      "brand": "Ritalin / Concerta",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ritalin",
+          "id": "5898011000036104",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Ritalin 10 mg tablet",
+          "products": [
+            "Ritalin 10 mg tablet",
+            "Ritalin LA (Switzerland) 10 mg modified release capsule",
+            "Ritalin LA (Switzerland) 20 mg modified release capsule",
+            "Ritalin LA (Switzerland) 30 mg modified release capsule",
+            "Ritalin LA (Switzerland) 40 mg modified release capsule",
+            "Ritalin LA 10 mg modified release capsule"
+          ]
+        },
+        {
+          "name": "Concerta",
+          "id": "933525181000036102",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Concerta (Switzerland) 18 mg modified release tablet",
+          "products": [
+            "Concerta (Switzerland) 18 mg modified release tablet",
+            "Concerta (Switzerland) 27 mg modified release tablet",
+            "Concerta (Switzerland) 36 mg modified release tablet",
+            "Concerta (Switzerland) 54 mg modified release tablet",
+            "Concerta 18 mg modified release tablet",
+            "Concerta 27 mg modified release tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "373337007",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 61,
+        "searched": "methylphenidate"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            8
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5898011000036104",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "naproxen",
+      "generic": "Naproxen",
+      "brand": "Naprogesic / Naprosyn",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Naprogesic",
+          "id": "54213011000036100",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Naprogesic 275 mg tablet",
+          "products": [
+            "Naprogesic 275 mg tablet"
+          ]
+        },
+        {
+          "name": "Naprosyn",
+          "id": "5472011000036103",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Naprosyn 125 mg/5 mL oral liquid, 5 mL",
+          "products": [
+            "Naprosyn 125 mg/5 mL oral liquid, 5 mL",
+            "Naprosyn 250 mg tablet",
+            "Naprosyn 500 mg tablet",
+            "Naprosyn SR 1000 1 g modified release tablet",
+            "Naprosyn SR 750 mg modified release tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372588000",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 40,
+        "searched": "naproxen"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "54213011000036100",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "diclofenac-gel",
+      "generic": "Diclofenac (topical gel)",
+      "brand": "Voltaren Emulgel",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Voltaren Emulgel",
+          "id": "1036991000168109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Voltaren Emulgel 1.16% gel",
+          "products": [
+            "Voltaren Emulgel 1.16% gel",
+            "Voltaren Emulgel No Mess Applicator 1.16% gel"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "7034005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 97,
+        "searched": "diclofenac"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "1036991000168109",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "fexofenadine",
+      "generic": "Fexofenadine",
+      "brand": "Telfast",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Telfast",
+          "id": "6344011000036100",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Telfast 120 mg tablet",
+          "products": [
+            "Telfast 120 mg tablet",
+            "Telfast 180 mg tablet",
+            "Telfast 30 mg tablet",
+            "Telfast 30 mg/5 mL oral liquid, 5 mL",
+            "Telfast 6 to 11 Years 30 mg tablet",
+            "Telfast 60 mg capsule"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372522002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 53,
+        "searched": "fexofenadine"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "6344011000036100",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "guaifenesin",
+      "generic": "Guaifenesin",
+      "brand": "Robitussin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Robitussin",
+          "id": "80237011000036102",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Robitussin Chesty Cough 200 mg capsule",
+          "products": [
+            "Robitussin Chesty Cough 200 mg capsule",
+            "Robitussin Chesty Cough 200 mg/10 mL oral liquid, 10 mL",
+            "Robitussin Chesty Cough and Nasal Congestion PE oral liquid, 10 mL",
+            "Robitussin Chesty Cough and Nasal Congestion PS oral liquid, 10 mL",
+            "Robitussin Chesty Cough Forte oral liquid, 10 mL",
+            "Robitussin Cough and Chest Congestion oral liquid, 5 mL"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "87174009",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 50,
+        "searched": "guaifenesin"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "80237011000036102",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "dextromethorphan",
+      "generic": "Dextromethorphan",
+      "brand": "Vicks",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Vicks",
+          "id": "49161000036102",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Vicks Cough Honey 7.34 mg lozenge",
+          "products": [
+            "Vicks Cough Honey 7.34 mg lozenge"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387114001",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 1,
+        "searched": "dextromethorphan"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "49161000036102",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "oxymetazoline",
+      "generic": "Oxymetazoline (nasal spray)",
+      "brand": "Drixine",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Drixine",
+          "id": "4626011000036105",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Drixine Adult 0.05% nasal drops",
+          "products": [
+            "Drixine Adult 0.05% nasal drops",
+            "Drixine Adult 0.05% nasal spray",
+            "Drixine Decongestant 0.05% nasal spray",
+            "Drixine Metered Pump Decongestant 0.05% nasal spray",
+            "Drixine Metered Pump Decongestant Refill 0.05% nasal spray",
+            "Drixine No Drip Formula 0.05% nasal spray"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387158001",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 39,
+        "searched": "oxymetazoline"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "4626011000036105",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bismuth-subsalicylate",
+      "generic": "Bismuth subsalicylate",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": "82075003",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 0,
+        "searched": "bismuth subsalicylate"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": "unscheduled"
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "bismuth subsalicylate",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "calcium-carbonate",
+      "generic": "Calcium carbonate (antacid)",
+      "brand": "Quick-Eze / Rennie",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Quick-Eze",
+          "id": "833651000168100",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Quick-Eze chewable tablet",
+          "products": [
+            "Quick-Eze chewable tablet"
+          ]
+        },
+        {
+          "name": "Rennie",
+          "id": "933725181000036101",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Rennie Spearmint chewable tablet",
+          "products": [
+            "Rennie Spearmint chewable tablet",
+            "Rennie Spearmint No Added Sugar chewable tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387307005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 88,
+        "searched": "calcium carbonate"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": "unscheduled"
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "833651000168100",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "simeticone",
+      "generic": "Simeticone",
+      "brand": "Infacol / De-Gas",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Infacol",
+          "id": "65376011000036102",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Infacol 100 mg/mL oral liquid",
+          "products": [
+            "Infacol 100 mg/mL oral liquid",
+            "Infacol 40 mg/mL oral liquid"
+          ]
+        },
+        {
+          "name": "De-Gas",
+          "id": "65256011000036109",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "De-Gas 100 mg capsule",
+          "products": [
+            "De-Gas 100 mg capsule"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387442005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 21,
+        "searched": "simethicone"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": "unscheduled"
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "65376011000036102",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oral-rehydration-salts",
+      "generic": "Oral rehydration salts",
+      "brand": "Hydralyte / Gastrolyte",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Hydralyte",
+          "id": "1311721000168108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Hydralyte Effervescent Tablets Apple Blackcurrant effervescent tablet",
+          "products": [
+            "Hydralyte Effervescent Tablets Apple Blackcurrant effervescent tablet",
+            "Hydralyte Effervescent Tablets Colour Free Lemonade effervescent tablet",
+            "Hydralyte Effervescent Tablets Lemon Lime effervescent tablet",
+            "Hydralyte Effervescent Tablets Orange effervescent tablet",
+            "Hydralyte Effervescent Tablets Strawberry Kiwi effervescent tablet",
+            "Hydralyte Ice Block Apple/Blackcurrant oral liquid, 62.5 mL sachet"
+          ]
+        },
+        {
+          "name": "Gastrolyte",
+          "id": "871681000168106",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Gastrolyte Blackcurrant effervescent tablet",
+          "products": [
+            "Gastrolyte Blackcurrant effervescent tablet",
+            "Gastrolyte Citrus effervescent tablet",
+            "Gastrolyte Fruit powder for oral liquid, 4.9 g sachet",
+            "Gastrolyte Lemon effervescent tablet",
+            "Gastrolyte Natural powder for oral liquid, 4.9 g sachet",
+            "Gastrolyte Orange powder for oral liquid, 5.2 g sachet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387390002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 322,
+        "searched": "sodium chloride"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": "unscheduled"
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "1311721000168108",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bisacodyl",
+      "generic": "Bisacodyl",
+      "brand": "Dulcolax",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dulcolax",
+          "id": "5276011000036100",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Dulcolax 10 mg suppository",
+          "products": [
+            "Dulcolax 10 mg suppository",
+            "Dulcolax 5 mg enteric tablet",
+            "Dulcolax for Children 5 mg suppository"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387075009",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 16,
+        "searched": "bisacodyl"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5276011000036100",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "polyethylene-glycol",
+      "generic": "Polyethylene glycol 3350 (macrogol)",
+      "brand": "OsmoLax / Movicol",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "OsmoLax",
+          "id": "87345011000036106",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Osmolax 1 g/g powder for oral liquid",
+          "products": [
+            "Osmolax 1 g/g powder for oral liquid",
+            "Osmolax Relief 1 g/g powder for oral liquid",
+            "Osmolax Relief 17 g powder for oral liquid, sachet",
+            "Osmolax Relief Children's Pack 1 g/g powder for oral liquid"
+          ]
+        },
+        {
+          "name": "Movicol",
+          "id": "674001000168102",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Movicol Chocolate powder for oral liquid, 1 sachet",
+          "products": [
+            "Movicol Chocolate powder for oral liquid, 1 sachet",
+            "Movicol Flavour Free powder for oral liquid, 1 sachet",
+            "Movicol Junior Chocolate powder for oral liquid, sachet",
+            "Movicol Junior Flavour Free powder for oral liquid, 1 sachet",
+            "Movicol Junior Lemon Lime powder for oral liquid, 1 sachet",
+            "Movicol Lemon Lime powder for oral liquid, sachet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "712566007",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 41,
+        "searched": "macrogol-3350"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "87345011000036106",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "meclozine",
+      "generic": "Meclozine",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": "372879002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 0,
+        "searched": "meclizine"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": "MIXED",
+        "result": "na",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "meclizine",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrocortisone-cream",
+      "generic": "Hydrocortisone (cream)",
+      "brand": "DermAid / Sigmacort",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "DermAid",
+          "id": "53710011000036102",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Dermaid 0.5% cream",
+          "products": [
+            "Dermaid 0.5% cream",
+            "Dermaid 1% cream",
+            "Dermaid 1% gel",
+            "Dermaid 1% solution",
+            "Dermaid 1% spray",
+            "Dermaid Soft 0.5% cream"
+          ]
+        },
+        {
+          "name": "Sigmacort",
+          "id": "1573061000168107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Sigmacort 0.5% cream",
+          "products": [
+            "Sigmacort 0.5% cream",
+            "Sigmacort 1% cream",
+            "Sigmacort 1% ointment"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "396458002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 76,
+        "searched": "hydrocortisone"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "53710011000036102",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry PHARMACY, registry MIXED"
+      ]
+    },
+    {
+      "id": "clotrimazole",
+      "generic": "Clotrimazole",
+      "brand": "Canesten",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Canesten",
+          "id": "53975011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Canesten Clotrimazole 1% cream",
+          "products": [
+            "Canesten Clotrimazole 1% cream",
+            "Canesten Clotrimazole 1% lotion",
+            "Canesten Clotrimazole 1% solution",
+            "Canesten Clotrimazole Anti-Fungal 1% cream",
+            "Canesten Clotrimazole Thrush 1 Day 10% vaginal cream",
+            "Canesten Clotrimazole Thrush Treatment 3 Day 2% vaginal cream"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387325003",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 96,
+        "searched": "clotrimazole"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            6,
+            4,
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "53975011000036108",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "antibiotic-ointment",
+      "generic": "Bacitracin / Neomycin / Polymyxin B (antibiotic ointment)",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "5220000",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 1,
+        "searched": "bacitracin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5220000",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "doxylamine",
+      "generic": "Doxylamine",
+      "brand": "Restavit / Dozile",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Restavit",
+          "id": "53827011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Restavit 25 mg tablet",
+          "products": [
+            "Restavit 25 mg tablet"
+          ]
+        },
+        {
+          "name": "Dozile",
+          "id": "54011011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Dozile 25 mg capsule",
+          "products": [
+            "Dozile 25 mg capsule",
+            "Dozile 25 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "44068004",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 78,
+        "searched": "doxylamine"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "53827011000036108",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry PHARMACY, registry MIXED"
+      ]
+    },
+    {
+      "id": "levonorgestrel",
+      "generic": "Levonorgestrel (emergency contraception)",
+      "brand": "Postinor-1 / NorLevo",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Postinor-1",
+          "id": "53914011000036102",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Postinor-1 1.5 mg tablet",
+          "products": [
+            "Postinor-1 1.5 mg tablet"
+          ]
+        },
+        {
+          "name": "NorLevo",
+          "id": "53664011000036104",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Norlevo 750 microgram tablet",
+          "products": [
+            "Norlevo 750 microgram tablet",
+            "Norlevo-1 1.5 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "126109000",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 53,
+        "searched": "levonorgestrel"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "53914011000036102",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry PHARMACY, registry MIXED"
+      ]
+    },
+    {
+      "id": "atovaquone-proguanil",
+      "generic": "Atovaquone / Proguanil",
+      "brand": "Malarone",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Malarone",
+          "id": "40169011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Malarone 250/100 tablet",
+          "products": [
+            "Malarone 250/100 tablet",
+            "Malarone Junior 62.5/25 tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "386899002",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 8,
+        "searched": "atovaquone"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "40169011000036108",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "doxycycline",
+      "generic": "Doxycycline",
+      "brand": "Doryx / Vibra-Tabs",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Doryx",
+          "id": "4456011000036107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Doryx 100 mg modified release capsule",
+          "products": [
+            "Doryx 100 mg modified release capsule",
+            "Doryx 50 mg modified release capsule"
+          ]
+        },
+        {
+          "name": "Vibra-Tabs",
+          "id": "5529011000036102",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Vibra-Tabs 50 mg tablet",
+          "products": [
+            "Vibra-Tabs 50 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372478003",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 47,
+        "searched": "doxycycline"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "4456011000036107",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "azithromycin",
+      "generic": "Azithromycin",
+      "brand": "Zithromax",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zithromax",
+          "id": "20311000036107",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zithromax 200 mg/5 mL powder for oral liquid, 5 mL",
+          "products": [
+            "Zithromax 200 mg/5 mL powder for oral liquid, 5 mL",
+            "Zithromax 250 mg capsule",
+            "Zithromax 250 mg tablet",
+            "Zithromax 500 mg tablet",
+            "Zithromax 600 mg tablet",
+            "Zithromax IV 500 mg powder for injection, 500 mg vial"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387531004",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 28,
+        "searched": "azithromycin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "20311000036107",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ciprofloxacin",
+      "generic": "Ciprofloxacin",
+      "brand": "Ciproxin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ciproxin",
+          "id": "5064011000036108",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Ciproxin 250 mg tablet",
+          "products": [
+            "Ciproxin 250 mg tablet",
+            "Ciproxin 500 mg tablet",
+            "Ciproxin 750 mg tablet",
+            "Ciproxin HC ear drops",
+            "Ciproxin IV 100 mg/50 mL injection, 50 mL vial",
+            "Ciproxin IV 200 mg/100 mL injection, 100 mL vial"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372840008",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 105,
+        "searched": "ciprofloxacin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "5064011000036108",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "acetazolamide",
+      "generic": "Acetazolamide",
+      "brand": "Diamox",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Diamox",
+          "id": "4879011000036106",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Diamox 250 mg tablet",
+          "products": [
+            "Diamox 250 mg tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372709008",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 2,
+        "searched": "acetazolamide"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "4879011000036106",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "scopolamine",
+      "generic": "Scopolamine (motion-sickness patch)",
+      "brand": "Kwells (tablets)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Kwells",
+          "id": "1163801000168103",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Kwells 300 microgram chewable tablet",
+          "products": [
+            "Kwells 300 microgram chewable tablet",
+            "Kwells Kids 150 microgram chewable tablet"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387477005",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 10,
+        "searched": "hyoscine hydrobromide"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            2
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "1163801000168103",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry OTC, registry MIXED"
+      ]
+    },
+    {
+      "id": "ondansetron",
+      "generic": "Ondansetron",
+      "brand": "Zofran",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zofran",
+          "id": "40166011000036104",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zofran 16 mg suppository",
+          "products": [
+            "Zofran 16 mg suppository",
+            "Zofran 24 mg tablet",
+            "Zofran 4 mg tablet",
+            "Zofran 4 mg/2 mL injection, 2 mL ampoule",
+            "Zofran 4 mg/2 mL injection, 2 mL syringe",
+            "Zofran 4 mg/5 mL oral liquid, 5 mL"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "372487007",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 163,
+        "searched": "ondansetron"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "40166011000036104",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "epinephrine",
+      "generic": "Epinephrine (adrenaline auto-injector)",
+      "brand": "EpiPen / Anapen",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "EpiPen",
+          "id": "1211181000168100",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Epipen Auto-Injector 300 microgram/0.3 mL injection, 0.3 mL pen device",
+          "products": [
+            "Epipen Auto-Injector 300 microgram/0.3 mL injection, 0.3 mL pen device",
+            "Epipen Jr Auto-Injector 150 microgram/0.3 mL injection, 0.3 mL pen device"
+          ]
+        },
+        {
+          "name": "Anapen",
+          "id": "1211071000168104",
+          "url": "https://www.healthterminologies.gov.au/",
+          "confirmed": true,
+          "note": null,
+          "matched": "Anapen Auto-Injector 150 microgram/0.3 mL injection, 0.3 mL pen device",
+          "products": [
+            "Anapen Auto-Injector 150 microgram/0.3 mL injection, 0.3 mL pen device",
+            "Anapen Auto-Injector 300 microgram/0.3 mL injection, 0.3 mL pen device",
+            "Anapen Auto-Injector 500 microgram/0.3 mL injection, 0.3 mL pen device",
+            "Anapen Junior Auto-Injector 150 microgram/0.3 mL injection, 0.3 mL pen device"
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "387362001",
+        "url": "https://www.healthterminologies.gov.au/",
+        "registeredProducts": 79,
+        "searched": "adrenaline (epinephrine)"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 index",
+          "schedules": [
+            4,
+            3
+          ]
+        }
+      },
+      "verified": {
+        "registry": "Australian Medicines Terminology and Poisons Standard",
+        "id": "1211181000168100",
+        "url": "https://www.healthterminologies.gov.au/",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry PHARMACY, registry MIXED"
+      ]
+    }
+  ]
+}

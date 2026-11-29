@@ -42,6 +42,8 @@ const FOOTNOTES: Partial<Record<CountryCode, string[]>> = {
   ],
   ES: ['In Spain, all medicines are sold in pharmacies only and kept behind the counter. For ones that need no prescription, just ask the pharmacist at the counter.'],
   DE: ['In Germany, medicines that need no prescription are still kept behind the pharmacy counter. Ask the pharmacist (Apotheke) for them; you will not find them on a shelf or in a supermarket.'],
+  AU: ['In Australia, pharmacies dispense medicines in the manufacturer’s original pack, not counted out by the tablet. A prescription is filled in whole packs, so the quantity you get depends on the pack sizes sold here.'],
+  KR: ['In South Korea, medicines that need no prescription are sold in pharmacies (약국, yakguk), where you ask the pharmacist for them. A few, such as Tylenol, are also sold at convenience stores.'],
 };
 
 // Most restrictive first, so the risky ones lead the summary.

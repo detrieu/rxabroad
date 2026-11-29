@@ -1,0 +1,4899 @@
+{
+  "country": "KR",
+  "registry": "MFDS drug database (nedrug, South Korea)",
+  "registryVersion": null,
+  "checked": "2026-11-28",
+  "summary": {
+    "entries": 82,
+    "brandEntries": 58,
+    "brandEntriesConfirmed": 58,
+    "brandNames": 63,
+    "brandNamesConfirmed": 63,
+    "verified": 80,
+    "verifiedAbsent": 2,
+    "statusAgree": 77,
+    "statusDiffer": 1,
+    "statusNotComparable": 4,
+    "confidenceRaised": 0,
+    "flagged": 3
+  },
+  "entries": [
+    {
+      "id": "paracetamol",
+      "generic": "Paracetamol",
+      "brand": "Tylenol (타이레놀)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tylenol",
+          "id": "202200407",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200407",
+          "confirmed": true,
+          "note": null,
+          "matched": "타이레놀8시간이알서방정(아세트아미노펜)",
+          "products": [
+            {
+              "licence": "202200407",
+              "product": "타이레놀8시간이알서방정(아세트아미노펜)",
+              "legal": "NO_RX"
+            },
+            {
+              "licence": "202201300",
+              "product": "타이레놀산500밀리그램(아세트아미노펜)",
+              "legal": "NO_RX"
+            },
+            {
+              "licence": "202106092",
+              "product": "타이레놀정500밀리그람(아세트아미노펜)",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202002523",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002523",
+        "registeredProducts": 545,
+        "searched": "acetaminophen"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "202200407",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200407",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ibuprofen",
+      "generic": "Ibuprofen",
+      "brand": "Brufen (부루펜)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Brufen",
+          "id": "197700120",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197700120",
+          "confirmed": true,
+          "note": null,
+          "matched": "부루펜정200밀리그램(이부프로펜)",
+          "products": [
+            {
+              "licence": "197700120",
+              "product": "부루펜정200밀리그램(이부프로펜)",
+              "legal": "NO_RX"
+            },
+            {
+              "licence": "198300343",
+              "product": "부루펜정400밀리그램(이부프로펜)",
+              "legal": "NO_RX"
+            },
+            {
+              "licence": "198601920",
+              "product": "어린이부루펜시럽(이부프로펜)",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202302051",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302051",
+        "registeredProducts": 169,
+        "searched": "ibuprofen"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "197700120",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197700120",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "loratadine",
+      "generic": "Loratadine",
+      "brand": "Clarityne (클라리틴)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Clarityne",
+          "id": "200905692",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905692",
+          "confirmed": true,
+          "note": null,
+          "matched": "클라리틴정(로라타딘)",
+          "products": [
+            {
+              "licence": "200905692",
+              "product": "클라리틴정(로라타딘)",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "199802138",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199802138",
+        "registeredProducts": 20,
+        "searched": "loratadine"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200905692",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905692",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "cetirizine",
+      "generic": "Cetirizine",
+      "brand": "Zyrtec (지르텍)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zyrtec",
+          "id": "200610765",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200610765",
+          "confirmed": true,
+          "note": null,
+          "matched": "지르텍정(세티리진염산염)",
+          "products": [
+            {
+              "licence": "200610765",
+              "product": "지르텍정(세티리진염산염)",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202201616",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201616",
+        "registeredProducts": 63,
+        "searched": "cetirizine"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200610765",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200610765",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "diphenhydramine",
+      "generic": "Diphenhydramine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "202502075",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502075",
+        "registeredProducts": 27,
+        "searched": "diphenhydramine"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 13
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "202502075",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502075",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "loperamide",
+      "generic": "Loperamide",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "202500070",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500070",
+        "registeredProducts": 10,
+        "searched": "loperamide"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "202500070",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500070",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "omeprazole",
+      "generic": "Omeprazole",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "201706222",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706222",
+        "registeredProducts": 40,
+        "searched": "omeprazole"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 34
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201706222",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706222",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "pseudoephedrine",
+      "generic": "Pseudoephedrine",
+      "brand": "Sudafed (슈다페드)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Sudafed",
+          "id": "197900575",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197900575",
+          "confirmed": true,
+          "note": null,
+          "matched": "슈다페드정(슈도에페드린염산염)",
+          "products": [
+            {
+              "licence": "197900575",
+              "product": "슈다페드정(슈도에페드린염산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "198601398",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198601398",
+        "registeredProducts": 307,
+        "searched": "pseudoephedrine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "197900575",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197900575",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "melatonin",
+      "generic": "Melatonin",
+      "brand": "Circadin (서카딘)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Circadin",
+          "id": "202602050",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602050",
+          "confirmed": true,
+          "note": null,
+          "matched": "서카딘서방정2mg(멜라토닌)",
+          "products": [
+            {
+              "licence": "202602050",
+              "product": "서카딘서방정2mg(멜라토닌)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202500950",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500950",
+        "registeredProducts": 25,
+        "searched": "melatonin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "202602050",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602050",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "dimenhydrinate",
+      "generic": "Dimenhydrinate",
+      "brand": "Bonaling-A (보나링에이)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Bonaling-A",
+          "id": "197000076",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197000076",
+          "confirmed": true,
+          "note": null,
+          "matched": "보나링에이정(디멘히드리네이트)",
+          "products": [
+            {
+              "licence": "197000076",
+              "product": "보나링에이정(디멘히드리네이트)",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202400578",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400578",
+        "registeredProducts": 35,
+        "searched": "dimenhydrinate"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "197000076",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197000076",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amoxicillin",
+      "generic": "Amoxicillin",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "200203496",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200203496",
+        "registeredProducts": 348,
+        "searched": "amoxicillin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 25
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200203496",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200203496",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "metformin",
+      "generic": "Metformin",
+      "brand": "Glucophage (글루코파지)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Glucophage",
+          "id": "201002150",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201002150",
+          "confirmed": true,
+          "note": null,
+          "matched": "글루코파지엑스알1000밀리그램서방정(메트포르민염산염)",
+          "products": [
+            {
+              "licence": "201002150",
+              "product": "글루코파지엑스알1000밀리그램서방정(메트포르민염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200511029",
+              "product": "글루코파지엑스알서방정500mg(메트포르민염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200807809",
+              "product": "글루코파지정1000밀리그램(메트포르민염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200401014",
+              "product": "글루코파지정250밀리그램(메트포르민염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200401015",
+              "product": "글루코파지정500밀리그램(메트포르민염산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201600170",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201600170",
+        "registeredProducts": 1327,
+        "searched": "metformin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201002150",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201002150",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "sertraline",
+      "generic": "Sertraline",
+      "brand": "Zoloft (졸로푸트)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zoloft",
+          "id": "201007672",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201007672",
+          "confirmed": true,
+          "note": null,
+          "matched": "졸로푸트정100밀리그램(설트랄린염산염)",
+          "products": [
+            {
+              "licence": "201007672",
+              "product": "졸로푸트정100밀리그램(설트랄린염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200511068",
+              "product": "졸로푸트정50밀리그람(설트랄린염산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200410506",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410506",
+        "registeredProducts": 21,
+        "searched": "sertraline"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201007672",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201007672",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "albuterol",
+      "generic": "Salbutamol",
+      "brand": "Ventolin (벤토린)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ventolin",
+          "id": "199907319",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199907319",
+          "confirmed": true,
+          "note": null,
+          "matched": "벤토린네뷸2.5mg(살부타몰황산염)",
+          "products": [
+            {
+              "licence": "199907319",
+              "product": "벤토린네뷸2.5mg(살부타몰황산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "199906869",
+              "product": "벤토린에보할러(살부타몰황산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200209634",
+              "product": "벤토린흡입액(살부타몰황산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "199907319",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199907319",
+        "registeredProducts": 4,
+        "searched": "salbutamol"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "199907319",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199907319",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "atorvastatin",
+      "generic": "Atorvastatin",
+      "brand": "Lipitor (리피토)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lipitor",
+          "id": "200410090",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410090",
+          "confirmed": true,
+          "note": null,
+          "matched": "리피토정10밀리그램(아토르바스타틴칼슘삼수화물)",
+          "products": [
+            {
+              "licence": "200410090",
+              "product": "리피토정10밀리그램(아토르바스타틴칼슘삼수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200410085",
+              "product": "리피토정20밀리그램(아토르바스타틴칼슘삼수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200410086",
+              "product": "리피토정40밀리그램(아토르바스타틴칼슘삼수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200711422",
+              "product": "리피토정80밀리그램(아토르바스타틴칼슘삼수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "202101399",
+              "product": "리피토플러스정10/20밀리그램",
+              "legal": "RX"
+            },
+            {
+              "licence": "202101398",
+              "product": "리피토플러스정10/40밀리그램",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201906902",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906902",
+        "registeredProducts": 653,
+        "searched": "atorvastatin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200410090",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410090",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "levothyroxine",
+      "generic": "Levothyroxine",
+      "brand": "Synthroid (씬지로이드)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Synthroid",
+          "id": "201903264",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903264",
+          "confirmed": true,
+          "note": null,
+          "matched": "씬지로이드정0.025밀리그램(레보티록신나트륨수화물)",
+          "products": [
+            {
+              "licence": "201903264",
+              "product": "씬지로이드정0.025밀리그램(레보티록신나트륨수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201902912",
+              "product": "씬지로이드정0.0375밀리그램(레보티록신나트륨수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200401821",
+              "product": "씬지로이드정0.05밀리그램(레보티록신나트륨수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201605340",
+              "product": "씬지로이드정0.075밀리그램(레보티록신나트륨수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201900107",
+              "product": "씬지로이드정0.112밀리그램(레보티록신나트륨수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200501664",
+              "product": "씬지로이드정0.15밀리그램(레보티록신나트륨수화물)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201903264",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903264",
+        "registeredProducts": 17,
+        "searched": "levothyroxine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 8
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201903264",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903264",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "lisinopril",
+      "generic": "Lisinopril",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "199002095",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199002095",
+        "registeredProducts": 1,
+        "searched": "lisinopril"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "199002095",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199002095",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amlodipine",
+      "generic": "Amlodipine",
+      "brand": "Norvasc (노바스크)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Norvasc",
+          "id": "201405857",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405857",
+          "confirmed": true,
+          "note": null,
+          "matched": "노바스칸정(암로디핀베실산염)",
+          "products": [
+            {
+              "licence": "201405857",
+              "product": "노바스칸정(암로디핀베실산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200811406",
+              "product": "노바스크정10밀리그램(암로디핀베실산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201900838",
+              "product": "노바스크정2.5밀리그램(암로디핀베실산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200610660",
+              "product": "노바스크정5밀리그람(암로디핀베실산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201906902",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201906902",
+        "registeredProducts": 1408,
+        "searched": "amlodipine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201405857",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405857",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "metoprolol",
+      "generic": "Metoprolol",
+      "brand": "Betaloc (베타록)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Betaloc",
+          "id": "198100126",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198100126",
+          "confirmed": true,
+          "note": null,
+          "matched": "베타록정(메토프롤롤타르타르산염)",
+          "products": [
+            {
+              "licence": "198100126",
+              "product": "베타록정(메토프롤롤타르타르산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "198100126",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198100126",
+        "registeredProducts": 1,
+        "searched": "metoprolol"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "198100126",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198100126",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "losartan",
+      "generic": "Losartan",
+      "brand": "Cozaar (코자)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Cozaar",
+          "id": "201902235",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902235",
+          "confirmed": true,
+          "note": null,
+          "matched": "코자뉴정50mg(로사르탄칼륨)",
+          "products": [
+            {
+              "licence": "201902235",
+              "product": "코자뉴정50mg(로사르탄칼륨)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201902543",
+              "product": "코자로탄정(로사르탄칼륨)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201902149",
+              "product": "코자로탄정100mg(로사르탄칼륨)",
+              "legal": "RX"
+            },
+            {
+              "licence": "202004054",
+              "product": "코자로탄플러스에프정",
+              "legal": "RX"
+            },
+            {
+              "licence": "202004055",
+              "product": "코자로탄플러스정",
+              "legal": "RX"
+            },
+            {
+              "licence": "202009024",
+              "product": "코자로탄플러스프로정",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200500391",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500391",
+        "registeredProducts": 292,
+        "searched": "losartan"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 12
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201902235",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902235",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "gabapentin",
+      "generic": "Gabapentin",
+      "brand": "Neurontin (뉴론틴)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Neurontin",
+          "id": "200605253",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200605253",
+          "confirmed": true,
+          "note": null,
+          "matched": "뉴론틴정600밀리그램(가바펜틴)",
+          "products": [
+            {
+              "licence": "200605253",
+              "product": "뉴론틴정600밀리그램(가바펜틴)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200606183",
+              "product": "뉴론틴정800밀리그램(가바펜틴)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200511064",
+              "product": "뉴론틴캡슐100밀리그램(가바펜틴)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200511066",
+              "product": "뉴론틴캡슐300밀리그램(가바펜틴)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200511065",
+              "product": "뉴론틴캡슐400밀리그램(가바펜틴)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202001336",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001336",
+        "registeredProducts": 137,
+        "searched": "gabapentin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200605253",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200605253",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "rosuvastatin",
+      "generic": "Rosuvastatin",
+      "brand": "Crestor (크레스토)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Crestor",
+          "id": "200210097",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210097",
+          "confirmed": true,
+          "note": null,
+          "matched": "크레스토정10밀리그램(로수바스타틴칼슘)",
+          "products": [
+            {
+              "licence": "200210097",
+              "product": "크레스토정10밀리그램(로수바스타틴칼슘)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200410326",
+              "product": "크레스토정20밀리그램(로수바스타틴칼슘)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200511256",
+              "product": "크레스토정5밀리그램(로수바스타틴칼슘)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202008537",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202008537",
+        "registeredProducts": 918,
+        "searched": "rosuvastatin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200210097",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210097",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "pantoprazole",
+      "generic": "Pantoprazole",
+      "brand": "Pantoloc (판토록)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Pantoloc",
+          "id": "201006492",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201006492",
+          "confirmed": true,
+          "note": null,
+          "matched": "판토록정20밀리그램(판토프라졸나트륨세스키히드레이트)",
+          "products": [
+            {
+              "licence": "201006492",
+              "product": "판토록정20밀리그램(판토프라졸나트륨세스키히드레이트)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201006491",
+              "product": "판토록정40밀리그램(판토프라졸나트륨세스키히드레이트)",
+              "legal": "RX"
+            },
+            {
+              "licence": "199906907",
+              "product": "판토록주사(판토프라졸나트륨세스키히드레이트)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201206431",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201206431",
+        "registeredProducts": 43,
+        "searched": "pantoprazole"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201006492",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201006492",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "escitalopram",
+      "generic": "Escitalopram",
+      "brand": "Lexapro (렉사프로)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lexapro",
+          "id": "200410513",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410513",
+          "confirmed": true,
+          "note": null,
+          "matched": "렉사프로정10밀리그람(에스시탈로프람옥살산염)",
+          "products": [
+            {
+              "licence": "200410513",
+              "product": "렉사프로정10밀리그람(에스시탈로프람옥살산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201206335",
+              "product": "렉사프로정15밀리그램(에스시탈로프람옥살산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200905339",
+              "product": "렉사프로정20밀리그람 (에스시탈로프람옥살산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200410512",
+              "product": "렉사프로정5밀리그람(에스시탈로프람옥살산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201902045",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902045",
+        "registeredProducts": 101,
+        "searched": "escitalopram"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200410513",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410513",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amphetamine",
+      "generic": "Amphetamine / Dextroamphetamine",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://nedrug.mfds.go.kr/searchDrug",
+        "registeredProducts": 0,
+        "searched": "amphetamine"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "amphetamine",
+        "url": "https://nedrug.mfds.go.kr/searchDrug",
+        "checked": "2026-11-28",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrochlorothiazide",
+      "generic": "Hydrochlorothiazide",
+      "brand": "Dichlozid (다이크로짇)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dichlozid",
+          "id": "196000008",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=196000008",
+          "confirmed": true,
+          "note": null,
+          "matched": "다이크로짇정(히드로클로로티아지드)",
+          "products": [
+            {
+              "licence": "196000008",
+              "product": "다이크로짇정(히드로클로로티아지드)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200904344",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200904344",
+        "registeredProducts": 448,
+        "searched": "hydrochlorothiazide"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "196000008",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=196000008",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bupropion",
+      "generic": "Bupropion",
+      "brand": "Wellbutrin (웰부트린)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Wellbutrin",
+          "id": "200702571",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702571",
+          "confirmed": true,
+          "note": null,
+          "matched": "웰부트린엑스엘정150밀리그램(부프로피온염산염)",
+          "products": [
+            {
+              "licence": "200702571",
+              "product": "웰부트린엑스엘정150밀리그램(부프로피온염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200702570",
+              "product": "웰부트린엑스엘정300밀리그램(부프로피온염산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200801900",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801900",
+        "registeredProducts": 10,
+        "searched": "bupropion"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200702571",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702571",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fluoxetine",
+      "generic": "Fluoxetine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "200500416",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500416",
+        "registeredProducts": 106,
+        "searched": "fluoxetine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 106
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200500416",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500416",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "semaglutide",
+      "generic": "Semaglutide",
+      "brand": "Ozempic (오젬픽) / Wegovy (위고비)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ozempic",
+          "id": "202201737",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201737",
+          "confirmed": true,
+          "note": null,
+          "matched": "오젬픽프리필드펜(세마글루티드)",
+          "products": [
+            {
+              "licence": "202201737",
+              "product": "오젬픽프리필드펜(세마글루티드)",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Wegovy",
+          "id": "202301388",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202301388",
+          "confirmed": true,
+          "note": null,
+          "matched": "위고비프리필드펜0.25(세마글루티드), 위고비프리필드펜0.5(0.68mg/mL, 3mL)(세마글루티드)",
+          "products": [
+            {
+              "licence": "202301388",
+              "product": "위고비프리필드펜0.25(세마글루티드), 위고비프리필드펜0.5(0.68mg/mL, 3mL)(세마글루티드)",
+              "legal": "RX"
+            },
+            {
+              "licence": "202301387",
+              "product": "위고비프리필드펜0.5(세마글루티드)",
+              "legal": "RX"
+            },
+            {
+              "licence": "202301386",
+              "product": "위고비프리필드펜1.0(세마글루티드)",
+              "legal": "RX"
+            },
+            {
+              "licence": "202301385",
+              "product": "위고비프리필드펜1.7(세마글루티드)",
+              "legal": "RX"
+            },
+            {
+              "licence": "202301384",
+              "product": "위고비프리필드펜2.4(세마글루티드)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202201785",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201785",
+        "registeredProducts": 8,
+        "searched": "semaglutide"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "202201737",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201737",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "montelukast",
+      "generic": "Montelukast",
+      "brand": "Singulair (싱귤레어)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Singulair",
+          "id": "200307987",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200307987",
+          "confirmed": true,
+          "note": null,
+          "matched": "싱귤레어세립4밀리그램(몬테루카스트나트륨)",
+          "products": [
+            {
+              "licence": "200307987",
+              "product": "싱귤레어세립4밀리그램(몬테루카스트나트륨)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200009063",
+              "product": "싱귤레어정10밀리그램(몬테루카스트나트륨)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200109139",
+              "product": "싱귤레어츄정4밀리그램(몬테루카스트나트륨)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200009062",
+              "product": "싱귤레어츄정5밀리그램(몬테루카스트나트륨)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201701987",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201701987",
+        "registeredProducts": 219,
+        "searched": "montelukast"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200307987",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200307987",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "trazodone",
+      "generic": "Trazodone",
+      "brand": "Trittico (트리티코)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Trittico",
+          "id": "199200407",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199200407",
+          "confirmed": true,
+          "note": null,
+          "matched": "트리티코서방정75밀리그람(트라조돈염산염)",
+          "products": [
+            {
+              "licence": "199200407",
+              "product": "트리티코서방정75밀리그람(트라조돈염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "198200118",
+              "product": "트리티코정25밀리그람(트라조돈염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "198200117",
+              "product": "트리티코정50밀리그람(트라조돈염산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201404400",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201404400",
+        "registeredProducts": 7,
+        "searched": "trazodone"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "199200407",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199200407",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "simvastatin",
+      "generic": "Simvastatin",
+      "brand": "Zocor (조코)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zocor",
+          "id": "201707670",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707670",
+          "confirmed": true,
+          "note": null,
+          "matched": "조코나정20밀리그램(심바스타틴)",
+          "products": [
+            {
+              "licence": "201707670",
+              "product": "조코나정20밀리그램(심바스타틴)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200404196",
+              "product": "조코나정40밀리그람(심바스타틴)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200807527",
+              "product": "조코정20밀리그램(심바스타틴)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200807528",
+              "product": "조코정40밀리그램(심바스타틴)",
+              "legal": "RX"
+            },
+            {
+              "licence": "202003232",
+              "product": "조코토린정10/10밀리그램",
+              "legal": "RX"
+            },
+            {
+              "licence": "202003233",
+              "product": "조코토린정10/20밀리그램",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201800820",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201800820",
+        "registeredProducts": 112,
+        "searched": "simvastatin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201707670",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707670",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "tamsulosin",
+      "generic": "Tamsulosin",
+      "brand": "Harnal D (하루날디)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Harnal D",
+          "id": "200606210",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200606210",
+          "confirmed": true,
+          "note": null,
+          "matched": "하루날디정0.2밀리그램(탐스로신염산염)",
+          "products": [
+            {
+              "licence": "200606210",
+              "product": "하루날디정0.2밀리그램(탐스로신염산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201606202",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201606202",
+        "registeredProducts": 163,
+        "searched": "tamsulosin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200606210",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200606210",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrocodone",
+      "generic": "Hydrocodone / Paracetamol combination",
+      "brand": "Hycodone (하이코돈)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Hycodone",
+          "id": "201202411",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201202411",
+          "confirmed": true,
+          "note": null,
+          "matched": "하이코돈정5.0밀리그램",
+          "products": [
+            {
+              "licence": "201202411",
+              "product": "하이코돈정5.0밀리그램",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "201202412",
+              "product": "하이코돈정7.5밀리그램",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201202411",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201202411",
+        "registeredProducts": 2,
+        "searched": "hydrocodone"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "CONTROLLED": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201202411",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201202411",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fluticasone",
+      "generic": "Fluticasone",
+      "brand": "Avamys (아바미스) / Flixotide (후릭소타이드)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Avamys",
+          "id": "200805432",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805432",
+          "confirmed": true,
+          "note": null,
+          "matched": "아바미스나잘스프레이(미분화플루티카손푸로에이트)",
+          "products": [
+            {
+              "licence": "200805432",
+              "product": "아바미스나잘스프레이(미분화플루티카손푸로에이트)",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Flixotide",
+          "id": "199604660",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199604660",
+          "confirmed": true,
+          "note": null,
+          "matched": "후릭소타이드디스커스100마이크로그램(플루티카손프로피오네이트(미분화))",
+          "products": [
+            {
+              "licence": "199604660",
+              "product": "후릭소타이드디스커스100마이크로그램(플루티카손프로피오네이트(미분화))",
+              "legal": "RX"
+            },
+            {
+              "licence": "199604661",
+              "product": "후릭소타이드디스커스250마이크로그램(플루티카손프로피오네이트(미분화))",
+              "legal": "RX"
+            },
+            {
+              "licence": "200307778",
+              "product": "후릭소타이드주니어에보할러50마이크로그램(플루티카손프로피오네이트(미분화))",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201501017",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501017",
+        "registeredProducts": 20,
+        "searched": "fluticasone"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200805432",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805432",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "meloxicam",
+      "generic": "Meloxicam",
+      "brand": "Mobic (모빅)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Mobic",
+          "id": "201402414",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402414",
+          "confirmed": true,
+          "note": null,
+          "matched": "모빅스캄캡슐(멜록시캄)",
+          "products": [
+            {
+              "licence": "201402414",
+              "product": "모빅스캄캡슐(멜록시캄)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201306346",
+              "product": "모빅시캄캡슐(멜록시캄)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201402969",
+              "product": "모빅캄캡슐(멜록시캄)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200900845",
+              "product": "모빅캡슐15밀리그램(멜록시캄)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200900844",
+              "product": "모빅캡슐7.5밀리그램(멜록시캄)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201903721",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903721",
+        "registeredProducts": 99,
+        "searched": "meloxicam"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201402414",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402414",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "apixaban",
+      "generic": "Apixaban",
+      "brand": "Eliquis (엘리퀴스)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Eliquis",
+          "id": "201110501",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201110501",
+          "confirmed": true,
+          "note": null,
+          "matched": "엘리퀴스정2.5밀리그램(아픽사반)",
+          "products": [
+            {
+              "licence": "201110501",
+              "product": "엘리퀴스정2.5밀리그램(아픽사반)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201305918",
+              "product": "엘리퀴스정5밀리그램(아픽사반)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202001995",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202001995",
+        "registeredProducts": 63,
+        "searched": "apixaban"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201110501",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201110501",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "furosemide",
+      "generic": "Furosemide",
+      "brand": "Lasix (라식스)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lasix",
+          "id": "196400037",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=196400037",
+          "confirmed": true,
+          "note": null,
+          "matched": "라식스정(푸로세미드)",
+          "products": [
+            {
+              "licence": "196400037",
+              "product": "라식스정(푸로세미드)",
+              "legal": "RX"
+            },
+            {
+              "licence": "196400036",
+              "product": "라식스주사(푸로세미드)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "196400037",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=196400037",
+        "registeredProducts": 4,
+        "searched": "furosemide"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "196400037",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=196400037",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-glargine",
+      "generic": "Insulin Glargine",
+      "brand": "Lantus (란투스)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lantus",
+          "id": "200109054",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200109054",
+          "confirmed": true,
+          "note": null,
+          "matched": "란투스주바이알(인슐린글라진,유전자재조합)",
+          "products": [
+            {
+              "licence": "200109054",
+              "product": "란투스주바이알(인슐린글라진,유전자재조합)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200410194",
+              "product": "란투스주솔로스타(인슐린글라진,유전자재조합)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201801065",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201801065",
+        "registeredProducts": 7,
+        "searched": "insulin glargine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200109054",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200109054",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-lispro",
+      "generic": "Insulin Lispro",
+      "brand": "Humalog (휴마로그)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Humalog",
+          "id": "200209624",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200209624",
+          "confirmed": true,
+          "note": null,
+          "matched": "휴마로그믹스25퀵펜주100단위/밀리리터(유전자재조합,인슐린라이스프로25%와 인슐린라이스프로프로타민현탁액75%혼합액)",
+          "products": [
+            {
+              "licence": "200209624",
+              "product": "휴마로그믹스25퀵펜주100단위/밀리리터(유전자재조합,인슐린라이스프로25%와 인슐린라이스프로프로타민현탁액75%혼합액)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200807601",
+              "product": "휴마로그믹스50퀵펜주100단위/밀리리터(인슐린라이스프로50%와 인슐린라이스프로프로타민현탁액50%혼합액)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201905666",
+              "product": "휴마로그에이치디퀵펜주100단위/밀리리터(인슐린라이스프로,유전자재조합)",
+              "legal": "RX"
+            },
+            {
+              "licence": "199806403",
+              "product": "휴마로그주100단위/밀리리터(인슐린라이스프로)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200606924",
+              "product": "휴마로그퀵펜주100단위/밀리리터(인슐린라이스프로,유전자재조합)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202009277",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202009277",
+        "registeredProducts": 6,
+        "searched": "insulin lispro"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200209624",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200209624",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-aspart",
+      "generic": "Insulin Aspart",
+      "brand": "NovoRapid (노보래피드) / Fiasp (피아스프)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "NovoRapid",
+          "id": "200210110",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210110",
+          "confirmed": true,
+          "note": null,
+          "matched": "노보래피드주100단위/밀리리터(인슐린아스파트)",
+          "products": [
+            {
+              "licence": "200210110",
+              "product": "노보래피드주100단위/밀리리터(인슐린아스파트)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200210111",
+              "product": "노보래피드플렉스펜주100단위/밀리리터(인슐린아스파트)",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Fiasp",
+          "id": "201802919",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802919",
+          "confirmed": true,
+          "note": null,
+          "matched": "피아스프주100단위/밀리리터(인슐린아스파트)",
+          "products": [
+            {
+              "licence": "201802919",
+              "product": "피아스프주100단위/밀리리터(인슐린아스파트)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201802922",
+              "product": "피아스프플렉스터치주100단위/밀리리터(인슐린아스파트)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200210110",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210110",
+        "registeredProducts": 7,
+        "searched": "insulin aspart"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200210110",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210110",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-regular",
+      "generic": "Insulin Human (Regular)",
+      "brand": "Humulin R (휴물린알)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Humulin R",
+          "id": "200409971",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200409971",
+          "confirmed": true,
+          "note": null,
+          "matched": "휴물린알주100단위(휴먼인슐린,유전자재조합)",
+          "products": [
+            {
+              "licence": "200409971",
+              "product": "휴물린알주100단위(휴먼인슐린,유전자재조합)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "199504334",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199504334",
+        "registeredProducts": 7,
+        "searched": "insulin human"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200409971",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200409971",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-nph",
+      "generic": "Insulin Isophane (NPH)",
+      "brand": "Humulin N (휴물린엔) / Insulatard (인슈라타드)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Humulin N",
+          "id": "200907210",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200907210",
+          "confirmed": true,
+          "note": null,
+          "matched": "휴물린 엔 퀵펜주 100단위/밀리리터(휴먼인슐린,유전자재조합)",
+          "products": [
+            {
+              "licence": "200907210",
+              "product": "휴물린 엔 퀵펜주 100단위/밀리리터(휴먼인슐린,유전자재조합)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200409972",
+              "product": "휴물린엔주100단위(휴먼인슐린(유전자재조합)이소판)",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Insulatard",
+          "id": "199504265",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199504265",
+          "confirmed": true,
+          "note": null,
+          "matched": "인슈라타드HM주100단위/밀리리터(휴먼인슐린)",
+          "products": [
+            {
+              "licence": "199504265",
+              "product": "인슈라타드HM주100단위/밀리리터(휴먼인슐린)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "199504334",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199504334",
+        "registeredProducts": 7,
+        "searched": "insulin human"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200907210",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200907210",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-detemir",
+      "generic": "Insulin Detemir",
+      "brand": "Levemir (레버미어)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Levemir",
+          "id": "200603934",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200603934",
+          "confirmed": true,
+          "note": null,
+          "matched": "레버미어플렉스펜주100단위/밀리리터",
+          "products": [
+            {
+              "licence": "200603934",
+              "product": "레버미어플렉스펜주100단위/밀리리터",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200603934",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200603934",
+        "registeredProducts": 1,
+        "searched": "insulin detemir"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200603934",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200603934",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-degludec",
+      "generic": "Insulin Degludec",
+      "brand": "Tresiba (트레시바)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tresiba",
+          "id": "201401272",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401272",
+          "confirmed": true,
+          "note": null,
+          "matched": "트레시바플렉스터치주 100단위/밀리리터(인슐린데글루덱)",
+          "products": [
+            {
+              "licence": "201401272",
+              "product": "트레시바플렉스터치주 100단위/밀리리터(인슐린데글루덱)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201401271",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401271",
+        "registeredProducts": 3,
+        "searched": "insulin degludec"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201401272",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401272",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "duloxetine",
+      "generic": "Duloxetine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "201402460",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402460",
+        "registeredProducts": 38,
+        "searched": "duloxetine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 38
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201402460",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402460",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "famotidine",
+      "generic": "Famotidine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "200109233",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200109233",
+        "registeredProducts": 115,
+        "searched": "famotidine"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 77,
+            "NO_RX": 29
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200109233",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200109233",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "empagliflozin",
+      "generic": "Empagliflozin",
+      "brand": "Jardiance (자디앙)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Jardiance",
+          "id": "201600389",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201600389",
+          "confirmed": true,
+          "note": null,
+          "matched": "자디앙듀오정12.5/850밀리그램",
+          "products": [
+            {
+              "licence": "201600389",
+              "product": "자디앙듀오정12.5/850밀리그램",
+              "legal": "RX"
+            },
+            {
+              "licence": "201600390",
+              "product": "자디앙듀오정12.5/1000밀리그램",
+              "legal": "RX"
+            },
+            {
+              "licence": "201600388",
+              "product": "자디앙듀오정12.5/500밀리그램",
+              "legal": "RX"
+            },
+            {
+              "licence": "201600387",
+              "product": "자디앙듀오정5/1000밀리그램",
+              "legal": "RX"
+            },
+            {
+              "licence": "201600385",
+              "product": "자디앙듀오정5/500밀리그램",
+              "legal": "RX"
+            },
+            {
+              "licence": "201600386",
+              "product": "자디앙듀오정5/850밀리그램",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202501692",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501692",
+        "registeredProducts": 420,
+        "searched": "empagliflozin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201600389",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201600389",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "carvedilol",
+      "generic": "Carvedilol",
+      "brand": "Dilatrend (딜라트렌)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dilatrend",
+          "id": "202002674",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002674",
+          "confirmed": true,
+          "note": null,
+          "matched": "딜라트렌에스알정16밀리그램(카르베딜롤)",
+          "products": [
+            {
+              "licence": "202002674",
+              "product": "딜라트렌에스알정16밀리그램(카르베딜롤)",
+              "legal": "RX"
+            },
+            {
+              "licence": "202202662",
+              "product": "딜라트렌에스알정32밀리그램(카르베딜롤)",
+              "legal": "RX"
+            },
+            {
+              "licence": "202202661",
+              "product": "딜라트렌에스알정64밀리그램(카르베딜롤)",
+              "legal": "RX"
+            },
+            {
+              "licence": "202002673",
+              "product": "딜라트렌에스알정8밀리그램(카르베딜롤)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201206935",
+              "product": "딜라트렌에스알캡슐16밀리그램(카르베딜롤)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201206936",
+              "product": "딜라트렌에스알캡슐32밀리그램(카르베딜롤)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201907207",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201907207",
+        "registeredProducts": 81,
+        "searched": "carvedilol"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 12
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "202002674",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002674",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "tramadol",
+      "generic": "Tramadol",
+      "brand": "Tridol (트리돌)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tridol",
+          "id": "199900544",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900544",
+          "confirmed": true,
+          "note": null,
+          "matched": "트리돌서방정(트라마돌염산염)",
+          "products": [
+            {
+              "licence": "199900544",
+              "product": "트리돌서방정(트라마돌염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "198700425",
+              "product": "트리돌주100밀리그램(트라마돌염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "198100131",
+              "product": "트리돌주50밀리그램(트라마돌염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "198300327",
+              "product": "트리돌캡슐50mg(트라마돌염산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202002523",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002523",
+        "registeredProducts": 303,
+        "searched": "tramadol"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "199900544",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900544",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "alprazolam",
+      "generic": "Alprazolam",
+      "brand": "Xanax (자낙스)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Xanax",
+          "id": "200410869",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410869",
+          "confirmed": true,
+          "note": null,
+          "matched": "자낙스정0.25밀리그램(알프라졸람)",
+          "products": [
+            {
+              "licence": "200410869",
+              "product": "자낙스정0.25밀리그램(알프라졸람)",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "200410870",
+              "product": "자낙스정0.5밀리그램(알프라졸람)",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201405703",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405703",
+        "registeredProducts": 27,
+        "searched": "alprazolam"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "CONTROLLED": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200410869",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410869",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "prednisone",
+      "generic": "Prednisone",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://nedrug.mfds.go.kr/searchDrug",
+        "registeredProducts": 0,
+        "searched": "prednisone"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "prednisone",
+        "url": "https://nedrug.mfds.go.kr/searchDrug",
+        "checked": "2026-11-28",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "clopidogrel",
+      "generic": "Clopidogrel",
+      "brand": "Plavix (플라빅스)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Plavix",
+          "id": "201603148",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603148",
+          "confirmed": true,
+          "note": null,
+          "matched": "플라빅스에이정",
+          "products": [
+            {
+              "licence": "201603148",
+              "product": "플라빅스에이정",
+              "legal": "RX"
+            },
+            {
+              "licence": "200700907",
+              "product": "플라빅스정75밀리그램(클로피도그렐황산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200500494",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500494",
+        "registeredProducts": 154,
+        "searched": "clopidogrel"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201603148",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603148",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "aspirin",
+      "generic": "Acetylsalicylic acid (Aspirin)",
+      "brand": "Bayer Aspirin (바이엘아스피린)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Bayer Aspirin",
+          "id": "200008591",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200008591",
+          "confirmed": true,
+          "note": null,
+          "matched": "바이엘아스피린정500밀리그람",
+          "products": [
+            {
+              "licence": "200008591",
+              "product": "바이엘아스피린정500밀리그람",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200008591",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200008591",
+        "registeredProducts": 8,
+        "searched": "aspirin"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200008591",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200008591",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oxycodone",
+      "generic": "Oxycodone",
+      "brand": "OxyContin (옥시콘틴)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "OxyContin",
+          "id": "200009386",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200009386",
+          "confirmed": true,
+          "note": null,
+          "matched": "옥시콘틴서방정10밀리그램(옥시코돈염산염)",
+          "products": [
+            {
+              "licence": "200009386",
+              "product": "옥시콘틴서방정10밀리그램(옥시코돈염산염)",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "200009387",
+              "product": "옥시콘틴서방정20밀리그램(옥시코돈염산염)",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "200009388",
+              "product": "옥시콘틴서방정40밀리그램(옥시코돈염산염)",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "200902333",
+              "product": "옥시콘틴서방정80mg(옥시코돈염산염)",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201200682",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201200682",
+        "registeredProducts": 21,
+        "searched": "oxycodone"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "CONTROLLED": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200009386",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200009386",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "methylphenidate",
+      "generic": "Methylphenidate",
+      "brand": "Concerta (콘서타) / Medikinet (메디키넷)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Concerta",
+          "id": "201501273",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501273",
+          "confirmed": true,
+          "note": null,
+          "matched": "콘서타OROS서방정54밀리그램(메틸페니데이트염산염)",
+          "products": [
+            {
+              "licence": "201501273",
+              "product": "콘서타OROS서방정54밀리그램(메틸페니데이트염산염)",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "201501271",
+              "product": "콘서타OROS서방정36밀리그램(메틸페니데이트염산염)",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "202005266",
+              "product": "콘서타OROS서방정27밀리그램(메틸페니데이트염산염)",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "202005265",
+              "product": "콘서타OROS서방정18밀리그램(메틸페니데이트염산염)",
+              "legal": "CONTROLLED"
+            }
+          ]
+        },
+        {
+          "name": "Medikinet",
+          "id": "201111088",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201111088",
+          "confirmed": true,
+          "note": null,
+          "matched": "메디키넷리타드캡슐10mg(메틸페니데이트염산염)",
+          "products": [
+            {
+              "licence": "201111088",
+              "product": "메디키넷리타드캡슐10mg(메틸페니데이트염산염)",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "201111091",
+              "product": "메디키넷리타드캡슐20mg(메틸페니데이트염산염)",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "201111093",
+              "product": "메디키넷리타드캡슐30mg(메틸페니데이트염산염)",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "201111087",
+              "product": "메디키넷리타드캡슐40mg(메틸페니데이트염산염)",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "201111086",
+              "product": "메디키넷리타드캡슐5mg(메틸페니데이트염산염)",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201111088",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201111088",
+        "registeredProducts": 14,
+        "searched": "methylphenidate"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "CONTROLLED": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201501273",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501273",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "naproxen",
+      "generic": "Naproxen",
+      "brand": "Naxen (낙센)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Naxen",
+          "id": "201402074",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402074",
+          "confirmed": true,
+          "note": null,
+          "matched": "낙센에스정500/20밀리그램",
+          "products": [
+            {
+              "licence": "201402074",
+              "product": "낙센에스정500/20밀리그램",
+              "legal": "RX"
+            },
+            {
+              "licence": "199700166",
+              "product": "낙센에프서방정1000밀리그램(나프록센)",
+              "legal": "RX"
+            },
+            {
+              "licence": "199300208",
+              "product": "낙센에프정(나프록센)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201501592",
+              "product": "낙센연질캡슐(나프록센)",
+              "legal": "NO_RX"
+            },
+            {
+              "licence": "197500016",
+              "product": "낙센정(나프록센)",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201403474",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403474",
+        "registeredProducts": 76,
+        "searched": "naproxen"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 2,
+            "NO_RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201402074",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402074",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry PHARMACY, registry MIXED"
+      ]
+    },
+    {
+      "id": "diclofenac-gel",
+      "generic": "Diclofenac (topical gel)",
+      "brand": "Voltaren Emulgel (볼타렌에멀겔)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Voltaren Emulgel",
+          "id": "200108778",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200108778",
+          "confirmed": true,
+          "note": null,
+          "matched": "볼타렌에멀겔(디클로페낙디에틸암모늄)",
+          "products": [
+            {
+              "licence": "200108778",
+              "product": "볼타렌에멀겔(디클로페낙디에틸암모늄)",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202400559",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202400559",
+        "registeredProducts": 64,
+        "searched": "diclofenac"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200108778",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200108778",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fexofenadine",
+      "generic": "Fexofenadine",
+      "brand": "Allegra (알레그라)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Allegra",
+          "id": "200001308",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001308",
+          "confirmed": true,
+          "note": null,
+          "matched": "알레그라디정",
+          "products": [
+            {
+              "licence": "200001308",
+              "product": "알레그라디정",
+              "legal": "RX"
+            },
+            {
+              "licence": "199801016",
+              "product": "알레그라정120밀리그람(펙소페나딘염산염)",
+              "legal": "NO_RX"
+            },
+            {
+              "licence": "200001279",
+              "product": "알레그라정180밀리그람(펙소페나딘염산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200100865",
+              "product": "알레그라정30밀리그람(펙소페나딘염산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202501961",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202501961",
+        "registeredProducts": 47,
+        "searched": "fexofenadine"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 1,
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200001308",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001308",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "guaifenesin",
+      "generic": "Guaifenesin",
+      "brand": "Sold generic, only in combination cold medicines",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "202401444",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401444",
+        "registeredProducts": 311,
+        "searched": "guaifenesin"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 302,
+            "CONTROLLED": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "202401444",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401444",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "dextromethorphan",
+      "generic": "Dextromethorphan",
+      "brand": "Sold generic, only in combination cold medicines",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "202302948",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302948",
+        "registeredProducts": 283,
+        "searched": "dextromethorphan"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 280,
+            "CONTROLLED": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "202302948",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302948",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oxymetazoline",
+      "generic": "Oxymetazoline (nasal spray)",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "201802836",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802836",
+        "registeredProducts": 19,
+        "searched": "oxymetazoline"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 8
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201802836",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802836",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bismuth-subsalicylate",
+      "generic": "Bismuth subsalicylate",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "202600587",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600587",
+        "registeredProducts": 18,
+        "searched": "bismuth"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "202600587",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600587",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "calcium-carbonate",
+      "generic": "Calcium carbonate (antacid)",
+      "brand": "Gaviscon (개비스콘)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Gaviscon",
+          "id": "200801645",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801645",
+          "confirmed": true,
+          "note": null,
+          "matched": "개비스콘더블액션현탁액",
+          "products": [
+            {
+              "licence": "200801645",
+              "product": "개비스콘더블액션현탁액",
+              "legal": "NO_RX"
+            },
+            {
+              "licence": "200606295",
+              "product": "개비스콘페퍼민트현탁액",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200801645",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801645",
+        "registeredProducts": 183,
+        "searched": "calcium carbonate"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200801645",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801645",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "simeticone",
+      "generic": "Simeticone",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "200400975",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400975",
+        "registeredProducts": 86,
+        "searched": "simethicone"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 14
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200400975",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400975",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oral-rehydration-salts",
+      "generic": "Oral rehydration salts",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://nedrug.mfds.go.kr/searchDrug",
+        "registeredProducts": 0,
+        "searched": "oral rehydration"
+      },
+      "status": {
+        "entry": "UNCONFIRMED",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": null,
+      "confidence": {
+        "from": "low",
+        "to": "low"
+      },
+      "flags": [
+        "Ingredient not found in this registry"
+      ]
+    },
+    {
+      "id": "bisacodyl",
+      "generic": "Bisacodyl",
+      "brand": "Dulcolax (둘코락스)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dulcolax",
+          "id": "200906478",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200906478",
+          "confirmed": true,
+          "note": null,
+          "matched": "둘코락스에스장용정",
+          "products": [
+            {
+              "licence": "200906478",
+              "product": "둘코락스에스장용정",
+              "legal": "NO_RX"
+            },
+            {
+              "licence": "200512347",
+              "product": "둘코락스좌약(비사코딜)",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "201708002",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708002",
+        "registeredProducts": 59,
+        "searched": "bisacodyl"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200906478",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200906478",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "polyethylene-glycol",
+      "generic": "Polyethylene glycol 3350 (macrogol)",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://nedrug.mfds.go.kr/searchDrug",
+        "registeredProducts": 0,
+        "searched": "macrogol"
+      },
+      "status": {
+        "entry": "UNCONFIRMED",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": null,
+      "confidence": {
+        "from": "low",
+        "to": "low"
+      },
+      "flags": [
+        "Ingredient not found in this registry"
+      ]
+    },
+    {
+      "id": "meclozine",
+      "generic": "Meclozine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "200502837",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502837",
+        "registeredProducts": 6,
+        "searched": "meclizine"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200502837",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502837",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrocortisone-cream",
+      "generic": "Hydrocortisone (cream)",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "200801735",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801735",
+        "registeredProducts": 71,
+        "searched": "hydrocortisone"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 28,
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200801735",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801735",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "clotrimazole",
+      "generic": "Clotrimazole",
+      "brand": "Canesten (카네스텐)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Canesten",
+          "id": "200008588",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200008588",
+          "confirmed": true,
+          "note": null,
+          "matched": "카네스텐산제(클로트리마졸)",
+          "products": [
+            {
+              "licence": "200008588",
+              "product": "카네스텐산제(클로트리마졸)",
+              "legal": "NO_RX"
+            },
+            {
+              "licence": "199906850",
+              "product": "카네스텐크림(클로트리마졸)",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "198700024",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198700024",
+        "registeredProducts": 23,
+        "searched": "clotrimazole"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200008588",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200008588",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "antibiotic-ointment",
+      "generic": "Bacitracin / Neomycin / Polymyxin B (antibiotic ointment)",
+      "brand": "Sold generic, only in combination ointments",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "201705764",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201705764",
+        "registeredProducts": 9,
+        "searched": "bacitracin"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201705764",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201705764",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "doxylamine",
+      "generic": "Doxylamine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "198802479",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198802479",
+        "registeredProducts": 14,
+        "searched": "doxylamine"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 12
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "198802479",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198802479",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "levonorgestrel",
+      "generic": "Levonorgestrel (emergency contraception)",
+      "brand": "NorLevo (노레보)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "NorLevo",
+          "id": "200700537",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700537",
+          "confirmed": true,
+          "note": null,
+          "matched": "노레보원정(레보노르게스트렐)",
+          "products": [
+            {
+              "licence": "200700537",
+              "product": "노레보원정(레보노르게스트렐)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202106656",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202106656",
+        "registeredProducts": 17,
+        "searched": "levonorgestrel"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200700537",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700537",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "atovaquone-proguanil",
+      "generic": "Atovaquone / Proguanil",
+      "brand": "Malarone (말라론)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Malarone",
+          "id": "200209639",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200209639",
+          "confirmed": true,
+          "note": null,
+          "matched": "말라론정",
+          "products": [
+            {
+              "licence": "200209639",
+              "product": "말라론정",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200209639",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200209639",
+        "registeredProducts": 1,
+        "searched": "atovaquone"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200209639",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200209639",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "doxycycline",
+      "generic": "Doxycycline",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "198000105",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198000105",
+        "registeredProducts": 10,
+        "searched": "doxycycline"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 10
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "198000105",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198000105",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "azithromycin",
+      "generic": "Azithromycin",
+      "brand": "Zithromax (지스로맥스)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zithromax",
+          "id": "200511061",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200511061",
+          "confirmed": true,
+          "note": null,
+          "matched": "지스로맥스건조시럽(아지트로마이신수화물)",
+          "products": [
+            {
+              "licence": "200511061",
+              "product": "지스로맥스건조시럽(아지트로마이신수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200511067",
+              "product": "지스로맥스정250밀리그람(아지트로마이신수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200108815",
+              "product": "지스로맥스주사500㎎(아지트로마이신수화물)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200713804",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200713804",
+        "registeredProducts": 14,
+        "searched": "azithromycin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200511061",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200511061",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ciprofloxacin",
+      "generic": "Ciprofloxacin",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "200403053",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403053",
+        "registeredProducts": 85,
+        "searched": "ciprofloxacin"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 85
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "200403053",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403053",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "acetazolamide",
+      "generic": "Acetazolamide",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "201403403",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403403",
+        "registeredProducts": 2,
+        "searched": "acetazolamide"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201403403",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403403",
+        "checked": "2026-11-28",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "scopolamine",
+      "generic": "Scopolamine (motion-sickness patch)",
+      "brand": "Kimite (키미테)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Kimite",
+          "id": "201901046",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901046",
+          "confirmed": true,
+          "note": null,
+          "matched": "키미테정",
+          "products": [
+            {
+              "licence": "201901046",
+              "product": "키미테정",
+              "legal": "NO_RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "202602508",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602508",
+        "registeredProducts": 29,
+        "searched": "scopolamine"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "NO_RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201901046",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901046",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ondansetron",
+      "generic": "Ondansetron",
+      "brand": "Zofran (조프란)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zofran",
+          "id": "199906878",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199906878",
+          "confirmed": true,
+          "note": null,
+          "matched": "조프란자이디스정4밀리그램(온단세트론)",
+          "products": [
+            {
+              "licence": "199906878",
+              "product": "조프란자이디스정4밀리그램(온단세트론)",
+              "legal": "RX"
+            },
+            {
+              "licence": "199906877",
+              "product": "조프란자이디스정8밀리그램(온단세트론)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200809696",
+              "product": "조프란정8밀리그램(온단세트론염산염수화물)",
+              "legal": "RX"
+            },
+            {
+              "licence": "200512344",
+              "product": "조프란주(온단세트론염산염수화물)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "200202174",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200202174",
+        "registeredProducts": 13,
+        "searched": "ondansetron"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "199906878",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199906878",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "epinephrine",
+      "generic": "Epinephrine (adrenaline auto-injector)",
+      "brand": "Jext (젝스트)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Jext",
+          "id": "201708377",
+          "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708377",
+          "confirmed": true,
+          "note": null,
+          "matched": "젝스트프리필드펜주150마이크로그램(에피네프린타르타르산염)",
+          "products": [
+            {
+              "licence": "201708377",
+              "product": "젝스트프리필드펜주150마이크로그램(에피네프린타르타르산염)",
+              "legal": "RX"
+            },
+            {
+              "licence": "201708378",
+              "product": "젝스트프리필드펜주300마이크로그램(에피네프린타르타르산염)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "196900031",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=196900031",
+        "registeredProducts": 4,
+        "searched": "epinephrine"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "MFDS Rx/OTC class and narcotic class",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "MFDS drug database (nedrug, South Korea)",
+        "id": "201708377",
+        "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708377",
+        "checked": "2026-11-28",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "high",
+        "to": "high"
+      },
+      "flags": []
+    }
+  ]
+}

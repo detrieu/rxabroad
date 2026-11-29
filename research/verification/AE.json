@@ -1,0 +1,5981 @@
+{
+  "country": "AE",
+  "registry": "DoH Abu Dhabi drug list (UAE)",
+  "registryVersion": "21208 active products",
+  "checked": "2026-11-27",
+  "summary": {
+    "entries": 82,
+    "brandEntries": 66,
+    "brandEntriesConfirmed": 66,
+    "brandNames": 86,
+    "brandNamesConfirmed": 86,
+    "verified": 81,
+    "verifiedAbsent": 1,
+    "statusAgree": 79,
+    "statusDiffer": 1,
+    "statusNotComparable": 2,
+    "confidenceRaised": 80,
+    "flagged": 2
+  },
+  "entries": [
+    {
+      "id": "paracetamol",
+      "generic": "Paracetamol",
+      "brand": "Panadol / Adol",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Panadol",
+          "id": "F62-3993-04313-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "PANADOL",
+          "products": [
+            {
+              "licence": "F62-3993-04313-01",
+              "product": "PANADOL",
+              "legal": "OTC"
+            },
+            {
+              "licence": "F62-3993-04318-01",
+              "product": "PANADOL",
+              "legal": "OTC"
+            },
+            {
+              "licence": "F68-3993-04349-01",
+              "product": "PANADOL",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "F68-3996-04334-01",
+              "product": "PANADOL COLD & FLU NIGHT RELIEF PE",
+              "legal": "RX"
+            },
+            {
+              "licence": "F68-4000-04327-02",
+              "product": "PANADOL JOINT",
+              "legal": "OTC"
+            },
+            {
+              "licence": "F68-4001-04358-01",
+              "product": "PANADOL SINUS RELIEF PE",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Adol",
+          "id": "H21-0107-04307-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "ADOL",
+          "products": [
+            {
+              "licence": "H21-0107-04307-01",
+              "product": "ADOL",
+              "legal": "OTC"
+            },
+            {
+              "licence": "H21-0107-04309-01",
+              "product": "ADOL",
+              "legal": "OTC"
+            },
+            {
+              "licence": "H21-0107-04310-01",
+              "product": "ADOL",
+              "legal": "OTC"
+            },
+            {
+              "licence": "H21-0107-04310-02",
+              "product": "ADOL",
+              "legal": "OTC"
+            },
+            {
+              "licence": "H21-0107-04313-01",
+              "product": "ADOL",
+              "legal": "OTC"
+            },
+            {
+              "licence": "H21-0107-04313-02",
+              "product": "ADOL",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A36-A201-10728-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 255,
+        "searched": "PARACETAMOL, ACETAMINOPHEN"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over The Counter - Pharmacy": 20,
+            "Over The Counter": 7,
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "F62-3993-04313-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ibuprofen",
+      "generic": "Ibuprofen",
+      "brand": "Brufen / Nurofen",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Brufen",
+          "id": "A19-0692-02910-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "BRUFEN",
+          "products": [
+            {
+              "licence": "A19-0692-02910-01",
+              "product": "BRUFEN",
+              "legal": "OTC"
+            },
+            {
+              "licence": "A19-0692-02910-02",
+              "product": "BRUFEN",
+              "legal": "OTC"
+            },
+            {
+              "licence": "A19-0692-02916-01",
+              "product": "BRUFEN",
+              "legal": "RX"
+            },
+            {
+              "licence": "A19-0693-02918-01",
+              "product": "BRUFEN RETARD",
+              "legal": "RX"
+            },
+            {
+              "licence": "A31-0692-02905-01",
+              "product": "BRUFEN",
+              "legal": "OTC"
+            },
+            {
+              "licence": "C91-0692-02907-01",
+              "product": "BRUFEN",
+              "legal": "OTC"
+            }
+          ]
+        },
+        {
+          "name": "Nurofen",
+          "id": "D73-3768-02926-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "NUROFEN COLD AND FLU",
+          "products": [
+            {
+              "licence": "D73-3768-02926-01",
+              "product": "NUROFEN COLD AND FLU",
+              "legal": "RX"
+            },
+            {
+              "licence": "D73-3768-02926-02",
+              "product": "NUROFEN COLD AND FLU",
+              "legal": "RX"
+            },
+            {
+              "licence": "D73-3771-02906-01",
+              "product": "NUROFEN LIQUID CAPSULES",
+              "legal": "RX"
+            },
+            {
+              "licence": "L32-3769-02917-01",
+              "product": "NUROFEN EXPRESS",
+              "legal": "RX"
+            },
+            {
+              "licence": "L32-3770-02904-01",
+              "product": "NUROFEN FOR CHILDREN",
+              "legal": "RX"
+            },
+            {
+              "licence": "L32-3770-02904-02",
+              "product": "NUROFEN FOR CHILDREN",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A12-3586-02919-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 154,
+        "searched": "IBUPROFEN"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over The Counter - Pharmacy": 5,
+            "POM": 11,
+            "Over the Counter - Pharmacy": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A19-0692-02910-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "loratadine",
+      "generic": "Loratadine",
+      "brand": "Claritine",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Claritine",
+          "id": "C06-1013-03501-02",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "CLARITINE",
+          "products": [
+            {
+              "licence": "C06-1013-03501-02",
+              "product": "CLARITINE",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "C08-1013-03501-02",
+              "product": "CLARITINE",
+              "legal": "OTC"
+            },
+            {
+              "licence": "JU7-1013-03499-02",
+              "product": "CLARITINE",
+              "legal": "OTC"
+            },
+            {
+              "licence": "M22-1013-03499-01",
+              "product": "CLARITINE",
+              "legal": "OTC"
+            },
+            {
+              "licence": "M22-1013-03499-02",
+              "product": "CLARITINE",
+              "legal": "RX"
+            },
+            {
+              "licence": "M22-1013-03500-01",
+              "product": "CLARITINE",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A51-5974-06175-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 61,
+        "searched": "LORATADINE"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Pharmacist Only Medicine": 1,
+            "Over The Counter - Pharmacy": 3,
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "C06-1013-03501-02",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "cetirizine",
+      "generic": "Cetirizine",
+      "brand": "Zyrtec",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zyrtec",
+          "id": "DC3-A015-01124-02",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "ZYRTEC PLUS",
+          "products": [
+            {
+              "licence": "DC3-A015-01124-02",
+              "product": "ZYRTEC PLUS",
+              "legal": "RX"
+            },
+            {
+              "licence": "N93-5828-01119-01",
+              "product": "ZYRTEC",
+              "legal": "OTC"
+            },
+            {
+              "licence": "N96-5828-01120-01",
+              "product": "ZYRTEC",
+              "legal": "RX"
+            },
+            {
+              "licence": "N96-5828-01121-01",
+              "product": "ZYRTEC",
+              "legal": "RX"
+            },
+            {
+              "licence": "P25-5828-01120-01",
+              "product": "ZYRTEC",
+              "legal": "RX"
+            },
+            {
+              "licence": "P25-5828-01121-01",
+              "product": "ZYRTEC",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A40-2384-01119-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 39,
+        "searched": "CETIRIZINE"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over The Counter - Pharmacy": 2,
+            "POM": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "DC3-A015-01124-02",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "diphenhydramine",
+      "generic": "Diphenhydramine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "B97-1416-01883-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 47,
+        "searched": "DIPHENHYDRAM"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 21
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "B97-1416-01883-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "loperamide",
+      "generic": "Loperamide",
+      "brand": "Imodium",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Imodium",
+          "id": "G98-2508-03493-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "IMODIUM",
+          "products": [
+            {
+              "licence": "G98-2508-03493-01",
+              "product": "IMODIUM",
+              "legal": "RX"
+            },
+            {
+              "licence": "G98-2508-03493-02",
+              "product": "IMODIUM",
+              "legal": "RX"
+            },
+            {
+              "licence": "H02-2508-03492-01",
+              "product": "IMODIUM",
+              "legal": "RX"
+            },
+            {
+              "licence": "H04-2509-03494-01",
+              "product": "IMODIUM INSTANTS",
+              "legal": "RX"
+            },
+            {
+              "licence": "H04-2509-03494-02",
+              "product": "IMODIUM INSTANTS",
+              "legal": "RX"
+            },
+            {
+              "licence": "I36-E655-10317-01",
+              "product": "Imodium Dual Action Relief",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "G98-2508-03493-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 13,
+        "searched": "LOPERAMIDE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 5,
+            "Pharmacist Only Medicine": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "G98-2508-03493-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry RX, registry MIXED"
+      ]
+    },
+    {
+      "id": "omeprazole",
+      "generic": "Omeprazole",
+      "brand": "Losec / Risek",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Losec",
+          "id": "B46-3032-04167-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "LOSEC",
+          "products": [
+            {
+              "licence": "B46-3032-04167-01",
+              "product": "LOSEC",
+              "legal": "RX"
+            },
+            {
+              "licence": "B46-3033-04168-01",
+              "product": "LOSEC MUPS",
+              "legal": "RX"
+            },
+            {
+              "licence": "B46-3033-04169-01",
+              "product": "LOSEC MUPS",
+              "legal": "RX"
+            },
+            {
+              "licence": "B46-3033-04170-01",
+              "product": "LOSEC MUPS",
+              "legal": "RX"
+            },
+            {
+              "licence": "B46-3033-04171-01",
+              "product": "LOSEC MUPS",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Risek",
+          "id": "H21-4630-04160-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "RISEK",
+          "products": [
+            {
+              "licence": "H21-4630-04160-01",
+              "product": "RISEK",
+              "legal": "RX"
+            },
+            {
+              "licence": "H21-4630-04162-01",
+              "product": "RISEK",
+              "legal": "RX"
+            },
+            {
+              "licence": "H21-4630-04162-02",
+              "product": "RISEK",
+              "legal": "RX"
+            },
+            {
+              "licence": "H21-4630-04162-03",
+              "product": "RISEK",
+              "legal": "RX"
+            },
+            {
+              "licence": "H21-4630-04162-04",
+              "product": "RISEK",
+              "legal": "RX"
+            },
+            {
+              "licence": "H21-4630-04162-05",
+              "product": "RISEK",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A54-3887-04161-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 68,
+        "searched": "OMEPRAZOLE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 14
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "B46-3032-04167-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "pseudoephedrine",
+      "generic": "Pseudoephedrine",
+      "brand": "Sudogest",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Sudogest",
+          "id": "I20-7303-04792-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "SUDOGEST",
+          "products": [
+            {
+              "licence": "I20-7303-04792-01",
+              "product": "SUDOGEST",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A54-5285-04793-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 81,
+        "searched": "PSEUDOEPHEDR"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "I20-7303-04792-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "melatonin",
+      "generic": "Melatonin",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "BR6-E108-19580-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 42,
+        "searched": "MELATONIN"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Pharmacist Only Medicine": 21,
+            "POM": 4,
+            "Over The Counter": 1,
+            "Pharmacy Only": 1,
+            "Over The Counter - Pharmacy": 7
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "BR6-E108-19580-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "dimenhydrinate",
+      "generic": "Dimenhydrinate",
+      "brand": "Dramamine",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dramamine",
+          "id": "M33-1498-01846-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "DRAMAMINE",
+          "products": [
+            {
+              "licence": "M33-1498-01846-01",
+              "product": "DRAMAMINE",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "M33-1498-01846-02",
+              "product": "DRAMAMINE",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "H21-1444-01846-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 6,
+        "searched": "DIMENHYDRINA"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Pharmacist Only Medicine": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "M33-1498-01846-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amoxicillin",
+      "generic": "Amoxicillin",
+      "brand": "Amoxil (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Amoxil",
+          "id": "H95-B087-00327-02",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "AMOXILIFE",
+          "products": [
+            {
+              "licence": "H95-B087-00327-02",
+              "product": "AMOXILIFE",
+              "legal": "RX"
+            },
+            {
+              "licence": "M73-0254-00332-01",
+              "product": "AMOXIL",
+              "legal": "RX"
+            },
+            {
+              "licence": "M73-0254-00332-02",
+              "product": "AMOXIL",
+              "legal": "RX"
+            },
+            {
+              "licence": "M73-0254-00334-01",
+              "product": "AMOXIL",
+              "legal": "RX"
+            },
+            {
+              "licence": "M73-0254-00334-02",
+              "product": "AMOXIL",
+              "legal": "RX"
+            },
+            {
+              "licence": "P14-0254-00330-01",
+              "product": "AMOXIL",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A54-4064-00328-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 82,
+        "searched": "AMOXICILLIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 7
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "H95-B087-00327-02",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "metformin",
+      "generic": "Metformin",
+      "brand": "Glucophage",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Glucophage",
+          "id": "I68-2213-03685-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "GLUCOPHAGE",
+          "products": [
+            {
+              "licence": "I68-2213-03685-01",
+              "product": "GLUCOPHAGE",
+              "legal": "RX"
+            },
+            {
+              "licence": "I68-2213-03687-01",
+              "product": "GLUCOPHAGE",
+              "legal": "RX"
+            },
+            {
+              "licence": "I68-2213-03689-01",
+              "product": "GLUCOPHAGE",
+              "legal": "RX"
+            },
+            {
+              "licence": "I68-2214-03684-01",
+              "product": "GLUCOPHAGE XR",
+              "legal": "RX"
+            },
+            {
+              "licence": "I68-2214-03686-01",
+              "product": "GLUCOPHAGE XR",
+              "legal": "RX"
+            },
+            {
+              "licence": "I68-2214-03688-01",
+              "product": "GLUCOPHAGE XR",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A72-A835-03684-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 135,
+        "searched": "METFORMIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "I68-2213-03685-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "sertraline",
+      "generic": "Sertraline",
+      "brand": "Zoloft",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zoloft",
+          "id": "K35-5802-05073-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "ZOLOFT",
+          "products": [
+            {
+              "licence": "K35-5802-05073-01",
+              "product": "ZOLOFT",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "K35-5802-05073-02",
+              "product": "ZOLOFT",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "ZK8-5802-05073-02",
+              "product": "ZOLOFT",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "ZK8-5802-05073-03",
+              "product": "ZOLOFT",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "CW9-E006-05073-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 12,
+        "searched": "SERTRALINE"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Semi-Controlled Drug": 2,
+            "Semi - Controlled Drug": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "K35-5802-05073-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "albuterol",
+      "generic": "Salbutamol",
+      "brand": "Ventolin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ventolin",
+          "id": "F62-5477-05010-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "VENTOLIN",
+          "products": [
+            {
+              "licence": "F62-5477-05010-01",
+              "product": "VENTOLIN",
+              "legal": "RX"
+            },
+            {
+              "licence": "F62-5478-05007-01",
+              "product": "VENTOLIN DISKUS",
+              "legal": "RX"
+            },
+            {
+              "licence": "F62-5479-05003-01",
+              "product": "VENTOLIN EVOHALER",
+              "legal": "RX"
+            },
+            {
+              "licence": "F67-5477-05003-01",
+              "product": "VENTOLIN",
+              "legal": "RX"
+            },
+            {
+              "licence": "F67-5477-05016-01",
+              "product": "VENTOLIN",
+              "legal": "RX"
+            },
+            {
+              "licence": "F76-5477-05001-01",
+              "product": "VENTOLIN",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "B11-0353-05015-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 53,
+        "searched": "SALBUTAMOL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 10
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "F62-5477-05010-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "atorvastatin",
+      "generic": "Atorvastatin",
+      "brand": "Lipitor",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lipitor",
+          "id": "F93-2955-00523-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "LIPITOR",
+          "products": [
+            {
+              "licence": "F93-2955-00523-01",
+              "product": "LIPITOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "K20-2955-00522-01",
+              "product": "LIPITOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "K39-2955-00520-01",
+              "product": "LIPITOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "K39-2955-00520-02",
+              "product": "LIPITOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "K39-2955-00521-01",
+              "product": "LIPITOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "K39-2955-00521-02",
+              "product": "LIPITOR",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "C42-0444-00520-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 103,
+        "searched": "ATORVASTATIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "F93-2955-00523-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "levothyroxine",
+      "generic": "Levothyroxine",
+      "brand": "Synthroid / Euthyrox",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Synthroid",
+          "id": "A21-5064-03380-02",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "SYNTHROID",
+          "products": [
+            {
+              "licence": "A21-5064-03380-02",
+              "product": "SYNTHROID",
+              "legal": "RX"
+            },
+            {
+              "licence": "A21-5064-03381-02",
+              "product": "SYNTHROID",
+              "legal": "RX"
+            },
+            {
+              "licence": "A21-5064-03382-02",
+              "product": "SYNTHROID",
+              "legal": "RX"
+            },
+            {
+              "licence": "A23-5064-03377-02",
+              "product": "SYNTHROID",
+              "legal": "RX"
+            },
+            {
+              "licence": "A23-5064-03378-02",
+              "product": "SYNTHROID",
+              "legal": "RX"
+            },
+            {
+              "licence": "A23-5064-03379-02",
+              "product": "SYNTHROID",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Euthyrox",
+          "id": "G33-1764-03381-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "EUTHYROX",
+          "products": [
+            {
+              "licence": "G33-1764-03381-01",
+              "product": "EUTHYROX",
+              "legal": "RX"
+            },
+            {
+              "licence": "I67-1764-03378-01",
+              "product": "EUTHYROX",
+              "legal": "RX"
+            },
+            {
+              "licence": "I67-1764-03382-01",
+              "product": "EUTHYROX",
+              "legal": "RX"
+            },
+            {
+              "licence": "I67-1764-03386-01",
+              "product": "EUTHYROX",
+              "legal": "RX"
+            },
+            {
+              "licence": "I67-1764-03387-01",
+              "product": "EUTHYROX",
+              "legal": "RX"
+            },
+            {
+              "licence": "S47-1764-03381-01",
+              "product": "EUTHYROX",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A21-5064-03380-02",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 48,
+        "searched": "LEVOTHYROXIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 25
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A21-5064-03380-02",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "lisinopril",
+      "generic": "Lisinopril",
+      "brand": "Zestril",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zestril",
+          "id": "B48-5759-03474-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "ZESTRIL",
+          "products": [
+            {
+              "licence": "B48-5759-03474-01",
+              "product": "ZESTRIL",
+              "legal": "RX"
+            },
+            {
+              "licence": "B48-5759-03475-01",
+              "product": "ZESTRIL",
+              "legal": "RX"
+            },
+            {
+              "licence": "B48-5759-03476-01",
+              "product": "ZESTRIL",
+              "legal": "RX"
+            },
+            {
+              "licence": "B48-5759-03477-01",
+              "product": "ZESTRIL",
+              "legal": "RX"
+            },
+            {
+              "licence": "B48-5759-03478-01",
+              "product": "ZESTRIL",
+              "legal": "RX"
+            },
+            {
+              "licence": "B48-5759-03479-01",
+              "product": "ZESTRIL",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "B48-5758-03480-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 39,
+        "searched": "LISINOPRIL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "B48-5759-03474-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amlodipine",
+      "generic": "Amlodipine",
+      "brand": "Norvasc (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Norvasc",
+          "id": "K37-3713-00293-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "NORVASC",
+          "products": [
+            {
+              "licence": "K37-3713-00293-01",
+              "product": "NORVASC",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A49-3043-00293-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 261,
+        "searched": "AMLODIPINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "K37-3713-00293-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "metoprolol",
+      "generic": "Metoprolol",
+      "brand": "Betaloc / Lopresor",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Betaloc",
+          "id": "B46-0586-03769-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "BETALOC",
+          "products": [
+            {
+              "licence": "B46-0586-03769-01",
+              "product": "BETALOC",
+              "legal": "RX"
+            },
+            {
+              "licence": "B48-0586-03769-01",
+              "product": "BETALOC",
+              "legal": "RX"
+            },
+            {
+              "licence": "LL8-0586-03769-02",
+              "product": "BETALOC",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Lopresor",
+          "id": "J45-3013-03768-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "LOPRESOR",
+          "products": [
+            {
+              "licence": "J45-3013-03768-01",
+              "product": "LOPRESOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "J45-3013-03772-01",
+              "product": "LOPRESOR",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "B46-0586-03769-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 28,
+        "searched": "METOPROLOL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "B46-0586-03769-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "losartan",
+      "generic": "Losartan",
+      "brand": "Cozaar",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Cozaar",
+          "id": "I72-1150-03508-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "COZAAR",
+          "products": [
+            {
+              "licence": "I72-1150-03508-01",
+              "product": "COZAAR",
+              "legal": "RX"
+            },
+            {
+              "licence": "I72-1150-03510-01",
+              "product": "COZAAR",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "AM8-B679-03508-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 53,
+        "searched": "LOSARTAN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "I72-1150-03508-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "gabapentin",
+      "generic": "Gabapentin",
+      "brand": "Neurontin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Neurontin",
+          "id": "K20-3617-02507-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "NEURONTIN",
+          "products": [
+            {
+              "licence": "K20-3617-02507-01",
+              "product": "NEURONTIN",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "K20-3617-02508-01",
+              "product": "NEURONTIN",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "K39-3617-02505-01",
+              "product": "NEURONTIN",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "K39-3617-02506-01",
+              "product": "NEURONTIN",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A54-2083-02505-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 34,
+        "searched": "GABAPENTIN"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Controlled Drug": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "K20-3617-02507-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "rosuvastatin",
+      "generic": "Rosuvastatin",
+      "brand": "Crestor",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Crestor",
+          "id": "B48-1158-04970-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "CRESTOR",
+          "products": [
+            {
+              "licence": "B48-1158-04970-01",
+              "product": "CRESTOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "B48-1158-04971-01",
+              "product": "CRESTOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "B48-1158-04972-01",
+              "product": "CRESTOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "B48-1158-04973-01",
+              "product": "CRESTOR",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "B48-1158-04970-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 159,
+        "searched": "ROSUVASTATIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "B48-1158-04970-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "pantoprazole",
+      "generic": "Pantoprazole",
+      "brand": "Pantozol",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Pantozol",
+          "id": "A37-4016-19339-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "PANTOZOL",
+          "products": [
+            {
+              "licence": "A37-4016-19339-01",
+              "product": "PANTOZOL",
+              "legal": "OTC"
+            },
+            {
+              "licence": "A37-4016-19340-01",
+              "product": "PANTOZOL",
+              "legal": "OTC"
+            },
+            {
+              "licence": "A37-4016-21193-01",
+              "product": "PANTOZOL",
+              "legal": "RX"
+            },
+            {
+              "licence": "A37-4016-21194-01",
+              "product": "PANTOZOL",
+              "legal": "RX"
+            },
+            {
+              "licence": "J71-4016-04295-02",
+              "product": "PANTOZOL",
+              "legal": "RX"
+            },
+            {
+              "licence": "J71-4016-04297-01",
+              "product": "PANTOZOL",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A37-4016-19339-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 95,
+        "searched": "PANTOPRAZOLE"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over The Counter - Pharmacy": 4,
+            "POM": 8
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A37-4016-19339-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "escitalopram",
+      "generic": "Escitalopram",
+      "brand": "Cipralex",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Cipralex",
+          "id": "G08-0961-02146-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "CIPRALEX",
+          "products": [
+            {
+              "licence": "G08-0961-02146-01",
+              "product": "CIPRALEX",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "G08-0961-02149-01",
+              "product": "CIPRALEX",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "G08-0961-02150-03",
+              "product": "CIPRALEX",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "G08-0962-02145-01",
+              "product": "CIPRALEX MELTZ",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "G08-0962-02148-01",
+              "product": "CIPRALEX MELTZ",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "B55-0419-02146-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 46,
+        "searched": "ESCITALOPRAM"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Semi-Controlled Drug": 4,
+            "Semi - Controlled Drug": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "G08-0961-02146-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amphetamine",
+      "generic": "Amphetamine / Dextroamphetamine",
+      "brand": "Vyvanse / Elvanse (lisdexamfetamine)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Vyvanse",
+          "id": "EN5-5637-03471-02",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "VYVANSE",
+          "products": [
+            {
+              "licence": "EN5-5637-03471-02",
+              "product": "VYVANSE",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "EN5-5637-03472-02",
+              "product": "VYVANSE",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "EN5-5637-03473-02",
+              "product": "VYVANSE",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "EN5-5637-18862-01",
+              "product": "VYVANSE",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "IY4-5637-03470-02",
+              "product": "VYVANSE",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "IY4-5637-03471-02",
+              "product": "VYVANSE",
+              "legal": "CONTROLLED"
+            }
+          ]
+        },
+        {
+          "name": "Elvanse",
+          "id": "M47-1613-03470-02",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "ELVANSE",
+          "products": [
+            {
+              "licence": "M47-1613-03470-02",
+              "product": "ELVANSE",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "M47-1613-03471-01",
+              "product": "ELVANSE",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "M47-1613-03472-01",
+              "product": "ELVANSE",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "M47-1613-03473-01",
+              "product": "ELVANSE",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "AG6-D898-19020-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 28,
+        "searched": "AMPHETAMINE, AMFETAMINE, DEXAMFETAMINE, DEXTROAMPHETAMINE, LISDEXAMFETAMINE, DEXTROAMPHETAMINE"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Controlled Drug": 10
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "EN5-5637-03471-02",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrochlorothiazide",
+      "generic": "Hydrochlorothiazide",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "A68-3367-00271-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 207,
+        "searched": "HYDROCHLOROT"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 13
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A68-3367-00271-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bupropion",
+      "generic": "Bupropion",
+      "brand": "Wellbutrin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Wellbutrin",
+          "id": "F60-6533-00817-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "WELLBUTRIN XL 24 hr",
+          "products": [
+            {
+              "licence": "F60-6533-00817-01",
+              "product": "WELLBUTRIN XL 24 hr",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "F64-B768-00816-01",
+              "product": "WELLBUTRIN XL 24 HOUR",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "GN2-A881-11784-01",
+              "product": "WELLBUTRIN XR",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "V90-A912-00816-01",
+              "product": "WELLBUTRIN XL",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "F60-6533-00817-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 9,
+        "searched": "BUPROPION"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Semi-Controlled Drug": 1,
+            "Semi - Controlled Drug": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "F60-6533-00817-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fluoxetine",
+      "generic": "Fluoxetine",
+      "brand": "Prozac",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Prozac",
+          "id": "E40-4386-02397-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "PROZAC",
+          "products": [
+            {
+              "licence": "E40-4386-02397-01",
+              "product": "PROZAC",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "I00-4386-02399-01",
+              "product": "PROZAC",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "E40-4386-02397-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 22,
+        "searched": "FLUOXETINE"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Semi-Controlled Drug": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "E40-4386-02397-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "semaglutide",
+      "generic": "Semaglutide",
+      "brand": "Ozempic / Wegovy",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ozempic",
+          "id": "J58-7900-07748-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "OZEMPIC 0.5",
+          "products": [
+            {
+              "licence": "J58-7900-07748-01",
+              "product": "OZEMPIC 0.5",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-7901-07749-01",
+              "product": "OZEMPIC 1",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-7902-07750-01",
+              "product": "OZEMPIC 0.25",
+              "legal": "RX"
+            },
+            {
+              "licence": "WQ7-7678-19896-01",
+              "product": "OZEMPIC",
+              "legal": "RX"
+            },
+            {
+              "licence": "ZM8-7678-20930-01",
+              "product": "OZEMPIC",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Wegovy",
+          "id": "IK4-B404-12904-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "Wegovy FlexTouch",
+          "products": [
+            {
+              "licence": "IK4-B404-12904-01",
+              "product": "Wegovy FlexTouch",
+              "legal": "RX"
+            },
+            {
+              "licence": "IK6-B404-12905-01",
+              "product": "Wegovy FlexTouch",
+              "legal": "RX"
+            },
+            {
+              "licence": "IK8-B404-12906-01",
+              "product": "Wegovy FlexTouch",
+              "legal": "RX"
+            },
+            {
+              "licence": "IL0-B404-07749-01",
+              "product": "Wegovy FlexTouch",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-B404-12907-01",
+              "product": "Wegovy FlexTouch",
+              "legal": "RX"
+            },
+            {
+              "licence": "ZF2-E592-20833-01",
+              "product": "Wegovy",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "IK4-B404-12904-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 17,
+        "searched": "SEMAGLUTIDE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 14
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "J58-7900-07748-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "montelukast",
+      "generic": "Montelukast",
+      "brand": "Singulair (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Singulair",
+          "id": "VM8-4837-19163-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "SINGULAIR",
+          "products": [
+            {
+              "licence": "VM8-4837-19163-01",
+              "product": "SINGULAIR",
+              "legal": "RX"
+            },
+            {
+              "licence": "VM8-4838-19166-01",
+              "product": "SINGULAIR PAEDIATRIC",
+              "legal": "RX"
+            },
+            {
+              "licence": "VM8-4838-19185-01",
+              "product": "SINGULAIR PAEDIATRIC",
+              "legal": "RX"
+            },
+            {
+              "licence": "VN3-4838-19183-01",
+              "product": "SINGULAIR PAEDIATRIC",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "CC0-C059-03863-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 82,
+        "searched": "MONTELUKAST"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "VM8-4837-19163-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "trazodone",
+      "generic": "Trazodone",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "A41-7174-07180-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 7,
+        "searched": "TRAZODONE"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Semi - Controlled Drug": 7
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A41-7174-07180-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "simvastatin",
+      "generic": "Simvastatin",
+      "brand": "Zocor",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zocor",
+          "id": "I72-5793-05102-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "ZOCOR",
+          "products": [
+            {
+              "licence": "I72-5793-05102-01",
+              "product": "ZOCOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "I72-5793-05103-01",
+              "product": "ZOCOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "I72-5793-05104-01",
+              "product": "ZOCOR",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A19-7285-07287-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 34,
+        "searched": "SIMVASTATIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "I72-5793-05102-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "tamsulosin",
+      "generic": "Tamsulosin",
+      "brand": "Omnic",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Omnic",
+          "id": "M08-3860-05381-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "OMNIC",
+          "products": [
+            {
+              "licence": "M08-3860-05381-01",
+              "product": "OMNIC",
+              "legal": "RX"
+            },
+            {
+              "licence": "M08-3861-05382-01",
+              "product": "OMNIC OCAS",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "B58-5090-05381-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 20,
+        "searched": "TAMSULOSIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "M08-3860-05381-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrocodone",
+      "generic": "Hydrocodone / Paracetamol combination",
+      "brand": "Sold generic, only combined with paracetamol",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "I23-2430-04354-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 1,
+        "searched": "HYDROCODONE"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Narcotic Drug": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "I23-2430-04354-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fluticasone",
+      "generic": "Fluticasone",
+      "brand": "Flixonase / Flixotide",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Flixonase",
+          "id": "F64-1940-02427-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "FLIXONASE AQUEOUS",
+          "products": [
+            {
+              "licence": "F64-1940-02427-01",
+              "product": "FLIXONASE AQUEOUS",
+              "legal": "RX"
+            },
+            {
+              "licence": "F64-1940-02427-02",
+              "product": "FLIXONASE AQUEOUS",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Flixotide",
+          "id": "F61-1942-02424-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "FLIXOTIDE DISKUS",
+          "products": [
+            {
+              "licence": "F61-1942-02424-01",
+              "product": "FLIXOTIDE DISKUS",
+              "legal": "RX"
+            },
+            {
+              "licence": "F62-1942-02417-01",
+              "product": "FLIXOTIDE DISKUS",
+              "legal": "RX"
+            },
+            {
+              "licence": "F62-1942-02420-01",
+              "product": "FLIXOTIDE DISKUS",
+              "legal": "RX"
+            },
+            {
+              "licence": "F62-1942-02426-01",
+              "product": "FLIXOTIDE DISKUS",
+              "legal": "RX"
+            },
+            {
+              "licence": "F62-1943-02418-01",
+              "product": "FLIXOTIDE EVOHALER",
+              "legal": "RX"
+            },
+            {
+              "licence": "F62-1943-02418-02",
+              "product": "FLIXOTIDE EVOHALER",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "BH8-6557-07450-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 83,
+        "searched": "FLUTICASONE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 22
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "F64-1940-02427-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "meloxicam",
+      "generic": "Meloxicam",
+      "brand": "Mobic",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Mobic",
+          "id": "C83-3357-03610-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "MOBIC",
+          "products": [
+            {
+              "licence": "C83-3357-03610-01",
+              "product": "MOBIC",
+              "legal": "RX"
+            },
+            {
+              "licence": "C83-3357-03610-02",
+              "product": "MOBIC",
+              "legal": "RX"
+            },
+            {
+              "licence": "C83-3357-03612-01",
+              "product": "MOBIC",
+              "legal": "RX"
+            },
+            {
+              "licence": "C83-3357-03613-01",
+              "product": "MOBIC",
+              "legal": "RX"
+            },
+            {
+              "licence": "C83-3357-03613-02",
+              "product": "MOBIC",
+              "legal": "RX"
+            },
+            {
+              "licence": "C83-3357-03615-01",
+              "product": "MOBIC",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A49-3401-03611-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 44,
+        "searched": "MELOXICAM"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 8
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "C83-3357-03610-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "apixaban",
+      "generic": "Apixaban",
+      "brand": "Eliquis",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Eliquis",
+          "id": "C95-1604-00416-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "ELIQUIS",
+          "products": [
+            {
+              "licence": "C95-1604-00416-01",
+              "product": "ELIQUIS",
+              "legal": "RX"
+            },
+            {
+              "licence": "C95-1604-00417-01",
+              "product": "ELIQUIS",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "C95-1604-00416-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 2,
+        "searched": "APIXABAN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "C95-1604-00416-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "furosemide",
+      "generic": "Furosemide",
+      "brand": "Lasix",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lasix",
+          "id": "B62-2849-02488-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "LASIX",
+          "products": [
+            {
+              "licence": "B62-2849-02488-01",
+              "product": "LASIX",
+              "legal": "RX"
+            },
+            {
+              "licence": "B62-2849-02491-01",
+              "product": "LASIX",
+              "legal": "RX"
+            },
+            {
+              "licence": "D87-2849-02489-01",
+              "product": "LASIX",
+              "legal": "RX"
+            },
+            {
+              "licence": "FS9-2849-02488-02",
+              "product": "LASIX",
+              "legal": "RX"
+            },
+            {
+              "licence": "L76-2849-02488-01",
+              "product": "LASIX",
+              "legal": "RX"
+            },
+            {
+              "licence": "L78-2849-02490-01",
+              "product": "LASIX",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A41-2063-02489-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 49,
+        "searched": "FUROSEMIDE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 12
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "B62-2849-02488-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-glargine",
+      "generic": "Insulin Glargine",
+      "brand": "Lantus / Toujeo",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lantus",
+          "id": "L78-2842-02989-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "LANTUS",
+          "products": [
+            {
+              "licence": "L78-2842-02989-01",
+              "product": "LANTUS",
+              "legal": "RX"
+            },
+            {
+              "licence": "L78-2843-02989-01",
+              "product": "LANTUS FOR OPTIPEN",
+              "legal": "RX"
+            },
+            {
+              "licence": "L78-2845-02989-01",
+              "product": "LANTUS SOLOSTAR",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Toujeo",
+          "id": "L78-5246-06551-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "TOUJEO SOLOSTAR",
+          "products": [
+            {
+              "licence": "L78-5246-06551-01",
+              "product": "TOUJEO SOLOSTAR",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "C48-2175-02977-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 12,
+        "searched": "INSULIN GLAR, INSULINE GLARGINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "L78-2842-02989-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-lispro",
+      "generic": "Insulin Lispro",
+      "brand": "Humalog",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Humalog",
+          "id": "E40-2395-03008-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "HUMALOG",
+          "products": [
+            {
+              "licence": "E40-2395-03008-01",
+              "product": "HUMALOG",
+              "legal": "RX"
+            },
+            {
+              "licence": "E40-2395-06148-01",
+              "product": "HUMALOG",
+              "legal": "RX"
+            },
+            {
+              "licence": "E40-2397-03010-01",
+              "product": "HUMALOG MIX 25",
+              "legal": "RX"
+            },
+            {
+              "licence": "E40-7289-07289-01",
+              "product": "HUMALOG JUNIOR KWIKPEN",
+              "legal": "RX"
+            },
+            {
+              "licence": "H98-2395-03008-01",
+              "product": "HUMALOG",
+              "legal": "RX"
+            },
+            {
+              "licence": "H98-2395-03008-02",
+              "product": "HUMALOG",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "E40-2395-03008-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 15,
+        "searched": "INSULIN LISP, INSULINE LISPRO"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "E40-2395-03008-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-aspart",
+      "generic": "Insulin Aspart",
+      "brand": "NovoRapid / Fiasp",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "NovoRapid",
+          "id": "J58-3732-02981-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "NOVORAPID",
+          "products": [
+            {
+              "licence": "J58-3732-02981-01",
+              "product": "NOVORAPID",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-3733-02981-01",
+              "product": "NOVORAPID FLEXPEN",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-3734-02981-01",
+              "product": "NOVORAPID PENFILL",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Fiasp",
+          "id": "J58-B984-14031-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "Fiasp FlexTouch",
+          "products": [
+            {
+              "licence": "J58-B984-14031-01",
+              "product": "Fiasp FlexTouch",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-B985-14031-01",
+              "product": "Fiasp Vial",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-B986-14031-01",
+              "product": "Fiasp",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "CD9-9774-10095-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 16,
+        "searched": "INSULIN ASPA, INSULINE ASPART"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "J58-3732-02981-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-regular",
+      "generic": "Insulin Human (Regular)",
+      "brand": "Actrapid / Humulin R",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Actrapid",
+          "id": "J58-0080-03012-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "ACTRAPID HM",
+          "products": [
+            {
+              "licence": "J58-0080-03012-01",
+              "product": "ACTRAPID HM",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-0081-03012-01",
+              "product": "ACTRAPID HM PENFILL",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-0081-03012-02",
+              "product": "ACTRAPID HM PENFILL",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Humulin R",
+          "id": "E40-2411-02979-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "HUMULIN R",
+          "products": [
+            {
+              "licence": "E40-2411-02979-01",
+              "product": "HUMULIN R",
+              "legal": "RX"
+            },
+            {
+              "licence": "E40-2413-02979-01",
+              "product": "HUMULIN-R (REGULAR)",
+              "legal": "RX"
+            },
+            {
+              "licence": "E40-B304-12629-01",
+              "product": "HUMULIN R U-500 KWIKPEN",
+              "legal": "RX"
+            },
+            {
+              "licence": "I01-2411-02980-01",
+              "product": "HUMULIN R",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "E40-2411-02979-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 11,
+        "searched": "INSULIN HUMA, INSULINE HUMAINE, INSULIN REGULAR, INSULIN SOLUBLE, INSULIN SEMI SYNTHETIC, INSULIN INJECTION HUMAN, INSULIN SOLUBLE, INSULIN REGULAR"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 7
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "J58-0080-03012-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-nph",
+      "generic": "Insulin Isophane (NPH)",
+      "brand": "Insulatard / Humulin N",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Insulatard",
+          "id": "J58-2555-02993-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "INSULATARD HM",
+          "products": [
+            {
+              "licence": "J58-2555-02993-01",
+              "product": "INSULATARD HM",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-2556-02993-01",
+              "product": "INSULATARD HM PENFILL",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-2556-02993-02",
+              "product": "INSULATARD HM PENFILL",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-2557-02993-01",
+              "product": "INSULATARD NOVOLET",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Humulin N",
+          "id": "E40-2405-02995-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "HUMULIN N",
+          "products": [
+            {
+              "licence": "E40-2405-02995-01",
+              "product": "HUMULIN N",
+              "legal": "RX"
+            },
+            {
+              "licence": "E40-2412-02992-01",
+              "product": "HUMULIN-N (ISOPHANE)",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "E40-2403-03004-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 29,
+        "searched": "INSULIN ISOP, INSULINE HUMAINE, INSULINE ISOPHANE, ISOPHANE INSULIN, INSULIN HUMAN, INSULIN NPH, INSULIN ISOPHANE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "J58-2555-02993-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-detemir",
+      "generic": "Insulin Detemir",
+      "brand": "Levemir",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Levemir",
+          "id": "J58-2897-02987-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "LEVEMIR FLEXPEN",
+          "products": [
+            {
+              "licence": "J58-2897-02987-01",
+              "product": "LEVEMIR FLEXPEN",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-2898-02987-01",
+              "product": "LEVEMIR PENFILL",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "J58-2897-02987-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 2,
+        "searched": "INSULIN DETE, INSULINE DETEMIR"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "J58-2897-02987-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-degludec",
+      "generic": "Insulin Degludec",
+      "brand": "Tresiba",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tresiba",
+          "id": "J58-5275-02985-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "TRESIBA",
+          "products": [
+            {
+              "licence": "J58-5275-02985-01",
+              "product": "TRESIBA",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-5275-02985-02",
+              "product": "TRESIBA",
+              "legal": "RX"
+            },
+            {
+              "licence": "J58-5275-02986-01",
+              "product": "TRESIBA",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "J58-4690-02976-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 6,
+        "searched": "INSULIN DEGL, INSULINE DEGLUDEC"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "J58-5275-02985-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "duloxetine",
+      "generic": "Duloxetine",
+      "brand": "Cymbalta",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Cymbalta",
+          "id": "I00-1196-01990-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "CYMBALTA",
+          "products": [
+            {
+              "licence": "I00-1196-01990-01",
+              "product": "CYMBALTA",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "I00-1196-01991-01",
+              "product": "CYMBALTA",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "CW9-D119-01991-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 20,
+        "searched": "DULOXETINE"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Semi-Controlled Drug": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "I00-1196-01990-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "famotidine",
+      "generic": "Famotidine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "B30-0415-02273-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 14,
+        "searched": "FAMOTIDINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 13
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "B30-0415-02273-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "empagliflozin",
+      "generic": "Empagliflozin",
+      "brand": "Jardiance",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Jardiance",
+          "id": "C80-2663-02031-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "JARDIANCE",
+          "products": [
+            {
+              "licence": "C80-2663-02031-01",
+              "product": "JARDIANCE",
+              "legal": "RX"
+            },
+            {
+              "licence": "C80-2663-02032-01",
+              "product": "JARDIANCE",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "C80-2663-02031-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 8,
+        "searched": "EMPAGLIFLOZI"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "C80-2663-02031-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "carvedilol",
+      "generic": "Carvedilol",
+      "brand": "Dilatrend",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dilatrend",
+          "id": "FT0-1396-00987-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "DILATREND",
+          "products": [
+            {
+              "licence": "FT0-1396-00987-01",
+              "product": "DILATREND",
+              "legal": "RX"
+            },
+            {
+              "licence": "FT0-1396-00988-01",
+              "product": "DILATREND",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "B08-7197-00986-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 10,
+        "searched": "CARVEDILOL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "FT0-1396-00987-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "tramadol",
+      "generic": "Tramadol",
+      "brand": "Tramal",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tramal",
+          "id": "G02-5257-05581-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "TRAMAL",
+          "products": [
+            {
+              "licence": "G02-5257-05581-01",
+              "product": "TRAMAL",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "G02-5257-05581-02",
+              "product": "TRAMAL",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "N05-5257-05583-01",
+              "product": "TRAMAL",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "N05-5257-05583-02",
+              "product": "TRAMAL",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "N05-5258-05575-01",
+              "product": "TRAMAL RETARD",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "N05-5258-05575-02",
+              "product": "TRAMAL RETARD",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "G02-5257-05581-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 20,
+        "searched": "TRAMADOL"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Controlled Drug": 8
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "G02-5257-05581-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "alprazolam",
+      "generic": "Alprazolam",
+      "brand": "Xanax",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Xanax",
+          "id": "K35-5664-00213-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "XANAX",
+          "products": [
+            {
+              "licence": "K35-5664-00213-01",
+              "product": "XANAX",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "K35-5664-00214-01",
+              "product": "XANAX",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "K35-5664-00215-01",
+              "product": "XANAX",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "K67-5664-00214-01",
+              "product": "XANAX",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A54-4239-00213-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 15,
+        "searched": "ALPRAZOLAM"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Controlled Drug": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "K35-5664-00213-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "prednisone",
+      "generic": "Prednisone",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "O64-4250-04691-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 2,
+        "searched": "PREDNISONE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "O64-4250-04691-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "clopidogrel",
+      "generic": "Clopidogrel",
+      "brand": "Plavix",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Plavix",
+          "id": "L91-4179-01351-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "PLAVIX",
+          "products": [
+            {
+              "licence": "L91-4179-01351-01",
+              "product": "PLAVIX",
+              "legal": "RX"
+            },
+            {
+              "licence": "L91-4179-01352-01",
+              "product": "PLAVIX",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A37-1045-01350-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 24,
+        "searched": "CLOPIDOGREL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "L91-4179-01351-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "aspirin",
+      "generic": "Acetylsalicylic acid (Aspirin)",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "A36-7469-07411-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 49,
+        "searched": "ACETYLSALICY, ASPIRIN"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 11,
+            "Over The Counter - Pharmacy": 18,
+            "Pharmacist Only Medicine": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A36-7469-07411-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oxycodone",
+      "generic": "Oxycodone",
+      "brand": "OxyContin / OxyNorm",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "OxyContin",
+          "id": "B86-3978-04228-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "OXYCONTIN",
+          "products": [
+            {
+              "licence": "B86-3978-04228-01",
+              "product": "OXYCONTIN",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "B86-3978-04231-01",
+              "product": "OXYCONTIN",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "B86-3978-04236-01",
+              "product": "OXYCONTIN",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "B86-3978-04239-01",
+              "product": "OXYCONTIN",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "J07-3978-04241-01",
+              "product": "OXYCONTIN",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "L11-3978-04230-01",
+              "product": "OXYCONTIN",
+              "legal": "CONTROLLED"
+            }
+          ]
+        },
+        {
+          "name": "OxyNorm",
+          "id": "I99-3979-04232-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "OXYNORM",
+          "products": [
+            {
+              "licence": "I99-3979-04232-01",
+              "product": "OXYNORM",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "J07-3979-04229-02",
+              "product": "OXYNORM",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "J07-3979-04232-01",
+              "product": "OXYNORM",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "J07-3979-04232-02",
+              "product": "OXYNORM",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "J07-3979-04234-01",
+              "product": "OXYNORM",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "J07-3979-04240-01",
+              "product": "OXYNORM",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "B11-7945-04232-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 27,
+        "searched": "OXYCODONE"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Narcotic Drug": 21
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "B86-3978-04228-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "methylphenidate",
+      "generic": "Methylphenidate",
+      "brand": "Concerta / Ritalin / Medikinet",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Concerta",
+          "id": "G96-1102-03740-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "CONCERTA",
+          "products": [
+            {
+              "licence": "G96-1102-03740-01",
+              "product": "CONCERTA",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "G96-1102-03741-01",
+              "product": "CONCERTA",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "W45-1102-07166-01",
+              "product": "CONCERTA",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "Z40-1102-08573-02",
+              "product": "CONCERTA",
+              "legal": "CONTROLLED"
+            }
+          ]
+        },
+        {
+          "name": "Ritalin",
+          "id": "J45-4634-03739-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "RITALIN",
+          "products": [
+            {
+              "licence": "J45-4634-03739-01",
+              "product": "RITALIN",
+              "legal": "CONTROLLED"
+            }
+          ]
+        },
+        {
+          "name": "Medikinet",
+          "id": "I46-6985-07168-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "MEDIKINET",
+          "products": [
+            {
+              "licence": "I46-6985-07168-01",
+              "product": "MEDIKINET",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "I46-6985-07169-01",
+              "product": "MEDIKINET",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "I46-6985-07170-01",
+              "product": "MEDIKINET",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "I46-6985-18888-01",
+              "product": "Medikinet",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "I46-6985-18889-01",
+              "product": "MEDIKINET",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "G96-1102-03740-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 13,
+        "searched": "METHYLPHENID"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Controlled Drug": 10
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "G96-1102-03740-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "naproxen",
+      "generic": "Naproxen",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "A54-3680-03987-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 20,
+        "searched": "NAPROXEN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 19
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A54-3680-03987-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "diclofenac-gel",
+      "generic": "Diclofenac (topical gel)",
+      "brand": "Voltaren Emulgel",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Voltaren Emulgel",
+          "id": "HY0-B294-01799-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "Voltaren Emulgel",
+          "products": [
+            {
+              "licence": "HY0-B294-01799-01",
+              "product": "Voltaren Emulgel",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A37-3831-01777-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 33,
+        "searched": "DICLOFENAC"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over The Counter": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "HY0-B294-01799-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fexofenadine",
+      "generic": "Fexofenadine",
+      "brand": "Telfast",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Telfast",
+          "id": "L82-5131-02330-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "TELFAST D",
+          "products": [
+            {
+              "licence": "L82-5131-02330-01",
+              "product": "TELFAST D",
+              "legal": "RX"
+            },
+            {
+              "licence": "L91-5130-02327-01",
+              "product": "TELFAST",
+              "legal": "RX"
+            },
+            {
+              "licence": "L91-5130-02327-02",
+              "product": "TELFAST",
+              "legal": "RX"
+            },
+            {
+              "licence": "L91-5130-02328-02",
+              "product": "TELFAST",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "S72-5130-02327-02",
+              "product": "TELFAST",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "S72-5130-02327-03",
+              "product": "TELFAST",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "D60-1899-02327-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 35,
+        "searched": "FEXOFENADINE"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 2,
+            "Pharmacist Only Medicine": 5,
+            "Over The Counter - Pharmacy": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "L82-5131-02330-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "guaifenesin",
+      "generic": "Guaifenesin",
+      "brand": "Mucinex",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Mucinex",
+          "id": "L34-3413-02674-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "MUCINEX",
+          "products": [
+            {
+              "licence": "L34-3413-02674-01",
+              "product": "MUCINEX",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "D86-0687-01188-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 24,
+        "searched": "GUAIFENESIN, GUAIPHENESIN"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over the Counter - Pharmacy": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "L34-3413-02674-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "dextromethorphan",
+      "generic": "Dextromethorphan",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "A68-0469-00962-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 19,
+        "searched": "DEXTROMETHOR"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Semi-Controlled Drug": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A68-0469-00962-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oxymetazoline",
+      "generic": "Oxymetazoline (nasal spray)",
+      "brand": "Afrin / Nasivin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Afrin",
+          "id": "M20-0142-04245-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "AFRIN",
+          "products": [
+            {
+              "licence": "M20-0142-04245-01",
+              "product": "AFRIN",
+              "legal": "RX"
+            },
+            {
+              "licence": "M20-0142-04246-01",
+              "product": "AFRIN",
+              "legal": "RX"
+            },
+            {
+              "licence": "M20-0142-04247-01",
+              "product": "AFRIN",
+              "legal": "RX"
+            },
+            {
+              "licence": "M20-0142-04248-01",
+              "product": "AFRIN",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Nasivin",
+          "id": "H21-3489-04246-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "NASIVIN",
+          "products": [
+            {
+              "licence": "H21-3489-04246-01",
+              "product": "NASIVIN",
+              "legal": "RX"
+            },
+            {
+              "licence": "H21-3489-04248-01",
+              "product": "NASIVIN",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "H16-3968-04248-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 13,
+        "searched": "OXYMETAZOLIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "M20-0142-04245-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bismuth-subsalicylate",
+      "generic": "Bismuth subsalicylate",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 0,
+        "searched": "BISMUTH SUBS"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "BISMUTH SUBS",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "calcium-carbonate",
+      "generic": "Calcium carbonate (antacid)",
+      "brand": "Tums",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tums",
+          "id": "F71-8623-08531-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "TUMS EXTRA STRENGTH 750 Assorted Fruit",
+          "products": [
+            {
+              "licence": "F71-8623-08531-01",
+              "product": "TUMS EXTRA STRENGTH 750 Assorted Fruit",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A01-0015-02452-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 89,
+        "searched": "CALCIUM CARB"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over The Counter": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "F71-8623-08531-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "simeticone",
+      "generic": "Simeticone",
+      "brand": "Disflatyl",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Disflatyl",
+          "id": "H84-1433-05096-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "DISFLATYL",
+          "products": [
+            {
+              "licence": "H84-1433-05096-01",
+              "product": "DISFLATYL",
+              "legal": "OTC"
+            },
+            {
+              "licence": "H84-1433-05096-02",
+              "product": "DISFLATYL",
+              "legal": "OTC"
+            },
+            {
+              "licence": "H84-1433-05097-01",
+              "product": "DISFLATYL",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "AH4-8864-08822-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 85,
+        "searched": "SIMETICONE, SIMETHICONE"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over The Counter - Pharmacy": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "H84-1433-05096-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oral-rehydration-salts",
+      "generic": "Oral rehydration salts",
+      "brand": "Pedialyte / Oralite",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Pedialyte",
+          "id": "A23-4049-04192-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "PEDIALYTE",
+          "products": [
+            {
+              "licence": "A23-4049-04192-01",
+              "product": "PEDIALYTE",
+              "legal": "OTC"
+            },
+            {
+              "licence": "A23-4049-04193-01",
+              "product": "PEDIALYTE",
+              "legal": "OTC"
+            }
+          ]
+        },
+        {
+          "name": "Oralite",
+          "id": "H37-3915-04194-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "ORALITE",
+          "products": [
+            {
+              "licence": "H37-3915-04194-01",
+              "product": "ORALITE",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A23-4049-04192-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 41,
+        "searched": "ORAL REHYDRA, ORS"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over The Counter - Pharmacy": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A23-4049-04192-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bisacodyl",
+      "generic": "Bisacodyl",
+      "brand": "Dulcolax",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dulcolax",
+          "id": "A08-1518-00721-03",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "DULCOLAX",
+          "products": [
+            {
+              "licence": "A08-1518-00721-03",
+              "product": "DULCOLAX",
+              "legal": "OTC"
+            },
+            {
+              "licence": "C80-1518-00721-01",
+              "product": "DULCOLAX",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "C81-1518-00721-02",
+              "product": "DULCOLAX",
+              "legal": "RX"
+            },
+            {
+              "licence": "L93-1518-00720-02",
+              "product": "DULCOLAX",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A08-1518-00721-03",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 11,
+        "searched": "BISACODYL"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over The Counter": 1,
+            "Pharmacist Only Medicine": 1,
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A08-1518-00721-03",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "polyethylene-glycol",
+      "generic": "Polyethylene glycol 3350 (macrogol)",
+      "brand": "Casenlax / Macrostip",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Casenlax",
+          "id": "S84-7362-07337-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "CASENLAX",
+          "products": [
+            {
+              "licence": "S84-7362-07337-01",
+              "product": "CASENLAX",
+              "legal": "OTC"
+            },
+            {
+              "licence": "S84-7362-07338-01",
+              "product": "CASENLAX",
+              "legal": "OTC"
+            }
+          ]
+        },
+        {
+          "name": "Macrostip",
+          "id": "AR7-9124-09061-02",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "MACROSTIP",
+          "products": [
+            {
+              "licence": "AR7-9124-09061-02",
+              "product": "MACROSTIP",
+              "legal": "OTC"
+            },
+            {
+              "licence": "AW2-9062-09144-01",
+              "product": "MACROSTIP SACHETS",
+              "legal": "OTC"
+            },
+            {
+              "licence": "AW2-9064-09064-01",
+              "product": "MACROSTIP PSYLLIUM",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "1A2-C467-15273-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 63,
+        "searched": "POLYETHYLENE, MACROGOL"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over The Counter - Pharmacy": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "S84-7362-07337-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "meclozine",
+      "generic": "Meclozine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "N68-5629-03585-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 3,
+        "searched": "MECLOZINE, MECLIZINE, MECLOZINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "N68-5629-03585-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrocortisone-cream",
+      "generic": "Hydrocortisone (cream)",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "B38-2992-02829-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 37,
+        "searched": "HYDROCORTISO"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 20,
+            "Pharmacist Only Medicine": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "B38-2992-02829-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "clotrimazole",
+      "generic": "Clotrimazole",
+      "brand": "Canesten",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Canesten",
+          "id": "C08-0784-01357-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "CANESTEN",
+          "products": [
+            {
+              "licence": "C08-0784-01357-01",
+              "product": "CANESTEN",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "C08-0784-01357-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 10,
+        "searched": "CLOTRIMAZOLE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "C08-0784-01357-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "antibiotic-ointment",
+      "generic": "Bacitracin / Neomycin / Polymyxin B (antibiotic ointment)",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "CW7-A056-10466-02",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 3,
+        "searched": "BACITRACIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "CW7-A056-10466-02",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "doxylamine",
+      "generic": "Doxylamine",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "B08-7746-07617-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 4,
+        "searched": "DOXYLAMINE"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": "RX",
+        "result": "na",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 4
+          }
+        }
+      },
+      "verified": null,
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Entry says \"Not sold here\" but the registry lists products with this ingredient"
+      ]
+    },
+    {
+      "id": "levonorgestrel",
+      "generic": "Levonorgestrel (emergency contraception)",
+      "brand": "Navela / Ez-One",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Navela",
+          "id": "TV5-6452-18550-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "NAVELA",
+          "products": [
+            {
+              "licence": "TV5-6452-18550-01",
+              "product": "NAVELA",
+              "legal": "OTC"
+            },
+            {
+              "licence": "TV5-6452-20009-01",
+              "product": "NAVELA",
+              "legal": "OTC"
+            }
+          ]
+        },
+        {
+          "name": "Ez-One",
+          "id": "EN2-A075-06586-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "EZ-ONE",
+          "products": [
+            {
+              "licence": "EN2-A075-06586-01",
+              "product": "EZ-ONE",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "C05-3278-02216-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 14,
+        "searched": "LEVONORGESTR"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "Over The Counter - Pharmacy": 2,
+            "Pharmacist Only Medicine": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "TV5-6452-18550-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "atovaquone-proguanil",
+      "generic": "Atovaquone / Proguanil",
+      "brand": "Malarone",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Malarone",
+          "id": "F82-3095-00527-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "MALARONE",
+          "products": [
+            {
+              "licence": "F82-3095-00527-01",
+              "product": "MALARONE",
+              "legal": "RX"
+            },
+            {
+              "licence": "F82-3095-00528-01",
+              "product": "MALARONE",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "D27-8735-00526-02",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 9,
+        "searched": "ATOVAQUONE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "F82-3095-00527-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "doxycycline",
+      "generic": "Doxycycline",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "AK2-8968-01973-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 20,
+        "searched": "DOXYCYCLINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 20
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "AK2-8968-01973-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "azithromycin",
+      "generic": "Azithromycin",
+      "brand": "Zithromax",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zithromax",
+          "id": "K35-5787-00575-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "ZITHROMAX",
+          "products": [
+            {
+              "licence": "K35-5787-00575-01",
+              "product": "ZITHROMAX",
+              "legal": "RX"
+            },
+            {
+              "licence": "K35-5787-00575-02",
+              "product": "ZITHROMAX",
+              "legal": "RX"
+            },
+            {
+              "licence": "K35-5787-00575-03",
+              "product": "ZITHROMAX",
+              "legal": "RX"
+            },
+            {
+              "licence": "K35-5787-00576-01",
+              "product": "ZITHROMAX",
+              "legal": "RX"
+            },
+            {
+              "licence": "K35-5787-00576-02",
+              "product": "ZITHROMAX",
+              "legal": "RX"
+            },
+            {
+              "licence": "K42-5787-00580-01",
+              "product": "ZITHROMAX",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A49-5792-00575-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 90,
+        "searched": "AZITHROMYCIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 7
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "K35-5787-00575-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ciprofloxacin",
+      "generic": "Ciprofloxacin",
+      "brand": "Ciprobay",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ciprobay",
+          "id": "A58-0965-01277-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "CIPROBAY HC OTIC",
+          "products": [
+            {
+              "licence": "A58-0965-01277-01",
+              "product": "CIPROBAY HC OTIC",
+              "legal": "RX"
+            },
+            {
+              "licence": "C10-0964-01270-01",
+              "product": "CIPROBAY",
+              "legal": "RX"
+            },
+            {
+              "licence": "C10-0964-01274-01",
+              "product": "CIPROBAY",
+              "legal": "RX"
+            },
+            {
+              "licence": "C10-0964-01275-01",
+              "product": "CIPROBAY",
+              "legal": "RX"
+            },
+            {
+              "licence": "C18-0964-01276-01",
+              "product": "CIPROBAY",
+              "legal": "RX"
+            },
+            {
+              "licence": "C18-0964-01276-02",
+              "product": "CIPROBAY",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A37-0524-01274-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 85,
+        "searched": "CIPROFLOXACI"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A58-0965-01277-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "acetazolamide",
+      "generic": "Acetazolamide",
+      "brand": "Diamox",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Diamox",
+          "id": "B29-1356-00088-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "DIAMOX",
+          "products": [
+            {
+              "licence": "B29-1356-00088-01",
+              "product": "DIAMOX",
+              "legal": "RX"
+            },
+            {
+              "licence": "D78-1356-00086-01",
+              "product": "DIAMOX",
+              "legal": "RX"
+            },
+            {
+              "licence": "F94-1356-00086-01",
+              "product": "DIAMOX",
+              "legal": "RX"
+            },
+            {
+              "licence": "G20-1356-00086-01",
+              "product": "DIAMOX",
+              "legal": "RX"
+            },
+            {
+              "licence": "H82-1356-00086-01",
+              "product": "DIAMOX",
+              "legal": "RX"
+            },
+            {
+              "licence": "I78-1356-00087-01",
+              "product": "DIAMOX",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "B08-0042-00086-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 20,
+        "searched": "ACETAZOLAMID"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "B29-1356-00088-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "scopolamine",
+      "generic": "Scopolamine (motion-sickness patch)",
+      "brand": "Scopoderm",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Scopoderm",
+          "id": "D56-4747-05035-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "SCOPODERM TTS",
+          "products": [
+            {
+              "licence": "D56-4747-05035-01",
+              "product": "SCOPODERM TTS",
+              "legal": "RX"
+            },
+            {
+              "licence": "DR6-4747-05035-02",
+              "product": "SCOPODERM TTS",
+              "legal": "RX"
+            },
+            {
+              "licence": "EI3-4746-05035-02",
+              "product": "SCOPODERM",
+              "legal": "RX"
+            },
+            {
+              "licence": "F81-4747-05035-02",
+              "product": "SCOPODERM TTS",
+              "legal": "RX"
+            },
+            {
+              "licence": "T51-4746-05035-01",
+              "product": "SCOPODERM",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "D56-4747-05035-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 8,
+        "searched": "SCOPOLAMINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "D56-4747-05035-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ondansetron",
+      "generic": "Ondansetron",
+      "brand": "Zofran",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zofran",
+          "id": "F60-5795-04177-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "ZOFRAN",
+          "products": [
+            {
+              "licence": "F60-5795-04177-01",
+              "product": "ZOFRAN",
+              "legal": "RX"
+            },
+            {
+              "licence": "F60-5795-04179-01",
+              "product": "ZOFRAN",
+              "legal": "RX"
+            },
+            {
+              "licence": "F63-5795-04176-01",
+              "product": "ZOFRAN",
+              "legal": "RX"
+            },
+            {
+              "licence": "F63-5795-04176-02",
+              "product": "ZOFRAN",
+              "legal": "RX"
+            },
+            {
+              "licence": "F74-5795-04178-01",
+              "product": "ZOFRAN",
+              "legal": "RX"
+            },
+            {
+              "licence": "H75-5795-04172-01",
+              "product": "ZOFRAN",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A72-3873-04176-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 107,
+        "searched": "ONDANSETRON"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 11
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "F60-5795-04177-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "epinephrine",
+      "generic": "Epinephrine (adrenaline auto-injector)",
+      "brand": "EpiPen / Jext",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "EpiPen",
+          "id": "A84-1677-02065-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "EPIPEN",
+          "products": [
+            {
+              "licence": "A84-1677-02065-01",
+              "product": "EPIPEN",
+              "legal": "RX"
+            },
+            {
+              "licence": "A84-1677-02066-01",
+              "product": "EPIPEN",
+              "legal": "RX"
+            },
+            {
+              "licence": "B57-1678-02063-01",
+              "product": "EPIPEN ADULT",
+              "legal": "RX"
+            },
+            {
+              "licence": "E00-1677-02063-01",
+              "product": "EPIPEN",
+              "legal": "RX"
+            },
+            {
+              "licence": "E01-1679-02061-01",
+              "product": "EPIPEN JUNIOR",
+              "legal": "RX"
+            },
+            {
+              "licence": "I41-1678-02064-01",
+              "product": "EPIPEN ADULT",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Jext",
+          "id": "R85-6969-02063-01",
+          "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+          "confirmed": true,
+          "note": null,
+          "matched": "Jext 300",
+          "products": [
+            {
+              "licence": "R85-6969-02063-01",
+              "product": "Jext 300",
+              "legal": "RX"
+            },
+            {
+              "licence": "S30-9220-09184-02",
+              "product": "JEXT",
+              "legal": "RX"
+            },
+            {
+              "licence": "S30-9220-09186-02",
+              "product": "JEXT",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "A02-5695-03428-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "registeredProducts": 80,
+        "searched": "EPINEPHRINE, ADRENALIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "DoH dispense mode",
+          "products": {
+            "POM": 11
+          }
+        }
+      },
+      "verified": {
+        "registry": "DoH Abu Dhabi drug list (UAE)",
+        "id": "A84-1677-02065-01",
+        "url": "https://www.doh.gov.ae/en/resources/drug-search-page",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    }
+  ]
+}

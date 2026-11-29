@@ -1,0 +1,6109 @@
+{
+  "country": "IE",
+  "registry": "HPRA authorised medicines list (Ireland)",
+  "registryVersion": "10299 authorised products, published 2026-11-27",
+  "checked": "2026-11-27",
+  "summary": {
+    "entries": 82,
+    "brandEntries": 65,
+    "brandEntriesConfirmed": 65,
+    "brandNames": 85,
+    "brandNamesConfirmed": 85,
+    "verified": 80,
+    "verifiedAbsent": 5,
+    "statusAgree": 73,
+    "statusDiffer": 2,
+    "statusNotComparable": 7,
+    "confidenceRaised": 78,
+    "flagged": 4
+  },
+  "entries": [
+    {
+      "id": "paracetamol",
+      "generic": "Paracetamol",
+      "brand": "Panadol / Paralief",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Panadol",
+          "id": "PA0678/107/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Panadol 500 mg Film Coated Tablets",
+          "products": [
+            {
+              "licence": "PA0678/107/001",
+              "product": "Panadol 500 mg Film Coated Tablets",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA0678/039/014",
+              "product": "Panadol ActiFast 500mg Soluble Tablets",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA0678/039/017",
+              "product": "Panadol Actifast Lemon 500 mg Soluble Tablets",
+              "marketed": "Unknown",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA0678/039/012",
+              "product": "Panadol Actifast Tablets 500mg",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA0678/039/003",
+              "product": "Panadol Baby 120 mg/5 ml, Oral Suspension",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA0678/011/002",
+              "product": "Panadol Cold & Flu Hot Blackcurrant Powder for Oral SolutionParacetamol 600mgAscorbic acid 40mg",
+              "marketed": "Not marketed",
+              "legal": "OTC"
+            }
+          ]
+        },
+        {
+          "name": "Paralief",
+          "id": "PA0126/020/004",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Paralief 500 mg Effervescent Tablets",
+          "products": [
+            {
+              "licence": "PA0126/020/004",
+              "product": "Paralief 500 mg Effervescent Tablets",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA0126/020/008",
+              "product": "Paralief 500 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA0126/020/007",
+              "product": "Paralief 500 mg soft capsules",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA0126/020/001",
+              "product": "Paralief 500mg Tablets",
+              "marketed": "Not marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA0126/272/001",
+              "product": "Paralief Cold & Flu hard capsules Paracetamol 300 mg Caffeine 25 mg Phenylephrine hydrochloride 5 mg",
+              "marketed": "Not marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA0126/020/006",
+              "product": "Paralief Hot Lemon Drink 600 mg powder for oral solution in sachet",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23490/006/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 153,
+        "searched": "PARACETAMOL, ACETAMINOPHEN"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "OTC": 13,
+            "PHARMACY": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0678/107/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ibuprofen",
+      "generic": "Ibuprofen",
+      "brand": "Nurofen",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Nurofen",
+          "id": "PA0979/032/006",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Nurofen 200 mg Coated Tablets",
+          "products": [
+            {
+              "licence": "PPA0465/430/002",
+              "product": "Nurofen 200 mg coated tablets",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA0979/032/006",
+              "product": "Nurofen 200 mg Coated Tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA0979/032/003",
+              "product": "Nurofen 5% w/w Gel",
+              "marketed": "Not marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA0979/075/001",
+              "product": "Nurofen Advance 200 mg Tablets",
+              "marketed": "Not marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PPA0465/337/002",
+              "product": "Nurofen Cold & Flu film-coated tablets Ibuprofen 200mg Pseudoephedrine hydrochloride 30mg",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA0979/033/001",
+              "product": "Nurofen Cold & Flu Film-coated Tablets Ibuprofen 200mg Pseudophedrine hydrochloride 30mg",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0678/061/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 103,
+        "searched": "IBUPROFEN"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 27
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0979/032/006",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "loratadine",
+      "generic": "Loratadine",
+      "brand": "Clarityn",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Clarityn",
+          "id": "PA1410/075/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Clarityn 10 mg Tablets",
+          "products": [
+            {
+              "licence": "PPA1463/222/001",
+              "product": "Clarityn 10 mg tablets",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA1410/075/001",
+              "product": "Clarityn 10 mg Tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PPA0465/510/001",
+              "product": "Clarityn 10 mg Tablets",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA1410/075/002",
+              "product": "Clarityn 1mg/1ml Syrup",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1410/075/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 8,
+        "searched": "LORATADINE"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 3,
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1410/075/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry PHARMACY, registry MIXED"
+      ]
+    },
+    {
+      "id": "cetirizine",
+      "generic": "Cetirizine",
+      "brand": "Zirtek",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zirtek",
+          "id": "PA0891/008/003",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zirtek 1 mg/ml oral solution",
+          "products": [
+            {
+              "licence": "PA0891/008/003",
+              "product": "Zirtek 1 mg/ml oral solution",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PPA1463/214/001",
+              "product": "Zirtek 1 mg/ml oral solution",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PPA0465/502/001",
+              "product": "Zirtek 1 mg/ml oral solution",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA0891/008/004",
+              "product": "Zirtek 10 mg/ml Oral Drops, Solution",
+              "marketed": "Not marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA0891/008/002",
+              "product": "Zirtek 10 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA0891/008/005",
+              "product": "Zirtek Allergy Relief 10 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0126/267/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 21,
+        "searched": "CETIRIZINE"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0891/008/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "diphenhydramine",
+      "generic": "Diphenhydramine",
+      "brand": "Nytol (sold as a sleep aid)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Nytol",
+          "id": "PA1186/016/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Nytol One-A-Night 50 mg Tablets",
+          "products": [
+            {
+              "licence": "PA1186/016/001",
+              "product": "Nytol One-A-Night 50 mg Tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23490/008/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 11,
+        "searched": "DIPHENHYDRAM"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1186/016/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "loperamide",
+      "generic": "Loperamide",
+      "brand": "Imodium / Arret",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Imodium",
+          "id": "PA23490/025/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Imodium 2 mg Capsules",
+          "products": [
+            {
+              "licence": "PA23490/025/002",
+              "product": "Imodium 2 mg Capsules",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23490/025/001",
+              "product": "Imodium Instants 2 mg Orodispersible Tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PPA0465/001/002",
+              "product": "Imodium Instants 2 mg Orodispersible Tablets",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PPA1463/207/001",
+              "product": "Imodium Instants 2 mg Orodispersible Tablets",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA23490/025/003",
+              "product": "Imodium LiquiRelief 2mg Soft Capsules",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA23490/030/001",
+              "product": "Imodium Plus 2 mg/125 mg Tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        },
+        {
+          "name": "Arret",
+          "id": "PA23490/023/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Arret 2mg Hard Capsules",
+          "products": [
+            {
+              "licence": "PPA0465/155/001",
+              "product": "Arret 2 mg Hard Capsules",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA23490/023/001",
+              "product": "Arret 2mg Hard Capsules",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23490/023/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 9,
+        "searched": "LOPERAMIDE"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "MIXED",
+        "result": "differ",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 1,
+            "PHARMACY": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23490/025/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Status differs: entry PHARMACY, registry MIXED"
+      ]
+    },
+    {
+      "id": "omeprazole",
+      "generic": "Omeprazole",
+      "brand": "Losec",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Losec",
+          "id": "PA1410/066/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Losec Control 20 mg gastro-resistant tablets",
+          "products": [
+            {
+              "licence": "PA1410/066/001",
+              "product": "Losec Control 20 mg gastro-resistant tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA2239/009/001",
+              "product": "Losec MUPS 10 mg gastro-resistant tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/423/003",
+              "product": "Losec MUPS 10 mg gastro-resistant tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA1463/141/002",
+              "product": "Losec MUPS 10 mg gastro-resistant tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2239/009/002",
+              "product": "Losec MUPS 20 mg gastro-resistant tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/423/001",
+              "product": "Losec MUPS 20 mg gastro-resistant tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1410/066/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 29,
+        "searched": "OMEPRAZOLE"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 1,
+            "RX": 7
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1410/066/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "pseudoephedrine",
+      "generic": "Pseudoephedrine",
+      "brand": "Non-Drowsy Sudafed",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Non-Drowsy Sudafed",
+          "id": "PA23490/034/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Non-Drowsy Sudafed Decongestant 30 mg/5 ml Syrup",
+          "products": [
+            {
+              "licence": "PA23490/034/001",
+              "product": "Non-Drowsy Sudafed Decongestant 30 mg/5 ml Syrup",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA23490/034/002",
+              "product": "Non-Drowsy Sudafed Decongestant 60 mg Film-Coated Tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23490/029/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 23,
+        "searched": "PSEUDOEPHEDR"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23490/034/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "melatonin",
+      "generic": "Melatonin",
+      "brand": "Circadin / Meladura",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Circadin",
+          "id": "EU/1/07/392/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Circadin 2 mg prolonged-release tablets",
+          "products": [
+            {
+              "licence": "EU/1/07/392/001",
+              "product": "Circadin 2 mg prolonged-release tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Meladura",
+          "id": "PA1436/047/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Meladura 2 mg prolonged-release tablets",
+          "products": [
+            {
+              "licence": "PA1436/047/001",
+              "product": "Meladura 2 mg prolonged-release tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1436/047/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 9,
+        "searched": "MELATONIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/07/392/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "dimenhydrinate",
+      "generic": "Dimenhydrinate",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1238/001/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 1,
+        "searched": "DIMENHYDRINA"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": "RX",
+        "result": "na",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": null,
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Entry says \"Not sold here\" but the registry lists products with this ingredient"
+      ]
+    },
+    {
+      "id": "amoxicillin",
+      "generic": "Amoxicillin",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0711/162/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 41,
+        "searched": "AMOXICILLIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 14
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0711/162/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "metformin",
+      "generic": "Metformin",
+      "brand": "Glucophage (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Glucophage",
+          "id": "PA2286/005/003",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Glucophage 1000 mg film-coated tablets",
+          "products": [
+            {
+              "licence": "PA2286/005/003",
+              "product": "Glucophage 1000 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2286/005/001",
+              "product": "Glucophage 500 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2286/005/002",
+              "product": "Glucophage 850 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA2286/005/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 88,
+        "searched": "METFORMIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA2286/005/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "sertraline",
+      "generic": "Sertraline",
+      "brand": "Lustral (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lustral",
+          "id": "PA23355/048/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lustral 100 mg film-coated tablets",
+          "products": [
+            {
+              "licence": "PA23355/048/002",
+              "product": "Lustral 100 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/062/002",
+              "product": "Lustral 100 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/048/001",
+              "product": "Lustral 50 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/062/001",
+              "product": "Lustral 50 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23355/048/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 18,
+        "searched": "SERTRALINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23355/048/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "albuterol",
+      "generic": "Salbutamol",
+      "brand": "Ventolin / Salamol",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ventolin",
+          "id": "PA1077/049/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Ventolin 1 mg/ml concentrate for solution for intravenous infusion",
+          "products": [
+            {
+              "licence": "PA1077/049/002",
+              "product": "Ventolin 1 mg/ml concentrate for solution for intravenous infusion",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA1077/049/012",
+              "product": "Ventolin 2mg/5ml Oral Solution",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA1077/049/001",
+              "product": "Ventolin 500 micrograms/ml solution for injection",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA1077/049/011",
+              "product": "Ventolin Diskus 200 micrograms Inhalation Powder, pre-dispensed",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA1077/049/010",
+              "product": "Ventolin Evohaler 100 micrograms pressurised inhalation, suspension",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Salamol",
+          "id": "PA0436/032/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Salamol CFC-Free Inhaler 100 micrograms pressurised inhalation, suspension",
+          "products": [
+            {
+              "licence": "PA0436/032/001",
+              "product": "Salamol CFC-Free Inhaler 100 micrograms pressurised inhalation, suspension",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA0436/032/002",
+              "product": "Salamol Easi-Breathe CFC-Free Inhaler 100 micrograms Pressurised Inhalation, Suspension",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA1986/086/001",
+              "product": "Salamol Steri-Neb 2.5 mg/2.5 ml nebuliser solution",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA1986/086/002",
+              "product": "Salamol Steri-Neb 5 mg/2.5 ml Nebuliser Solution",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1815/001/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 18,
+        "searched": "SALBUTAMOL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1077/049/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "atorvastatin",
+      "generic": "Atorvastatin",
+      "brand": "Lipitor (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lipitor",
+          "id": "PA23355/047/006",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lipitor 10 mg chewable tablets",
+          "products": [
+            {
+              "licence": "PA23355/047/006",
+              "product": "Lipitor 10 mg chewable tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/047/001",
+              "product": "Lipitor 10 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/075/001",
+              "product": "Lipitor 10 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/047/007",
+              "product": "Lipitor 20 mg chewable tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/047/002",
+              "product": "Lipitor 20 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/075/002",
+              "product": "Lipitor 20 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0711/180/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 107,
+        "searched": "ATORVASTATIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 11
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23355/047/006",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "levothyroxine",
+      "generic": "Levothyroxine",
+      "brand": "Eltroxin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Eltroxin",
+          "id": "PA1142/028/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Eltroxin 100 microgram Tablets",
+          "products": [
+            {
+              "licence": "PA1142/028/002",
+              "product": "Eltroxin 100 microgram Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA1142/029/001",
+              "product": "Eltroxin 25 microgram Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA1142/028/001",
+              "product": "Eltroxin 50 microgram Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1142/028/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 30,
+        "searched": "LEVOTHYROXIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1142/028/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "lisinopril",
+      "generic": "Lisinopril",
+      "brand": "Zestril (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zestril",
+          "id": "PA22657/007/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zestril 10 mg Tablets",
+          "products": [
+            {
+              "licence": "PA22657/007/002",
+              "product": "Zestril 10 mg Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA22657/007/003",
+              "product": "Zestril 20mg Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/066/005",
+              "product": "Zestril 5 mg Tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA22657/007/001",
+              "product": "Zestril 5mg Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1330/013/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 22,
+        "searched": "LISINOPRIL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA22657/007/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amlodipine",
+      "generic": "Amlodipine",
+      "brand": "Istin (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Istin",
+          "id": "PA23355/059/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Istin 10 mg tablets",
+          "products": [
+            {
+              "licence": "PA23355/059/004",
+              "product": "Istin 10 mg hard capsule",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/059/002",
+              "product": "Istin 10 mg tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/065/002",
+              "product": "Istin 10 mg tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/059/003",
+              "product": "Istin 5 mg hard capsule",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/059/001",
+              "product": "Istin 5 mg tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/065/001",
+              "product": "Istin 5 mg tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0568/018/004",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 157,
+        "searched": "AMLODIPINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23355/059/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "metoprolol",
+      "generic": "Metoprolol",
+      "brand": "Betaloc / Metocor",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Betaloc",
+          "id": "PA1404/007/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Betaloc 1 mg/ml solution for injection",
+          "products": [
+            {
+              "licence": "PA1404/007/001",
+              "product": "Betaloc 1 mg/ml solution for injection",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Metocor",
+          "id": "PA0711/008/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Metocor 100 mg Tablets",
+          "products": [
+            {
+              "licence": "PA0711/008/002",
+              "product": "Metocor 100 mg Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA0711/008/001",
+              "product": "Metocor 50 mg Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1404/007/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 3,
+        "searched": "METOPROLOL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1404/007/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "losartan",
+      "generic": "Losartan",
+      "brand": "Cozaar (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Cozaar",
+          "id": "PA23198/002/003",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Cozaar 100 mg Film-coated Tablets",
+          "products": [
+            {
+              "licence": "PPA0465/106/002",
+              "product": "Cozaar 100 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA1463/029/002",
+              "product": "Cozaar 100 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23198/002/003",
+              "product": "Cozaar 100 mg Film-coated Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23198/002/001",
+              "product": "Cozaar 12.5mg Film-coated Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/106/001",
+              "product": "Cozaar 50 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA1463/029/001",
+              "product": "Cozaar 50 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23198/002/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 39,
+        "searched": "LOSARTAN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 7
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23198/002/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "gabapentin",
+      "generic": "Gabapentin",
+      "brand": "Neurontin (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Neurontin",
+          "id": "PA23355/051/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Neurontin 100 mg hard capsules",
+          "products": [
+            {
+              "licence": "PA23355/051/001",
+              "product": "Neurontin 100 mg hard capsules",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/051/002",
+              "product": "Neurontin 300 mg hard capsules",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/051/003",
+              "product": "Neurontin 400 mg hard capsules",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/051/004",
+              "product": "Neurontin 600 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/051/005",
+              "product": "Neurontin 800 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23081/010/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 24,
+        "searched": "GABAPENTIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23355/051/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "rosuvastatin",
+      "generic": "Rosuvastatin",
+      "brand": "Crestor (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Crestor",
+          "id": "PA2242/016/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Crestor 10 mg film-coated tablets",
+          "products": [
+            {
+              "licence": "PA2242/016/002",
+              "product": "Crestor 10 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/441/002",
+              "product": "Crestor 10 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA1463/119/002",
+              "product": "Crestor 10 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA2306/038/002",
+              "product": "Crestor 10 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2242/016/003",
+              "product": "Crestor 20 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/441/003",
+              "product": "Crestor 20 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA2242/016/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 59,
+        "searched": "ROSUVASTATIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 15
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA2242/016/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "pantoprazole",
+      "generic": "Pantoprazole",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1347/006/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 24,
+        "searched": "PANTOPRAZOLE"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 5,
+            "RX": 19
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1347/006/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "escitalopram",
+      "generic": "Escitalopram",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0711/194/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 52,
+        "searched": "ESCITALOPRAM"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 52
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0711/194/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "amphetamine",
+      "generic": "Amphetamine / Dextroamphetamine",
+      "brand": "Tyvense (lisdexamfetamine)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tyvense",
+          "id": "PA23211/005/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Tyvense 20 mg capsules, hard",
+          "products": [
+            {
+              "licence": "PA23211/005/001",
+              "product": "Tyvense 20 mg capsules, hard",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA23211/005/002",
+              "product": "Tyvense 30 mg capsules, hard",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA23211/005/003",
+              "product": "Tyvense 40 mg capsules, hard",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA23211/005/004",
+              "product": "Tyvense 50 mg capsules, hard",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA23211/005/005",
+              "product": "Tyvense 60 mg capsules, hard",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA23211/005/006",
+              "product": "Tyvense 70 mg capsules, hard",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23211/005/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 12,
+        "searched": "AMPHETAMINE, AMFETAMINE, DEXAMFETAMINE, DEXTROAMPHETAMINE, LISDEXAMFETAMINE"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "CONTROLLED": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23211/005/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrochlorothiazide",
+      "generic": "Hydrochlorothiazide",
+      "brand": "Sold generic, only combined with other medicines",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0126/303/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 159,
+        "searched": "HYDROCHLOROT"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 159
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0126/303/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bupropion",
+      "generic": "Bupropion",
+      "brand": "Zyban",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zyban",
+          "id": "PA1077/017/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zyban 150 mg prolonged release tablets",
+          "products": [
+            {
+              "licence": "PA1077/017/001",
+              "product": "Zyban 150 mg prolonged release tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA2306/005/001",
+              "product": "Zyban 150 mg prolonged release tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/496/001",
+              "product": "Zyban 150 mg prolonged release tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA23080/035/001",
+              "product": "Zyban 150 mg prolonged release tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA1463/229/001",
+              "product": "Zyban 150 mg prolonged-release tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1077/017/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 6,
+        "searched": "BUPROPION"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 5
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1077/017/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fluoxetine",
+      "generic": "Fluoxetine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA22697/010/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 11,
+        "searched": "FLUOXETINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 11
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA22697/010/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "semaglutide",
+      "generic": "Semaglutide",
+      "brand": "Ozempic / Wegovy",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ozempic",
+          "id": "EU/1/17/1251/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Ozempic 0.25 mg solution for injection in pre-filled pen",
+          "products": [
+            {
+              "licence": "EU/1/17/1251/002",
+              "product": "Ozempic 0.25 mg solution for injection in pre-filled pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/17/1251/003-004",
+              "product": "Ozempic 0.5 mg solution for injection in pre-filled pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/17/1251/012-013",
+              "product": "Ozempic 0.5 mg solution for injection in pre-filled pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/17/1251/005-006",
+              "product": "Ozempic 1 mg solution for injection in pre-filled pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/17/1251/010-011",
+              "product": "Ozempic 2 mg solution for injection in pre-filled pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Wegovy",
+          "id": "EU/1/21/1608/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Wegovy 0.25 mg Solution for injection",
+          "products": [
+            {
+              "licence": "EU/1/21/1608/001",
+              "product": "Wegovy 0.25 mg Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/21/1608/006",
+              "product": "Wegovy 0.25 mg Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/21/1608/002",
+              "product": "Wegovy 0.5 mg Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/21/1608/007/012",
+              "product": "Wegovy 0.5 mg Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/21/1608/003",
+              "product": "Wegovy 1 mg Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/21/1608/008",
+              "product": "Wegovy 1 mg Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/26/2019/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 34,
+        "searched": "SEMAGLUTIDE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 20
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/17/1251/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "montelukast",
+      "generic": "Montelukast",
+      "brand": "Singulair (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Singulair",
+          "id": "PA23198/014/004",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Singulair 10 mg film-coated tablets",
+          "products": [
+            {
+              "licence": "PA23198/014/004",
+              "product": "Singulair 10 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/111/001",
+              "product": "Singulair 10 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA1463/064/003",
+              "product": "Singulair 10 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23198/014/001",
+              "product": "Singulair Paediatric 4 mg chewable tablets",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23198/014/003",
+              "product": "Singulair Paediatric 5 mg chewable tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/111/002",
+              "product": "Singulair Paediatric 5 mg chewable tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0126/215/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 28,
+        "searched": "MONTELUKAST"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 7
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23198/014/004",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "trazodone",
+      "generic": "Trazodone",
+      "brand": "Molipaxin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Molipaxin",
+          "id": "PA23229/011/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Molipaxin 100 mg capsules",
+          "products": [
+            {
+              "licence": "PA23229/011/002",
+              "product": "Molipaxin 100 mg capsules",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23229/011/003",
+              "product": "Molipaxin 150mg Film-coated Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23229/011/001",
+              "product": "Molipaxin 50 mg capsules",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23229/011/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 10,
+        "searched": "TRAZODONE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23229/011/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "simvastatin",
+      "generic": "Simvastatin",
+      "brand": "Zocor (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zocor",
+          "id": "PA23198/008/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zocor 20 mg, film-coated tablets",
+          "products": [
+            {
+              "licence": "PA23198/008/001",
+              "product": "Zocor 10 mg, film-coated tablets",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23198/008/002",
+              "product": "Zocor 20 mg, film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23198/008/003",
+              "product": "Zocor 40 mg, film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0126/281/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 41,
+        "searched": "SIMVASTATIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23198/008/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "tamsulosin",
+      "generic": "Tamsulosin",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1077/118/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 27,
+        "searched": "TAMSULOSIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 13
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1077/118/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrocodone",
+      "generic": "Hydrocodone / Paracetamol combination",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 0,
+        "searched": "HYDROCODONE"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "HYDROCODONE",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fluticasone",
+      "generic": "Fluticasone",
+      "brand": "Flixonase",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Flixonase",
+          "id": "PA0678/095/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Flixonase Allergy Relief 50 micrograms per dose Nasal Spray",
+          "products": [
+            {
+              "licence": "PA0678/095/001",
+              "product": "Flixonase Allergy Relief 50 micrograms per dose Nasal Spray",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0711/237/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 81,
+        "searched": "FLUTICASONE"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0678/095/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "meloxicam",
+      "generic": "Meloxicam",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0577/057/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 2,
+        "searched": "MELOXICAM"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0577/057/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "apixaban",
+      "generic": "Apixaban",
+      "brand": "Eliquis",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Eliquis",
+          "id": "EU/1/11/691/016",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Eliquis 0.15 mg granules in capsules for opening",
+          "products": [
+            {
+              "licence": "EU/1/11/691/016",
+              "product": "Eliquis 0.15 mg granules in capsules for opening",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/11/691/017",
+              "product": "Eliquis 0.5 mg coated granule in sachet",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/11/691/018",
+              "product": "Eliquis 1.5 mg coated granule in sachet",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/11/691/019",
+              "product": "Eliquis 2 mg coated granule in sachet",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/11/691/001-005, 013",
+              "product": "Eliquis 2.5 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/11/691/006-012",
+              "product": "Eliquis 5 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0126/328/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 36,
+        "searched": "APIXABAN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 6
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/11/691/016",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "furosemide",
+      "generic": "Furosemide",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0540/101/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 17,
+        "searched": "FUROSEMIDE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 16
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0540/101/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-glargine",
+      "generic": "Insulin Glargine",
+      "brand": "Lantus / Abasaglar",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Lantus",
+          "id": "EU/1/00/134/005",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Lantus 100 units/ml solution for injection in a cartridge",
+          "products": [
+            {
+              "licence": "EU/1/00/134/005",
+              "product": "Lantus 100 units/ml solution for injection in a cartridge",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/00/134/006",
+              "product": "Lantus 100 units/ml solution for injection in a cartridge",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/00/134/007",
+              "product": "Lantus 100 units/ml solution for injection in a cartridge",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/00/134/001",
+              "product": "Lantus 100 units/ml solution for injection in a vial",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/00/134/002",
+              "product": "Lantus 100 units/ml solution for injection in a vial",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/00/134/003",
+              "product": "Lantus 100 units/ml solution for injection in a vial",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Abasaglar",
+          "id": "EU/1/14/944/001-004",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "ABASAGLAR 100 units/mL solution for injection in a cartridge",
+          "products": [
+            {
+              "licence": "EU/1/14/944/001-004",
+              "product": "ABASAGLAR 100 units/mL solution for injection in a cartridge",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/14/944/005-008",
+              "product": "ABASAGLAR 100 units/mL solution for injection in a pre-filled pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/14/944/001-004",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 15,
+        "searched": "INSULIN GLAR, INSULINE GLARGINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 10
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/00/134/005",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-lispro",
+      "generic": "Insulin Lispro",
+      "brand": "Humalog / Liprolog",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Humalog",
+          "id": "EU/1/96/007/019",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Humalog",
+          "products": [
+            {
+              "licence": "EU/1/96/007/019",
+              "product": "Humalog",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/96/007/004",
+              "product": "Humalog 100 units/ml solution for injection in cartridge insulin lispro",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/96/007/002",
+              "product": "Humalog 100 units/ml solution for injection in vial",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/96/007/039-042",
+              "product": "Humalog 200 units/ml KwikPen solution for injection in a pre-filled pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/96/007/008",
+              "product": "Humalog Mix25 100 units/ml suspension for injection in cartridge",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/96/007/005",
+              "product": "Humalog Mix25 100 units/ml suspension for injection in vial",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Liprolog",
+          "id": "EU/1/01/195/028-029",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Liprolog",
+          "products": [
+            {
+              "licence": "EU/1/01/195/028-029",
+              "product": "Liprolog",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/01/195/22-27",
+              "product": "Liprolog",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/01/195/001",
+              "product": "Liprolog 100 units/ml, solution for injection in vial",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/01/195/002",
+              "product": "Liprolog 100 units/ml, solution for injection in vial",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/01/195/003",
+              "product": "Liprolog Mix25",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/01/195/006",
+              "product": "Liprolog Mix25 Pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/20/1422/016-017",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 22,
+        "searched": "INSULIN LISP, INSULINE LISPRO"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 15
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/96/007/019",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-aspart",
+      "generic": "Insulin Aspart",
+      "brand": "NovoRapid / Fiasp",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "NovoRapid",
+          "id": "EU/1/99/119/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "NovoRapid 100 U/ml Solution for injection",
+          "products": [
+            {
+              "licence": "EU/1/99/119/001",
+              "product": "NovoRapid 100 U/ml Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/99/119/009-011",
+              "product": "NovoRapid FlexPen 100 U/ml Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/99/119/019",
+              "product": "NovoRapid FlexTouch 100 U/ml Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/99/119/012-014",
+              "product": "NovoRapid InnoLet 100 U/ml Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/99/119/003",
+              "product": "NovoRapid Penfill 100 U/ml Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/99/119/024-025",
+              "product": "NovoRapid PumpCart 100 U/ml Solution for injection",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Fiasp",
+          "id": "EU/1/16/1160/001-006",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Fiasp 100 units/mL FlexTouch solution for injection in pre-filled pen",
+          "products": [
+            {
+              "licence": "EU/1/16/1160/001-006",
+              "product": "Fiasp 100 units/mL FlexTouch solution for injection in pre-filled pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/16/1160/007-009",
+              "product": "Fiasp 100 units/mL solution for injection in vial",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/26/2029/001-002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 18,
+        "searched": "INSULIN ASPA, INSULINE ASPART"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 8
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/99/119/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-regular",
+      "generic": "Insulin Human (Regular)",
+      "brand": "Actrapid / Humulin S",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Actrapid",
+          "id": "EU/1/02/230/001-015",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Actrapid",
+          "products": [
+            {
+              "licence": "EU/1/02/230/001-015",
+              "product": "Actrapid",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/230/016-017",
+              "product": "Actrapid",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Humulin S",
+          "id": "PA2276/001/004",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Humulin S (Soluble), 100 IU/ml Solution for Injection in cartridge",
+          "products": [
+            {
+              "licence": "PA2276/001/003",
+              "product": "Humulin S (Soluble) 100 IU/ml Solution for Injection in vial",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2276/001/004",
+              "product": "Humulin S (Soluble), 100 IU/ml Solution for Injection in cartridge",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA2276/001/004",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 52,
+        "searched": "INSULIN HUMA, INSULINE HUMAINE, INSULIN REGULAR, INSULIN SOLUBLE, INSULIN SEMI SYNTHETIC, INSULIN INJECTION HUMAN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/02/230/001-015",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-nph",
+      "generic": "Insulin Isophane (NPH)",
+      "brand": "Insulatard / Humulin I",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Insulatard",
+          "id": "EU/1/02/233/1-15",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Insulatard",
+          "products": [
+            {
+              "licence": "EU/1/02/233/1-15",
+              "product": "Insulatard",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/233/003-004",
+              "product": "Insulatard 100 international units/ml suspension for injection in vial",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/233/013",
+              "product": "Insulatard FlexPen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/233/010-012",
+              "product": "Insulatard InnoLet",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/02/233/005-007",
+              "product": "Insulatard Penfill",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Humulin I",
+          "id": "PA2276/002/004",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Humulin I (Isophane) 100 IU/ml Suspension for Injection in cartridge",
+          "products": [
+            {
+              "licence": "PA2276/002/004",
+              "product": "Humulin I (Isophane) 100 IU/ml Suspension for Injection in cartridge",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2276/002/003",
+              "product": "Humulin I (Isophane) 100 IU/ml Suspension for Injection in vial",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2276/005/002",
+              "product": "Humulin I KwikPen (Isophane) 100 IU/ml Suspension for Injection",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA2276/002/004",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 53,
+        "searched": "INSULIN ISOP, INSULINE HUMAINE, INSULINE ISOPHANE, ISOPHANE INSULIN, INSULIN HUMAN, INSULIN NPH"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 8
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/02/233/1-15",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-detemir",
+      "generic": "Insulin Detemir",
+      "brand": "Levemir",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Levemir",
+          "id": "EU/1/04/278/1-9",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "LEVEMIR (INSULIN DETEMIR)",
+          "products": [
+            {
+              "licence": "EU/1/04/278/1-9",
+              "product": "LEVEMIR (INSULIN DETEMIR)",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/04/278/010-011",
+              "product": "Levemir 100 units/ml Solution for injection in pre-filled pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/04/278/1-9",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 2,
+        "searched": "INSULIN DETE, INSULINE DETEMIR"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/04/278/1-9",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "insulin-degludec",
+      "generic": "Insulin Degludec",
+      "brand": "Tresiba",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tresiba",
+          "id": "EU/1/12/807/1,4,5,7,8",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Tresiba 100 units/mL  solution for injection in pre-filled pen",
+          "products": [
+            {
+              "licence": "EU/1/12/807/1,4,5,7,8",
+              "product": "Tresiba 100 units/mL  solution for injection in pre-filled pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/12/807/9,12,13,15",
+              "product": "Tresiba 200 units/mL  solution for injection in pre-filled pen",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "EU/1/12/806/1,4,5,7,8",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 4,
+        "searched": "INSULIN DEGL, INSULINE DEGLUDEC"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/12/807/1,4,5,7,8",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "duloxetine",
+      "generic": "Duloxetine",
+      "brand": "Cymbalta (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Cymbalta",
+          "id": "EU/1/04/296/1-4",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Cymbalta 30 mg hard gastro-resistant capsules",
+          "products": [
+            {
+              "licence": "EU/1/04/296/1-4",
+              "product": "Cymbalta 30 mg hard gastro-resistant capsules",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/04/296/002-005",
+              "product": "Cymbalta 60 mg hard gastro-resistant capsules",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0126/269/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 20,
+        "searched": "DULOXETINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/04/296/1-4",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "famotidine",
+      "generic": "Famotidine",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0126/344/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 8,
+        "searched": "FAMOTIDINE"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 6,
+            "PHARMACY": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0126/344/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "empagliflozin",
+      "generic": "Empagliflozin",
+      "brand": "Jardiance",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Jardiance",
+          "id": "EU/1/14/930/010-018",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Jardiance 10 mg film-coated tablets",
+          "products": [
+            {
+              "licence": "EU/1/14/930/010-018",
+              "product": "Jardiance 10 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/14/930/001-009",
+              "product": "Jardiance 25 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1347/122/004",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 14,
+        "searched": "EMPAGLIFLOZI"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/14/930/010-018",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "carvedilol",
+      "generic": "Carvedilol",
+      "brand": "Eucardic (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Eucardic",
+          "id": "PA2239/001/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Eucardic 12.5 mg Tablets",
+          "products": [
+            {
+              "licence": "PA2239/001/002",
+              "product": "Eucardic 12.5 mg Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2239/001/003",
+              "product": "Eucardic 25 mg Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2239/001/001",
+              "product": "Eucardic 6.25 mg Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1347/037/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 7,
+        "searched": "CARVEDILOL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA2239/001/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "tramadol",
+      "generic": "Tramadol",
+      "brand": "Tradol / Zydol",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Tradol",
+          "id": "PA0074/094/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Tradol 50 mg Effervescent tablets",
+          "products": [
+            {
+              "licence": "PA0074/094/001",
+              "product": "Tradol 50 mg Effervescent tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA0711/029/003",
+              "product": "Tradol 50mg/ml Solution for Injection or Infusion",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA0711/029/001",
+              "product": "Tradol 50mg Hard Capsules",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA0711/029/005",
+              "product": "Tradol SR 100 mg Prolonged release tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA0711/029/006",
+              "product": "Tradol SR 150 mg Prolonged release tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA0711/029/007",
+              "product": "Tradol SR 200 mg Prolonged release tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Zydol",
+          "id": "PA2242/005/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "ZYDOL 50 mg Hard Capsules",
+          "products": [
+            {
+              "licence": "PA2242/005/001",
+              "product": "ZYDOL 50 mg Hard Capsules",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2242/005/003",
+              "product": "ZYDOL SR 100 mg prolonged-release tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2242/005/004",
+              "product": "ZYDOL SR 150 mg prolonged-release tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2242/005/005",
+              "product": "ZYDOL SR 200 mg prolonged-release tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA2242/005/006",
+              "product": "ZYDOL SR 50mg prolonged-release tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA2242/006/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 21,
+        "searched": "TRAMADOL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 11
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0074/094/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "alprazolam",
+      "generic": "Alprazolam",
+      "brand": "Xanax",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Xanax",
+          "id": "PA23355/058/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Xanax 1 mg Tablets",
+          "products": [
+            {
+              "licence": "PA23355/058/001",
+              "product": "Xanax 1 mg Tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA23355/058/002",
+              "product": "Xanax 250 microgram tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA23355/058/003",
+              "product": "Xanax 500 microgram tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0711/140/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 14,
+        "searched": "ALPRAZOLAM"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "CONTROLLED": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23355/058/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "prednisone",
+      "generic": "Prednisone",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 0,
+        "searched": "PREDNISONE"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PREDNISONE",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "clopidogrel",
+      "generic": "Clopidogrel",
+      "brand": "Plavix (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Plavix",
+          "id": "EU/1/98/069/008-010",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Plavix 300 mg film-coated tablets",
+          "products": [
+            {
+              "licence": "EU/1/98/069/008-010",
+              "product": "Plavix 300 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "EU/1/98/069/001-007",
+              "product": "Plavix 75 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0711/166/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 28,
+        "searched": "CLOPIDOGREL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "EU/1/98/069/008-010",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "aspirin",
+      "generic": "Acetylsalicylic acid (Aspirin)",
+      "brand": "Disprin",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Disprin",
+          "id": "PA0979/007/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Disprin Direct 300 mg Orodispersible Tablets",
+          "products": [
+            {
+              "licence": "PA0979/007/001",
+              "product": "Disprin Direct 300 mg Orodispersible Tablets",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA0979/006/002",
+              "product": "Disprin Extra Strength 500 mg Effervescent tablets",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA0979/006/001",
+              "product": "Disprin Original 300 mg Dispersible Tablets",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1410/032/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 25,
+        "searched": "ACETYLSALICY, ASPIRIN"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "OTC": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0979/007/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oxycodone",
+      "generic": "Oxycodone",
+      "brand": "OxyContin / OxyNorm",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "OxyContin",
+          "id": "PA1688/005/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "OxyContin 10 mg prolonged release tablets",
+          "products": [
+            {
+              "licence": "PA1688/005/002",
+              "product": "OxyContin 10 mg prolonged release tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1688/005/003",
+              "product": "OxyContin 20 mg prolonged release tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1688/005/004",
+              "product": "OxyContin 40 mg prolonged release tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1688/005/001",
+              "product": "OxyContin 5 mg prolonged release tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1688/005/005",
+              "product": "OxyContin 80 mg prolonged release tablets",
+              "marketed": "Not marketed",
+              "legal": "CONTROLLED"
+            }
+          ]
+        },
+        {
+          "name": "OxyNorm",
+          "id": "PA1688/006/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "OxyNorm 10 mg/ml, solution for injection or infusion",
+          "products": [
+            {
+              "licence": "PA1688/006/001",
+              "product": "OxyNorm 10 mg/ml, solution for injection or infusion",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1688/006/005",
+              "product": "OxyNorm 10 mg hard capsules",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1688/006/006",
+              "product": "OxyNorm 20 mg hard capsules",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1688/006/004",
+              "product": "OxyNorm 5 mg hard capsules",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1688/006/010",
+              "product": "OxyNorm 50 mg/ml, solution for injection or infusion",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1688/006/003",
+              "product": "OxyNorm concentrate 10 mg/ml oral solution",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0711/143/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 45,
+        "searched": "OXYCODONE"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "CONTROLLED": 15
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1688/005/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "methylphenidate",
+      "generic": "Methylphenidate",
+      "brand": "Ritalin / Concerta / Medikinet",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Ritalin",
+          "id": "PA1972/002/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Ritalin 10mg Tablets",
+          "products": [
+            {
+              "licence": "PA1972/002/001",
+              "product": "Ritalin 10mg Tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1972/002/002",
+              "product": "Ritalin LA 20mg prolonged-release capsules",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1972/002/003",
+              "product": "Ritalin LA 30mg prolonged-release capsules",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1972/002/004",
+              "product": "Ritalin LA 40mg prolonged-release capsules",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            }
+          ]
+        },
+        {
+          "name": "Concerta",
+          "id": "PA22612/002/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Concerta XL 18 mg prolonged-release tablets",
+          "products": [
+            {
+              "licence": "PA22612/002/001",
+              "product": "Concerta XL 18 mg prolonged-release tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA22612/002/004",
+              "product": "Concerta XL 27 mg prolonged-release tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA22612/002/002",
+              "product": "Concerta XL 36 mg prolonged-release tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            }
+          ]
+        },
+        {
+          "name": "Medikinet",
+          "id": "PA1555/001/007",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Medikinet 10 mg tablets",
+          "products": [
+            {
+              "licence": "PA1555/001/007",
+              "product": "Medikinet 10 mg tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1555/001/008",
+              "product": "Medikinet 20 mg tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1555/001/006",
+              "product": "Medikinet 5 mg tablets",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1555/001/002",
+              "product": "Medikinet MR 10mg modified – release capsules, hard",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1555/001/003",
+              "product": "Medikinet MR 20mg modified – release capsules, hard",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            },
+            {
+              "licence": "PA1555/001/004",
+              "product": "Medikinet MR 30mg modified – release capsules, hard",
+              "marketed": "Marketed",
+              "legal": "CONTROLLED"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA22612/002/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 24,
+        "searched": "METHYLPHENID"
+      },
+      "status": {
+        "entry": "CONTROLLED",
+        "registry": "CONTROLLED",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "CONTROLLED": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1972/002/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "naproxen",
+      "generic": "Naproxen",
+      "brand": "Naprosyn",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Naprosyn",
+          "id": "PA22657/002/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Naprosyn EC 250mg Gastro-resistant Tablets",
+          "products": [
+            {
+              "licence": "PA22657/002/001",
+              "product": "Naprosyn EC 250mg Gastro-resistant Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA22657/002/002",
+              "product": "Naprosyn EC 500mg Gastro-resistant Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1327/022/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 12,
+        "searched": "NAPROXEN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA22657/002/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "diclofenac-gel",
+      "generic": "Diclofenac (topical gel)",
+      "brand": "Voltarol Emulgel",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Voltarol Emulgel",
+          "id": "PA0678/140/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Voltarol Emulgel 1% w/w Gel",
+          "products": [
+            {
+              "licence": "PA0678/140/002",
+              "product": "Voltarol Emulgel 1% w/w Gel",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PPA0465/442/001",
+              "product": "Voltarol Emulgel 1% w/w Gel",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA0678/140/003",
+              "product": "Voltarol Emulgel Extra Strength 2% w/w gel",
+              "marketed": "Not marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PPA0465/442/002",
+              "product": "Voltarol Emulgel Extra Strength 2% w/w gel",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PPA1463/221/001",
+              "product": "Voltarol Emulgel Extra Strength 2% w/w gel",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0822/112/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 44,
+        "searched": "DICLOFENAC"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "OTC": 1,
+            "PHARMACY": 4
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0678/140/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "fexofenadine",
+      "generic": "Fexofenadine",
+      "brand": "Telfast",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Telfast",
+          "id": "PA23180/003/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Telfast 120 mg film-coated tablets",
+          "products": [
+            {
+              "licence": "PA23180/003/002",
+              "product": "Telfast 120 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23180/003/003",
+              "product": "Telfast 180 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23180/003/001",
+              "product": "Telfast 30 mg film-coated tablets",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23180/014/001",
+              "product": "Telfast Allergy 120 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0074/096/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 12,
+        "searched": "FEXOFENADINE"
+      },
+      "status": {
+        "entry": "MIXED",
+        "registry": "MIXED",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 3,
+            "PHARMACY": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23180/003/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "guaifenesin",
+      "generic": "Guaifenesin",
+      "brand": "Benylin Mucus Cough / Robitussin Chesty Cough",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Benylin Mucus Cough",
+          "id": "PA23490/041/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Benylin Mucus Cough Honey & Lemon 100mg/5ml Syrup",
+          "products": [
+            {
+              "licence": "PA23490/041/001",
+              "product": "Benylin Mucus Cough Honey & Lemon 100mg/5ml Syrup",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA23490/040/001",
+              "product": "Benylin Mucus Cough Menthol 100 mg/5 ml oral solution",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA23490/031/001",
+              "product": "Benylin Mucus Cough Syrup Guaifenesin 100 mg/5 ml Levomenthol 1.1 mg/5 ml",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            }
+          ]
+        },
+        {
+          "name": "Robitussin Chesty Cough",
+          "id": "PA0678/153/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Robitussin Chesty Cough 100 mg/5 ml Oral Solution",
+          "products": [
+            {
+              "licence": "PA0678/153/001",
+              "product": "Robitussin Chesty Cough 100 mg/5 ml Oral Solution",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23490/011/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 19,
+        "searched": "GUAIFENESIN, GUAIPHENESIN"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "OTC": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23490/041/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "dextromethorphan",
+      "generic": "Dextromethorphan",
+      "brand": "Benylin Dry / Robitussin Dry",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Benylin Dry",
+          "id": "PA23490/004/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Benylin Dry Coughs Syrup Diphenhydramine hydrochloride 14 mg/5 ml Dextromethorphan hydrobromide 6.5 mg/5 ml Levomenthol 2 mg/5 ml",
+          "products": [
+            {
+              "licence": "PA23490/004/001",
+              "product": "Benylin Dry Coughs Syrup Diphenhydramine hydrochloride 14 mg/5 ml Dextromethorphan hydrobromide 6.5 mg/5 ml Levomenthol 2 mg/5 ml",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        },
+        {
+          "name": "Robitussin Dry",
+          "id": "PA0678/155/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Robitussin Dry Cough 7.5mg/5ml Oral Solution",
+          "products": [
+            {
+              "licence": "PA0678/155/001",
+              "product": "Robitussin Dry Cough 7.5mg/5ml Oral Solution",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23490/004/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 6,
+        "searched": "DEXTROMETHOR"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23490/004/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oxymetazoline",
+      "generic": "Oxymetazoline (nasal spray)",
+      "brand": "Vicks Sinex",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Vicks Sinex",
+          "id": "PA2294/004/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Vicks Sinex Micromist 0.05% w/v Nasal Spray, Solution",
+          "products": [
+            {
+              "licence": "PA2294/004/001",
+              "product": "Vicks Sinex Micromist 0.05% w/v Nasal Spray, Solution",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA2294/004/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 1,
+        "searched": "OXYMETAZOLIN"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA2294/004/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bismuth-subsalicylate",
+      "generic": "Bismuth subsalicylate",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 0,
+        "searched": "BISMUTH SUBS"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "BISMUTH SUBS",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "calcium-carbonate",
+      "generic": "Calcium carbonate (antacid)",
+      "brand": "Rennie",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Rennie",
+          "id": "PA1410/089/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Rennie 750 mg Medicated Chewing Gum",
+          "products": [
+            {
+              "licence": "PA1410/089/001",
+              "product": "Rennie 750 mg Medicated Chewing Gum",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA1410/051/001",
+              "product": "Rennie Deflatine Chewable Tablets Calcium Carbonate 680mg Magnesium Carbonate 80mg Simeticone 25mg",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA1410/052/003",
+              "product": "Rennie Dual Action Chewable Tablets Calcium carbonate 625mg Magnesium carbonate 73.5mg Alginic acid 150mg",
+              "marketed": "Not marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA1410/054/001",
+              "product": "Rennie Orange 500mg Chewable Tablets",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA1410/094/001",
+              "product": "Rennie Orange 680 mg/80 mg chewable tablets",
+              "marketed": "Not marketed",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA1410/053/001",
+              "product": "Rennie Peppermint 680mg/80mg Chewable Tablets",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0281/075/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 34,
+        "searched": "CALCIUM CARB"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "OTC": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1410/089/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "simeticone",
+      "generic": "Simeticone",
+      "brand": "Dentinox",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dentinox",
+          "id": "PA1113/021/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Dentinox Infant Colic Drops 21 mg/2.5 ml Oral Suspension",
+          "products": [
+            {
+              "licence": "PA1113/021/001",
+              "product": "Dentinox Infant Colic Drops 21 mg/2.5 ml Oral Suspension",
+              "marketed": "Marketed",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0345/001/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 8,
+        "searched": "SIMETICONE, SIMETHICONE"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "OTC",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "OTC": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1113/021/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "oral-rehydration-salts",
+      "generic": "Oral rehydration salts",
+      "brand": "Dioralyte",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dioralyte",
+          "id": "PA1113/025/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Dioralyte Blackcurrant Powder for Oral Solution",
+          "products": [
+            {
+              "licence": "PA1113/025/001",
+              "product": "Dioralyte Blackcurrant Powder for Oral Solution",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA1113/025/002",
+              "product": "Dioralyte Citrus Powder for Oral Solution",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA1113/026/001",
+              "product": "Dioralyte Natural, Powder for oral solution",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA1113/028/001",
+              "product": "Dioralyte Rebalance Blackcurrant Powder for Oral Solution",
+              "marketed": "Unknown",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA1113/028/002",
+              "product": "Dioralyte Rebalance Citrus Powder for Oral Solution",
+              "marketed": "Unknown",
+              "legal": "OTC"
+            },
+            {
+              "licence": "PA1113/028/003",
+              "product": "Dioralyte Rebalance Natural Powder for Oral Solution",
+              "marketed": "Unknown",
+              "legal": "OTC"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1113/025/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 6,
+        "searched": "ORAL REHYDRA"
+      },
+      "status": {
+        "entry": "OTC",
+        "registry": "NO_RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 3,
+            "OTC": 3
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1113/025/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "bisacodyl",
+      "generic": "Bisacodyl",
+      "brand": "Dulcolax",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Dulcolax",
+          "id": "PA23180/018/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Dulcolax 10 mg Suppositories",
+          "products": [
+            {
+              "licence": "PA23180/018/002",
+              "product": "Dulcolax 10 mg Suppositories",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA23180/018/003",
+              "product": "Dulcolax 5mg Gastro-resistant Tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23180/018/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 2,
+        "searched": "BISACODYL"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23180/018/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "polyethylene-glycol",
+      "generic": "Polyethylene glycol 3350 (macrogol)",
+      "brand": "Movicol / Laxido",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Movicol",
+          "id": "PA23265/001/005",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Movicol 13.8 g sachet powder for oral solution",
+          "products": [
+            {
+              "licence": "PA23265/001/002",
+              "product": "Movicol  Paediatric Chocolate Flavour 6.9 g sachet powder for oral solution",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23265/001/005",
+              "product": "Movicol 13.8 g sachet powder for oral solution",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA1925/002/001",
+              "product": "Movicol 13.8g sachet, powder for oral solution",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23265/001/001",
+              "product": "Movicol Chocolate 13.9 g sachet powder for oral solution",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23265/002/001",
+              "product": "Movicol Liquid Orange Flavour, Concentrate for Oral Solution",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23265/001/003",
+              "product": "Movicol Paediatric Plain 6.9 g sachet powder for oral solution",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Laxido",
+          "id": "PA22680/001/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Laxido Orange, powder for oral solution",
+          "products": [
+            {
+              "licence": "PA22680/001/001",
+              "product": "Laxido Orange, powder for oral solution",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA22680/001/003",
+              "product": "Laxido Paediatric Plain, 6.9 g sachet, powder for oral solution",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA22680/001/002",
+              "product": "Laxido, powder for oral solution",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA22680/001/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 22,
+        "searched": "POLYETHYLENE, MACROGOL"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 11
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23265/001/005",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "meclozine",
+      "generic": "Meclozine",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 0,
+        "searched": "MECLOZINE, MECLIZINE, MECLOZINE"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "MECLOZINE, MECLIZINE, MECLOZINE",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "hydrocortisone-cream",
+      "generic": "Hydrocortisone (cream)",
+      "brand": "HC45",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "HC45",
+          "id": "PA22650/008/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "HC45 Hydrocortisone Acetate Cream (Hydrocortisone Acetate 1% w/w)",
+          "products": [
+            {
+              "licence": "PA22650/008/001",
+              "product": "HC45 Hydrocortisone Acetate Cream (Hydrocortisone Acetate 1% w/w)",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA22647/002/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 34,
+        "searched": "HYDROCORTISO"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA22650/008/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "clotrimazole",
+      "generic": "Clotrimazole",
+      "brand": "Canesten",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Canesten",
+          "id": "PA1410/039/009",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Canesten 500 mg Pessary",
+          "products": [
+            {
+              "licence": "PPA0465/048/001",
+              "product": "Canesten 10 mg/g Cream",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA1410/039/007",
+              "product": "Canesten 100 mg Pessary",
+              "marketed": "Not marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA1410/039/008",
+              "product": "Canesten 200 mg Pessary",
+              "marketed": "Not marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PPA0465/048/002",
+              "product": "Canesten 500 mg pessary",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA1410/039/009",
+              "product": "Canesten 500 mg Pessary",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA1410/039/010",
+              "product": "Canesten 500 mg Soft Vaginal Capsule",
+              "marketed": "Not marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1410/039/009",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 18,
+        "searched": "CLOTRIMAZOLE"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 12
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1410/039/009",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "antibiotic-ointment",
+      "generic": "Bacitracin / Neomycin / Polymyxin B (antibiotic ointment)",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": false,
+        "id": null,
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 0,
+        "searched": "BACITRACIN"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": null,
+        "result": "na",
+        "evidence": null
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "BACITRACIN",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "absent"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "doxylamine",
+      "generic": "Doxylamine",
+      "brand": "Not sold here",
+      "kind": "unavailable",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1776/002/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 7,
+        "searched": "DOXYLAMINE"
+      },
+      "status": {
+        "entry": "UNAVAILABLE",
+        "registry": "RX",
+        "result": "na",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 7
+          }
+        }
+      },
+      "verified": null,
+      "confidence": {
+        "from": "medium",
+        "to": "medium"
+      },
+      "flags": [
+        "Entry says \"Not sold here\" but the registry lists products with this ingredient"
+      ]
+    },
+    {
+      "id": "levonorgestrel",
+      "generic": "Levonorgestrel (emergency contraception)",
+      "brand": "NorLevo",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "NorLevo",
+          "id": "PPA0465/288/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "NORLEVO 1.5 mg tablet",
+          "products": [
+            {
+              "licence": "PPA0465/288/001",
+              "product": "NORLEVO 1.5 mg tablet",
+              "marketed": "Unknown",
+              "legal": "PHARMACY"
+            },
+            {
+              "licence": "PA1166/002/001",
+              "product": "NORLEVO® 1.5 mg tablet",
+              "marketed": "Not marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1410/068/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 23,
+        "searched": "LEVONORGESTR"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PPA0465/288/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "atovaquone-proguanil",
+      "generic": "Atovaquone / Proguanil",
+      "brand": "Malarone (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Malarone",
+          "id": "PA1077/111/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Malarone 250 mg/100 mg film-coated tablets",
+          "products": [
+            {
+              "licence": "PA1077/111/001",
+              "product": "Malarone 250 mg/100 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23266/053/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 3,
+        "searched": "ATOVAQUONE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1077/111/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "doxycycline",
+      "generic": "Doxycycline",
+      "brand": "Vibramycin (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Vibramycin",
+          "id": "PA0822/193/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Vibramycin Capsules 100 mg",
+          "products": [
+            {
+              "licence": "PA0822/193/001",
+              "product": "Vibramycin Capsules 100 mg",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1418/010/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 8,
+        "searched": "DOXYCYCLINE"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0822/193/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "azithromycin",
+      "generic": "Azithromycin",
+      "brand": "Zithromax (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zithromax",
+          "id": "PA0822/191/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zithromax 250 mg hard capsules",
+          "products": [
+            {
+              "licence": "PA0822/191/001",
+              "product": "Zithromax 250 mg hard capsules",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA0822/191/002",
+              "product": "Zithromax powder for oral suspension 200 mg/5 ml",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA0126/150/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 8,
+        "searched": "AZITHROMYCIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0822/191/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ciprofloxacin",
+      "generic": "Ciprofloxacin",
+      "brand": "Sold generic",
+      "kind": "generic",
+      "brands": [],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23266/038/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 15,
+        "searched": "CIPROFLOXACI"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 15
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23266/038/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "acetazolamide",
+      "generic": "Acetazolamide",
+      "brand": "Diamox",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Diamox",
+          "id": "PA1142/020/003",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Diamox 250 mg Tablets",
+          "products": [
+            {
+              "licence": "PA1142/020/003",
+              "product": "Diamox 250 mg Tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA1142/020/001",
+              "product": "Diamox SR 250mg Modified Release Hard Capsules",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1142/020/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 2,
+        "searched": "ACETAZOLAMID"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 2
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA1142/020/003",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "scopolamine",
+      "generic": "Scopolamine (motion-sickness patch)",
+      "brand": "Kwells (tablets)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Kwells",
+          "id": "PA2261/006/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Kwells 300 microgram Tablets",
+          "products": [
+            {
+              "licence": "PA2261/006/001",
+              "product": "Kwells 300 microgram Tablets",
+              "marketed": "Marketed",
+              "legal": "PHARMACY"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA2261/006/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 1,
+        "searched": "SCOPOLAMINE"
+      },
+      "status": {
+        "entry": "PHARMACY",
+        "registry": "PHARMACY",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "PHARMACY": 1
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA2261/006/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "ondansetron",
+      "generic": "Ondansetron",
+      "brand": "Zofran (mostly sold generic)",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "Zofran",
+          "id": "PA0711/327/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Zofran 4 mg/5 ml syrup",
+          "products": [
+            {
+              "licence": "PA0711/327/002",
+              "product": "Zofran 4 mg/5 ml syrup",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA0711/327/003",
+              "product": "Zofran 4 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA0465/113/001",
+              "product": "Zofran 4 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PPA1463/158/002",
+              "product": "Zofran 4 mg film-coated tablets",
+              "marketed": "Unknown",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA0711/327/001",
+              "product": "Zofran 4mg/2ml Solution for Injection or Infusion",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA0711/327/004",
+              "product": "Zofran 8 mg film-coated tablets",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA23266/041/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 27,
+        "searched": "ONDANSETRON"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 12
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA0711/327/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    },
+    {
+      "id": "epinephrine",
+      "generic": "Epinephrine (adrenaline auto-injector)",
+      "brand": "EpiPen / Jext / Anapen",
+      "kind": "brand",
+      "brands": [
+        {
+          "name": "EpiPen",
+          "id": "PA23355/011/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "EpiPen 300 micrograms solution for injection in pre-filled pen",
+          "products": [
+            {
+              "licence": "PA23355/011/002",
+              "product": "EpiPen 300 micrograms solution for injection in pre-filled pen",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/029/001",
+              "product": "Epipen Evo 300 microgram solution for injection in pre-filled pen",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/029/002",
+              "product": "Epipen Evo Junior 150 microgram solution for injection in pre-filled pen",
+              "marketed": "Not marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA23355/011/001",
+              "product": "EpiPen Junior 150 micrograms solution for injection in pre-filled pen",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Jext",
+          "id": "PA1255/006/001",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Jext 150 micrograms solution for injection in pre-filled pen",
+          "products": [
+            {
+              "licence": "PA1255/006/001",
+              "product": "Jext 150 micrograms solution for injection in pre-filled pen",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA1255/006/002",
+              "product": "Jext 300 micrograms solution for injection in pre-filled pen",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        },
+        {
+          "name": "Anapen",
+          "id": "PA22580/001/002",
+          "url": "https://www.hpra.ie/find-a-medicine",
+          "confirmed": true,
+          "note": null,
+          "matched": "Anapen 300 micrograms in 0.3 ml solution for injection in a pre-filled syringe",
+          "products": [
+            {
+              "licence": "PA22580/001/002",
+              "product": "Anapen 300 micrograms in 0.3 ml solution for injection in a pre-filled syringe",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA22580/001/003",
+              "product": "Anapen 500 micrograms/0.3 ml solution for injection in a pre-filled syringe",
+              "marketed": "Marketed",
+              "legal": "RX"
+            },
+            {
+              "licence": "PA22580/001/001",
+              "product": "Anapen Junior 150 micrograms in 0.3 ml solution for injection in a pre- filled syringe",
+              "marketed": "Marketed",
+              "legal": "RX"
+            }
+          ]
+        }
+      ],
+      "ingredient": {
+        "registered": true,
+        "id": "PA1968/002/001",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "registeredProducts": 24,
+        "searched": "EPINEPHRINE, ADRENALIN"
+      },
+      "status": {
+        "entry": "RX",
+        "registry": "RX",
+        "result": "agree",
+        "evidence": {
+          "source": "HPRA dispensing and supply status",
+          "products": {
+            "RX": 9
+          }
+        }
+      },
+      "verified": {
+        "registry": "HPRA authorised medicines list (Ireland)",
+        "id": "PA23355/011/002",
+        "url": "https://www.hpra.ie/find-a-medicine",
+        "checked": "2026-11-27",
+        "checks": [
+          "brand",
+          "ingredient",
+          "status"
+        ]
+      },
+      "confidence": {
+        "from": "medium",
+        "to": "high"
+      },
+      "flags": []
+    }
+  ]
+}

@@ -27,6 +27,11 @@ const ENDONYM: Record<CountryCode, { text: string; lang: string }> = {
   TR: { text: 'Türkiye', lang: 'tr' },
   IT: { text: 'Italia', lang: 'it' },
   ES: { text: 'España', lang: 'es' },
+  NL: { text: 'Nederland', lang: 'nl' },
+  IE: { text: 'Éire', lang: 'ga' },
+  AU: { text: 'Australia', lang: 'en' },
+  KR: { text: '대한민국', lang: 'ko' },
+  AE: { text: 'الإمارات', lang: 'ar' },
 };
 
 /**

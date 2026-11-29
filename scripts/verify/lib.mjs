@@ -23,12 +23,15 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
  * `json(url)` returns parsed JSON, or null on a 404 or an empty body (how openFDA and DPD say "no matches").
  * `post(url, payload)` sends a JSON body and returns the parsed JSON answer, cached per body.
  * `text(url, encoding)` returns the decoded body.
+ * `form(url, params, valid)` sends a URL-encoded form (repeated keys allowed) and returns the raw body as a Buffer.
+ *   A body `valid` rejects (a server's error page) is retried and never cached.
+ * `buffer(url, valid)` returns the raw body of a GET as a Buffer, with the same check.
  */
 export function createClient({ perSecond = 5, useCache = true } = {}) {
   const gap = 1000 / perSecond;
   let next = 0;
 
-  async function bytes(url, body) {
+  async function bytes(url, body, contentType = 'application/json', valid = () => true) {
     const file = path.join(CACHE_DIR, crypto.createHash('sha1').update(body ? `${url}\n${body}` : url).digest('hex'));
     if (useCache && fs.existsSync(file) && Date.now() - fs.statSync(file).mtimeMs < CACHE_TTL_MS) {
       return fs.readFileSync(file);
@@ -38,11 +41,12 @@ export function createClient({ perSecond = 5, useCache = true } = {}) {
       next = Math.max(Date.now(), next) + gap;
       if (wait > 0) await sleep(wait);
       try {
-        const headers = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.vercel.app)', ...(body ? { 'Content-Type': 'application/json' } : {}) };
+        const headers = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.vercel.app)', ...(body ? { 'Content-Type': contentType } : {}) };
         const res = await fetch(url, body ? { method: 'POST', headers, body } : { headers });
         if (res.status === 404) return null;
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const buf = Buffer.from(await res.arrayBuffer());
+        if (!valid(buf)) throw new Error('unexpected response body');
         fs.mkdirSync(CACHE_DIR, { recursive: true });
         fs.writeFileSync(file, buf);
         return buf;
@@ -61,6 +65,12 @@ export function createClient({ perSecond = 5, useCache = true } = {}) {
     async post(url, payload) {
       const body = (await bytes(url, JSON.stringify(payload)))?.toString('utf8').trim();
       return body ? JSON.parse(body) : null;
+    },
+    async buffer(url, valid) {
+      return bytes(url, undefined, undefined, valid);
+    },
+    async form(url, params, valid) {
+      return bytes(url, new URLSearchParams(params).toString(), 'application/x-www-form-urlencoded', valid);
     },
     async text(url, encoding = 'utf-8') {
       const buf = await bytes(url);
