@@ -3,10 +3,12 @@
 import { SignInButton, UserButton, useAuth } from '@clerk/nextjs';
 import { LogInIcon, MapIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { useForgetTripWhenSignedOut } from '@/lib/my-meds';
 
 /** Header account control: "Sign in" when signed out, Clerk's account menu (plus "My trips") when signed in. */
 export function AccountMenu() {
   const { isLoaded, isSignedIn } = useAuth();
+  useForgetTripWhenSignedOut(isLoaded && !isSignedIn);
 
   // Reserve the space while Clerk loads so the header doesn't jump.
   if (!isLoaded) return <span className="size-8" aria-hidden="true" />;

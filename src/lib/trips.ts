@@ -15,6 +15,9 @@ export interface TripInput {
 }
 
 export const MAX_TRIPS_PER_USER = 50;
+// Same limits as the checks in db/migrations/004_trips_limits.sql.
+const MAX_DESTINATIONS = 30;
+const MAX_MEDS = 150;
 const COUNTRY_CODES = new Set<string>(COUNTRIES.map((c) => c.code));
 const DRUG_IDS = new Set(DRUGS.map((d) => d.id));
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -22,8 +25,8 @@ const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
 /** Keeps only known ids, de-duplicated, in the given order. Never trust client input. */
 export function cleanTripInput(input: TripInput): TripInput {
   const name = String(input?.name ?? '').trim().replace(/\s+/g, ' ').slice(0, 80) || 'My trip';
-  const destinations = [...new Set((input?.destinations ?? []).map(String))].filter((c) => COUNTRY_CODES.has(c));
-  const meds = [...new Set((input?.meds ?? []).map(String))].filter((id) => DRUG_IDS.has(id));
+  const destinations = [...new Set((input?.destinations ?? []).map(String))].filter((c) => COUNTRY_CODES.has(c)).slice(0, MAX_DESTINATIONS);
+  const meds = [...new Set((input?.meds ?? []).map(String))].filter((id) => DRUG_IDS.has(id)).slice(0, MAX_MEDS);
   return { name, destinations, meds };
 }
 

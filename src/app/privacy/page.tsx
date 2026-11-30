@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/privacy' },
 };
 
-const UPDATED = '2026-11-24';
+const UPDATED = '2026-11-29';
 
 const LINK = 'text-primary underline underline-offset-4';
 const Email = () => <a href={`mailto:${CONTACT_EMAIL}`} className={LINK}>{CONTACT_EMAIL}</a>;
@@ -33,6 +33,10 @@ export default function PrivacyPage() {
           The medicines and destinations you add to My Meds, and the offline copy of your travel card, are saved in your
           browser. They aren&apos;t sent to us. Remove them on the My Meds page, or clear this site&apos;s data in your
           browser.
+        </p>
+        <p>
+          When you open a saved trip, its medicines are copied into that browser so the card works offline. The copy is
+          removed when you sign out.
         </p>
       </LegalSection>
 
@@ -60,7 +64,8 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong>US medicine names.</strong> When you look up a US brand name, our server sends only that name to
-            RxNorm at the U.S. National Library of Medicine. We don&apos;t log these lookups.
+            RxNorm at the U.S. National Library of Medicine. We don&apos;t keep these lookups, but the name is part of
+            the page address, so our host&apos;s short-lived server logs record it with your IP address.
           </li>
           <li>
             <strong>Server logs.</strong> Our host keeps short-lived logs, including IP addresses, to run the site and
