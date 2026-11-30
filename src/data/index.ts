@@ -1,6 +1,6 @@
 import type { Country, CountryCode, CountryEntry, Drug, Symptom } from './types';
 import drugsJson from './drugs.json';
-import { COUNTRIES as COUNTRY_LIST } from './countries';
+import { COUNTRIES as COUNTRY_LIST, SHOWN_COUNTRIES } from './countries';
 import { STATUS } from './status';
 import { MERGED_SYMPTOMS, SYMPTOMS as SYMPTOM_LIST } from './symptoms';
 
@@ -8,7 +8,7 @@ export * from './types';
 export { STATUS };
 export { KIT_GROUPS } from './kit';
 
-export const COUNTRIES: readonly Country[] = COUNTRY_LIST.filter((c: Country) => !c.hidden);
+export const COUNTRIES = SHOWN_COUNTRIES;
 const HIDDEN = new Set<string>(COUNTRY_LIST.filter((c: Country) => c.hidden).map((c) => c.code));
 // Hidden countries' entries stay in drugs.json but never reach a page.
 export const DRUGS = (drugsJson as Drug[]).map((d) => ({
