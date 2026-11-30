@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Research scratch scripts, not part of the app.
+    "research/**",
   ]),
 ]);
 

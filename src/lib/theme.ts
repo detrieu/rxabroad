@@ -13,7 +13,7 @@ export const headInitScript =
   `if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))d.classList.add('dark');` +
   `if(localStorage.getItem('${SOURCES_KEY}')==='1')d.setAttribute('data-sources','')}catch(e){}`;
 
-export function resolveDark(pref: ThemePref) {
+function resolveDark(pref: ThemePref) {
   return pref === 'dark' || (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
 }
 

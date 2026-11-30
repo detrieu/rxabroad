@@ -11,6 +11,8 @@ import { DRUGS } from '@/data';
 
 const RX = 'https://rxnav.nlm.nih.gov/REST';
 const DAY = 60 * 60 * 24;
+// A lookup chains up to four requests; a stalled NLM server shouldn't hold the function open.
+const TIMEOUT_MS = 5000;
 
 // Below this, approximate matches are noise ("japan" → a dye); typos of real brands score 8.5 and up.
 const MIN_APPROXIMATE_SCORE = 8;
@@ -34,7 +36,7 @@ export interface UsNameMatch {
 const DRUG_BY_RXCUI = new Map(DRUGS.flatMap((d) => (d.rxcui ? [[d.rxcui, d] as const] : [])));
 
 async function rx<T>(path: string): Promise<T> {
-  const res = await fetch(`${RX}${path}`, { next: { revalidate: DAY } });
+  const res = await fetch(`${RX}${path}`, { next: { revalidate: DAY }, signal: AbortSignal.timeout(TIMEOUT_MS) });
   if (!res.ok) throw new Error(`RxNorm responded ${res.status}`);
   return res.json() as Promise<T>;
 }

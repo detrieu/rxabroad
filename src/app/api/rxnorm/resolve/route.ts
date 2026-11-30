@@ -7,7 +7,8 @@ import { resolveUsName } from '@/lib/rxnorm';
  * origin and needs no key), but one lookup is three chained requests, and answering from here lets the
  * CDN keep each answer for a day, as NLM asks of API users.
  *
- * Anonymous by design: the route is left out of the Clerk matcher in src/proxy.ts, and queries aren't logged.
+ * Anonymous by design: the route is left out of the Clerk matcher in src/proxy.ts, and nothing here stores the query.
+ * The name is in the URL, though, so the host's request logs record it with the IP (the privacy policy says so).
  */
 
 // A medicine name: starts with a letter or digit, 2–60 characters.
