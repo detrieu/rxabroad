@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import type { Country, Drug } from '@/data';
+import { REPORT_MAX_LENGTH, REPORT_MIN_LENGTH } from '@/lib/feedback';
 
 type State = { kind: 'idle' } | { kind: 'sending' } | { kind: 'sent' } | { kind: 'error'; message: string };
 
@@ -56,9 +57,9 @@ export function ReportProblem({ drug, country }: { drug: Drug; country: Country 
               value={message}
               onChange={(e) => setMessage(e.target.value)}
               rows={4}
-              maxLength={1000}
+              maxLength={REPORT_MAX_LENGTH}
               required
-              minLength={3}
+              minLength={REPORT_MIN_LENGTH}
               placeholder="What’s wrong? For example, the brand you were given, or whether you needed a prescription."
               className="border-input placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring/50 dark:bg-input/30 w-full rounded-lg border bg-transparent px-2.5 py-2 text-base outline-none focus-visible:ring-3 md:text-sm"
             />
@@ -66,7 +67,7 @@ export function ReportProblem({ drug, country }: { drug: Drug; country: Country 
             <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
             <p className="text-muted-foreground text-xs">Don’t include your name or health details. We don’t store who sent it.</p>
             {state.kind === 'error' && <p className="text-destructive text-xs">{state.message}</p>}
-            <Button type="submit" size="sm" disabled={state.kind === 'sending' || message.trim().length < 3} className="justify-self-end">
+            <Button type="submit" size="sm" disabled={state.kind === 'sending' || message.trim().length < REPORT_MIN_LENGTH} className="justify-self-end">
               {state.kind === 'sending' ? 'Sending…' : 'Send'}
             </Button>
           </form>

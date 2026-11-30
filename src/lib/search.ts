@@ -9,7 +9,7 @@ export interface DrugMatch {
 }
 
 /** Lowercase, accents dropped, punctuation as spaces: "Polisulfadê" and "polisulfade" compare equal. */
-export function fold(s: string): string {
+function fold(s: string): string {
   return s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
 

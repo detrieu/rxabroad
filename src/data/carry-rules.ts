@@ -52,7 +52,7 @@ const AE_SEMI: Rule = {
   maxSupply: 'Up to three months',
   documents: 'Your prescription',
 };
-export const CONTROLLED_RULE: Partial<Record<CountryCode, Rule & { byDrug?: Record<string, Rule> }>> = {
+const CONTROLLED_RULE: Partial<Record<CountryCode, Rule & { byDrug?: Record<string, Rule> }>> = {
   AE: {
     ...AE_LISTED,
     byDrug: {

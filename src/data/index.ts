@@ -38,6 +38,12 @@ export function statusMeta(status: string) {
 export const getDrug = (id: string) => DRUGS.find((d) => d.id === id);
 export const getCountryBySlug = (slug: string) => COUNTRIES.find((c) => c.slug === slug);
 export const getCountry = (code: string) => COUNTRIES.find((c) => c.code === code);
+
+const DRUG_IDS = new Set(DRUGS.map((d) => d.id));
+const COUNTRY_CODES = new Set<string>(COUNTRIES.map((c) => c.code));
+/** For checking ids that come from a request or from storage. */
+export const isDrugId = (id: string) => DRUG_IDS.has(id);
+export const isCountryCode = (code: string): code is CountryCode => COUNTRY_CODES.has(code);
 /** False when there is no name to ask for: "Not sold here" or "Not known". */
 export const hasName = (entry: CountryEntry) => !/^Not (sold here|known)$/.test(entry.brand);
 

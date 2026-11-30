@@ -1,3 +1,4 @@
+import 'server-only';
 import { neon } from '@neondatabase/serverless';
 
 /** Neon over HTTP: one round-trip per query, no connection pool to manage on serverless. */

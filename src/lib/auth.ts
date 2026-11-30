@@ -1,3 +1,4 @@
+import 'server-only';
 import { auth } from '@clerk/nextjs/server';
 
 /** The signed-in Clerk user's id ("user_..."), or null. Server-only. */
