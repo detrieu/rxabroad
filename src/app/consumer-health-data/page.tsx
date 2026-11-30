@@ -54,7 +54,8 @@ export default function ConsumerHealthDataPage() {
         </ul>
         <p>
           Withdraw consent or delete trips yourself on <Link href="/my-meds" className={LINK}>My Meds</Link>, or delete
-          your account from Manage account. For anything else, email <Email /> from the address on your account. We&apos;ll
+          your account from Manage account. Deleted data stays in our database&apos;s restore history for up to 6 hours, then
+          it&apos;s gone for good. For anything else, email <Email /> from the address on your account. We&apos;ll
           reply within 45 days. If we turn down a request, you can appeal by replying to our answer, and if we still say
           no, you can contact your state attorney general.
         </p>
