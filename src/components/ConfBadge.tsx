@@ -4,9 +4,8 @@ import { BadgeCheckIcon, UserRoundCheckIcon } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import type { Confidence, CountryEntry, Verification } from '@/data';
 import { REVIEWED, TIPS, evidenceFor, whatWasChecked } from '@/lib/evidence';
+import { formatDate } from '@/lib/dates';
 
-const formatDate = (iso: string) =>
-  new Date(`${iso}T00:00:00`).toLocaleDateString('en', { year: 'numeric', month: 'short', day: 'numeric' });
 
 const TRIGGER =
   'relative ml-1 inline-flex size-5 translate-y-0.5 after:absolute after:-inset-1.5 after:content-[""] items-center justify-center rounded-full hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none';
@@ -32,7 +31,7 @@ export function ConfBadge({ confidence }: { confidence: Confidence }) {
 }
 
 /** Check mark for an entry that scripts/verify confirmed against the country's official registry. */
-export function VerifiedBadge({ verified }: { verified: Verification }) {
+function VerifiedBadge({ verified }: { verified: Verification }) {
   const date = formatDate(verified.checked);
   return (
     <Popover>
@@ -55,7 +54,7 @@ export function VerifiedBadge({ verified }: { verified: Verification }) {
 }
 
 /** Mark for an entry a pharmacist reviewed because no registry record confirms it. */
-export function ReviewedBadge({ reviewed }: { reviewed: string }) {
+function ReviewedBadge({ reviewed }: { reviewed: string }) {
   return (
     <Popover>
       <PopoverTrigger asChild>

@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useMemo, useState, type ReactNode } from 'react';
-import { BanIcon, PlaneIcon, SearchIcon, ShieldAlertIcon, Trash2Icon } from 'lucide-react';
+import { PlaneIcon, SearchIcon, Trash2Icon } from 'lucide-react';
 import { COUNTRIES, DRUGS, IN_PROGRESS_NOTE, entryFor, hasName, getCountry, getDrug, isInProgress, type Country, type CountryCode, type CountryEntry, type Drug } from '@/data';
 import { CAUTION_TEXT, carryRuleFor } from '@/data/carry-rules';
 import { evidenceFor } from '@/lib/evidence';
@@ -15,6 +15,7 @@ import { ScrollArea } from '@/components/ui/scroll-area';
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 import { cn } from '@/lib/utils';
 import { BRINGING_ANCHOR, hasBringingGuide } from './BringingGuide';
+import { CautionBox } from './CautionBox';
 import { LocalName } from './DrugEntry';
 import { Flag } from './Flag';
 import { InProgressBanner } from './InProgressBanner';
@@ -30,11 +31,6 @@ function matchesFilter(drug: Drug, q: string) {
   if (!q) return true;
   return drugMatches(drug, q).matches;
 }
-
-const CAUTION_STYLE: Record<'BANNED' | 'CONTROLLED', { icon: typeof BanIcon; ink: string }> = {
-  BANNED: { icon: BanIcon, ink: 'text-ink-banned bg-ink-banned/8 border-ink-banned/30' },
-  CONTROLLED: { icon: ShieldAlertIcon, ink: 'text-ink-controlled bg-ink-controlled/8 border-ink-controlled/30' },
-};
 
 export function MyMedsCard() {
   const { meds: storedMeds, toggle, clear, setMeds } = useMyMeds();
@@ -218,8 +214,7 @@ function TravelPass({ country, leg, legs, drugs, onRemove }: TravelPassProps) {
             <ol>
               {drugs.map((drug) => {
                 const entry = entryFor(drug, country.code);
-                const { rule, caution: cautionKey } = carryRuleFor(drug, country.code, entry);
-                const caution = cautionKey && { ...CAUTION_STYLE[cautionKey], text: CAUTION_TEXT[cautionKey] };
+                const { rule, caution } = carryRuleFor(drug, country.code, entry);
                 return (
                   <li key={drug.id} className="travel-card__row border-t px-5 py-4 first:border-t-0">
                     <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
@@ -239,10 +234,8 @@ function TravelPass({ country, leg, legs, drugs, onRemove }: TravelPassProps) {
                     {entry.note && <p className="text-muted-foreground mt-1 text-[0.82rem] leading-relaxed">{entry.note}</p>}
                     {entry.pharmacistNote && <PharmacistNote note={entry.pharmacistNote} className="mt-1" />}
                     {caution && (
-                      <p className={cn('mt-2 flex gap-2 rounded-lg border px-3 py-2 text-[0.8rem] leading-snug', caution.ink)}>
-                        <caution.icon className="mt-0.5 size-4 shrink-0" />
-                        <span>
-                          {rule?.text ?? caution.text}
+                      <CautionBox caution={caution} className="mt-2 py-2 text-[0.8rem] leading-snug">
+                          {rule?.text ?? CAUTION_TEXT[caution]}
                           {rule?.source && (
                             <>
                               {' '}
@@ -259,8 +252,7 @@ function TravelPass({ country, leg, legs, drugs, onRemove }: TravelPassProps) {
                               </Link>
                             </>
                           )}
-                        </span>
-                      </p>
+                      </CautionBox>
                     )}
                     <EvidenceLine entry={entry} />
                     <Button

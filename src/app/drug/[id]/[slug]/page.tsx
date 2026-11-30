@@ -2,7 +2,6 @@ import type { ReactNode } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { BanIcon, ShieldAlertIcon } from 'lucide-react';
 import {
   COUNTRIES, DRUGS, IN_PROGRESS_NOTE, entryFor, getCountryBySlug, getDrug, hasName, isInProgress, statusMeta,
   type Country, type CountryEntry, type Drug,
@@ -14,6 +13,7 @@ import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { cn } from '@/lib/utils';
 import { AddMedButton } from '@/components/AddMedButton';
 import { BRINGING_ANCHOR, hasBringingGuide } from '@/components/BringingGuide';
+import { CautionBox } from '@/components/CautionBox';
 import { EntryBadges } from '@/components/ConfBadge';
 import { LocalName, SourceLink } from '@/components/DrugEntry';
 import { Flag } from '@/components/Flag';
@@ -23,6 +23,7 @@ import { PageHero } from '@/components/PageHero';
 import { PharmacistNote } from '@/components/PharmacistNote';
 import { ReportProblem } from '@/components/ReportProblem';
 import { StatusPill } from '@/components/StatusPill';
+import { formatDate } from '@/lib/dates';
 
 export const dynamicParams = false;
 
@@ -44,8 +45,6 @@ function askName(entry: CountryEntry) {
   return generic ? generic[1] : entry.brand.split(' / ')[0].replace(/\s*\(.*\)\s*$/, '');
 }
 
-const formatDate = (iso: string) =>
-  new Date(`${iso}T00:00:00`).toLocaleDateString('en', { year: 'numeric', month: 'short', day: 'numeric' });
 
 export async function generateMetadata({ params }: PageProps<'/drug/[id]/[slug]'>): Promise<Metadata> {
   const page = await load(params);
@@ -93,10 +92,6 @@ function jsonLd(drug: Drug, country: Country, entry: CountryEntry) {
 
 const SECTION = 'bg-card text-card-foreground rounded-2xl border p-5 shadow-sm';
 const SECTION_LABEL = 'text-muted-foreground mb-3 font-mono text-[0.65rem] tracking-[0.2em] uppercase';
-const CAUTION_STYLE = {
-  BANNED: { icon: BanIcon, ink: 'text-ink-banned bg-ink-banned/8 border-ink-banned/30' },
-  CONTROLLED: { icon: ShieldAlertIcon, ink: 'text-ink-controlled bg-ink-controlled/8 border-ink-controlled/30' },
-};
 
 function QuickFact({ label, children }: { label: string; children: ReactNode }) {
   return (
@@ -180,23 +175,15 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
                 {rule.documents && <QuickFact label="Carry">{rule.documents}</QuickFact>}
               </dl>
             )}
-            {(() => {
-              const style = CAUTION_STYLE[caution];
-              return (
-                <p className={cn('flex gap-2 rounded-lg border px-3 py-2.5 text-[0.88rem] leading-snug', style.ink)}>
-                  <style.icon className="mt-0.5 size-4 shrink-0" />
-                  <span>
-                    {rule?.text ?? CAUTION_TEXT[caution]}
-                    {rule?.source && (
-                      <>
-                        {' '}
-                        <a href={rule.source} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Official rule</a>
-                      </>
-                    )}
-                  </span>
-                </p>
-              );
-            })()}
+            <CautionBox caution={caution} className="py-2.5 text-[0.88rem] leading-snug">
+              {rule?.text ?? CAUTION_TEXT[caution]}
+              {rule?.source && (
+                <>
+                  {' '}
+                  <a href={rule.source} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Official rule</a>
+                </>
+              )}
+            </CautionBox>
             {hasBringingGuide(country.code) && (
               <Link href={`/country/${country.slug}#${BRINGING_ANCHOR}`} className="text-primary mt-3 inline-block text-sm underline underline-offset-4">
                 How to bring medicines into {country.name}

@@ -7,6 +7,7 @@ import { SITE_NAME } from '@/lib/site';
 import { Flag } from '@/components/Flag';
 import { CONTAINER } from '@/components/Masthead';
 import { PageHero } from '@/components/PageHero';
+import { formatDate } from '@/lib/dates';
 
 export const metadata: Metadata = {
   title: 'How we check',
@@ -33,8 +34,6 @@ const REGISTRIES = COUNTRIES.map((country) => {
   return { country, registry, checked: mine.length };
 });
 
-const formatDate = (iso: string) =>
-  new Date(`${iso}T00:00:00`).toLocaleDateString('en', { year: 'numeric', month: 'long', day: 'numeric' });
 
 const SECTION = 'bg-card text-card-foreground rounded-2xl border p-5 shadow-sm sm:p-6';
 const H2 = 'font-heading mb-3 text-lg font-bold tracking-tight';
@@ -112,7 +111,7 @@ export default function HowWeCheckPage() {
           <h2 id="current" className={H2}>Keeping it current</h2>
           <p className={BODY}>
             The registry checks run every month, and every checked entry shows the date it was last confirmed
-            {lastChecked && <> (most recently {formatDate(lastChecked)})</>}. Entries without a registry record are reviewed
+            {lastChecked && <> (most recently {formatDate(lastChecked, 'long')})</>}. Entries without a registry record are reviewed
             by hand and updated as new information comes in.
           </p>
         </section>

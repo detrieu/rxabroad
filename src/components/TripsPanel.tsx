@@ -6,6 +6,7 @@ import { SignInButton } from '@clerk/nextjs';
 import { Button } from '@/components/ui/button';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Input } from '@/components/ui/input';
+import { MAX_TRIP_NAME } from '@/lib/trips';
 import { useTrips } from '@/lib/use-trips';
 import { cn } from '@/lib/utils';
 import type { CountryCode } from '@/data';
@@ -58,7 +59,7 @@ export function TripsPanel({ meds, dests, setMeds, setDests }: TripsPanelProps) 
           <label htmlFor="trip-name" className="text-muted-foreground mb-1.5 block font-mono text-[0.65rem] tracking-[0.2em] uppercase">
             Editing trip
           </label>
-          <Input id="trip-name" value={name} maxLength={80} onChange={(e) => setName(e.target.value)} />
+          <Input id="trip-name" value={name} maxLength={MAX_TRIP_NAME} onChange={(e) => setName(e.target.value)} />
           <p className="text-muted-foreground mt-1.5 flex items-center gap-1.5 text-xs" aria-live="polite">
             {saveState === 'saving' && <><LoaderCircleIcon className="size-3.5 animate-spin" /> Saving…</>}
             {saveState === 'saved' && <><CheckIcon className="text-ink-otc size-3.5" /> Saved to your account</>}

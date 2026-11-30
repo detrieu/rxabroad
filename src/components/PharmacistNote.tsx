@@ -1,8 +1,8 @@
 import { StethoscopeIcon } from 'lucide-react';
 import type { PharmacistNote as Note } from '@/data';
 import { cn } from '@/lib/utils';
+import { formatMonth } from '@/lib/dates';
 
-const monthYear = (iso: string) => new Date(`${iso}T00:00:00`).toLocaleDateString('en', { year: 'numeric', month: 'short' });
 
 /** A pharmacist's note on one entry. `block` is the boxed version for the medicine-in-country page; rows use the inline one. */
 export function PharmacistNote({ note, block, className }: { note: Note; block?: boolean; className?: string }) {
@@ -13,7 +13,7 @@ export function PharmacistNote({ note, block, className }: { note: Note; block?:
           <StethoscopeIcon className="size-3.5" /> Pharmacist note
         </p>
         <p className="mt-1.5 text-[0.92rem] leading-relaxed">{note.text}</p>
-        <p className="text-muted-foreground mt-1 text-xs">{monthYear(note.date)}</p>
+        <p className="text-muted-foreground mt-1 text-xs">{formatMonth(note.date)}</p>
       </div>
     );
   }
@@ -22,7 +22,7 @@ export function PharmacistNote({ note, block, className }: { note: Note; block?:
       <StethoscopeIcon className="text-primary mt-1 size-3.5 shrink-0" />
       <span>
         <span className="text-primary font-semibold">Pharmacist note.</span> {note.text}{' '}
-        <span className="text-muted-foreground text-xs">{monthYear(note.date)}</span>
+        <span className="text-muted-foreground text-xs">{formatMonth(note.date)}</span>
       </span>
     </p>
   );
