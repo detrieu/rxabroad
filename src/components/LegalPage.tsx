@@ -1,15 +1,14 @@
 import type { ReactNode } from 'react';
 import { CONTAINER } from './Masthead';
 import { PageHero } from './PageHero';
+import { formatDate } from '@/lib/dates';
 
-const formatDate = (iso: string) =>
-  new Date(`${iso}T00:00:00`).toLocaleDateString('en', { year: 'numeric', month: 'long', day: 'numeric' });
 
 /** Shared frame for the privacy policy and terms: a hero with the effective date, then numbered sections. */
 export function LegalPage({ title, updated, intro, children }: { title: string; updated: string; intro: ReactNode; children: ReactNode }) {
   return (
     <main>
-      <PageHero eyebrow={`Last updated ${formatDate(updated)}`} title={title}>
+      <PageHero eyebrow={`Last updated ${formatDate(updated, 'long')}`} title={title}>
         {intro}
       </PageHero>
       <div className={`${CONTAINER} pt-6`}>
