@@ -110,3 +110,6 @@ export const COUNTRIES = [
     "slug": "united-arab-emirates"
   }
 ] as const satisfies readonly Country[];
+
+/** The countries shown on the site. Client code can import this without the drug data that @/data loads. */
+export const SHOWN_COUNTRIES: readonly Country[] = COUNTRIES.filter((c: Country) => !c.hidden);

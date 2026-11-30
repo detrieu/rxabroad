@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useState, type ReactNode } from 'react';
+import { useMemo, useState, type ReactNode } from 'react';
 import { BanIcon, PlaneIcon, SearchIcon, ShieldAlertIcon, Trash2Icon } from 'lucide-react';
 import { COUNTRIES, DRUGS, IN_PROGRESS_NOTE, entryFor, hasName, getCountry, getDrug, isInProgress, type Country, type CountryCode, type CountryEntry, type Drug } from '@/data';
 import { CAUTION_TEXT, carryRuleFor } from '@/data/carry-rules';
@@ -37,12 +37,15 @@ const CAUTION_STYLE: Record<'BANNED' | 'CONTROLLED', { icon: typeof BanIcon; ink
 };
 
 export function MyMedsCard() {
-  const { meds, toggle, clear, setMeds } = useMyMeds();
+  const { meds: storedMeds, toggle, clear, setMeds } = useMyMeds();
   const [dests, setDests] = useMyDestinations();
   const [filter, setFilter] = useState('');
   const legs = dests.map(getCountry).filter((c): c is Country => !!c);
   const options = DRUGS.filter((d) => matchesFilter(d, filter.trim()));
-  const savedDrugs = meds.map(getDrug).filter((d): d is Drug => !!d);
+  // The stored list isn't checked against the drug data (see useMyMeds), so ids no longer in it are dropped here,
+  // before they reach the card or a saved trip.
+  const savedDrugs = useMemo(() => storedMeds.map(getDrug).filter((d): d is Drug => !!d), [storedMeds]);
+  const meds = useMemo(() => savedDrugs.map((d) => d.id), [savedDrugs]);
 
   return (
     <>
