@@ -9,7 +9,7 @@ import {
 } from '@/data';
 import { STATUS_DESCRIPTION } from '@/data/status';
 import { CAUTION_TEXT, carryRuleFor } from '@/data/carry-rules';
-import { REVIEWED, TIPS, whatWasChecked } from '@/lib/evidence';
+import { REVIEWED, TIPS, evidenceFor, whatWasChecked } from '@/lib/evidence';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { cn } from '@/lib/utils';
 import { AddMedButton } from '@/components/AddMedButton';
@@ -113,6 +113,7 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
   const { drug, country, entry } = page;
   const meaning = STATUS_DESCRIPTION.find((s) => s.status === entry.status)?.text;
   const { rule, caution } = carryRuleFor(drug, country.code, entry);
+  const evidence = evidenceFor(entry);
   const tip = TIPS[entry.confidence];
   const others = COUNTRIES.filter((c) => c.code !== country.code);
 
@@ -209,16 +210,16 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
             <h2 id="checked-heading" className={cn(SECTION_LABEL, 'mb-0')}>How this was checked</h2>
             <Link href="/how-we-check" className="text-primary text-sm underline underline-offset-4">How we check</Link>
           </div>
-          {entry.verified ? (
+          {evidence.kind === 'verified' ? (
             <p className="text-[0.9rem] leading-relaxed">
-              Checked against {entry.verified.registry} on {formatDate(entry.verified.checked)}. {whatWasChecked(entry.verified)}{' '}
-              <a href={entry.verified.url} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">
-                {entry.verified.checks.includes('absent') ? 'Search the registry' : 'Registry record'} ↗
+              Checked against {evidence.verified.registry} on {formatDate(evidence.verified.checked)}. {whatWasChecked(evidence.verified)}{' '}
+              <a href={evidence.verified.url} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">
+                {evidence.verified.checks.includes('absent') ? 'Search the registry' : 'Registry record'} ↗
               </a>
             </p>
-          ) : entry.reviewed ? (
+          ) : evidence.kind === 'reviewed' ? (
             <p className="text-[0.9rem] leading-relaxed">
-              <span className="text-primary font-semibold">{REVIEWED.title}.</span> {REVIEWED.tip} Reviewed {formatDate(entry.reviewed)}.
+              <span className="text-primary font-semibold">{REVIEWED.title}.</span> {REVIEWED.tip} Reviewed {formatDate(evidence.reviewed)}.
               {entry.source && <> <SourceLink source={entry.source} /></>}
             </p>
           ) : (

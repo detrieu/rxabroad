@@ -3,7 +3,7 @@
 import { BadgeCheckIcon, UserRoundCheckIcon } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import type { Confidence, CountryEntry, Verification } from '@/data';
-import { REVIEWED, TIPS, whatWasChecked } from '@/lib/evidence';
+import { REVIEWED, TIPS, evidenceFor, whatWasChecked } from '@/lib/evidence';
 
 const formatDate = (iso: string) =>
   new Date(`${iso}T00:00:00`).toLocaleDateString('en', { year: 'numeric', month: 'short', day: 'numeric' });
@@ -73,7 +73,8 @@ export function ReviewedBadge({ reviewed }: { reviewed: string }) {
 
 /** The marker after an entry's "Ask for" name: the registry check mark, else the pharmacist review, else the confidence hint. */
 export function EntryBadges({ entry }: { entry: CountryEntry }) {
-  if (entry.verified) return <VerifiedBadge verified={entry.verified} />;
-  if (entry.reviewed) return <ReviewedBadge reviewed={entry.reviewed} />;
-  return <ConfBadge confidence={entry.confidence} />;
+  const evidence = evidenceFor(entry);
+  if (evidence.kind === 'verified') return <VerifiedBadge verified={evidence.verified} />;
+  if (evidence.kind === 'reviewed') return <ReviewedBadge reviewed={evidence.reviewed} />;
+  return <ConfBadge confidence={evidence.confidence} />;
 }
