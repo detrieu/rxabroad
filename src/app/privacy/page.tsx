@@ -112,6 +112,7 @@ export default function PrivacyPage() {
         <ul className={LIST}>
           <li>Your account and saved trips: until you delete them, withdraw consent, or delete your account.</li>
           <li>Deleting your account from Manage account deletes your account and all your saved trips.</li>
+          <li>Backups: our database keeps 6 hours of restore history, so deleted data is gone for good within 6 hours.</li>
           <li>Server logs: a short time, under our host&apos;s retention limits.</li>
           <li>Reports and search counts: as long as they help correct the data. They aren&apos;t linked to you.</li>
         </ul>
