@@ -10,12 +10,13 @@ const clerkHost = clerkKey
   ? `https://${Buffer.from(clerkKey, 'base64').toString('utf8').replace(/\$$/, '')}`
   : 'https://*.clerk.accounts.dev';
 const TURNSTILE = 'https://challenges.cloudflare.com'; // Clerk's bot protection
+const CLERK_PROTECT = 'https://cdn.protect.clerk.com'; // Clerk's fraud checks, production instances only
 
 // No nonces: they would make every page dynamic. Next's inline scripts need 'unsafe-inline' without them.
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''} ${clerkHost} ${TURNSTILE}`,
-  `connect-src 'self' ${clerkHost}${isDev ? ' https://clerk-telemetry.com' : ''}`,
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''} ${clerkHost} ${TURNSTILE} ${CLERK_PROTECT}`,
+  `connect-src 'self' ${clerkHost} https://*.protect.clerk.com${isDev ? ' https://clerk-telemetry.com' : ''}`,
   "img-src 'self' blob: data: https://img.clerk.com",
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self'",
