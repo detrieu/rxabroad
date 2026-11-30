@@ -3,8 +3,9 @@
 import Link from 'next/link';
 import { useState, type ReactNode } from 'react';
 import { BanIcon, PlaneIcon, SearchIcon, ShieldAlertIcon, Trash2Icon } from 'lucide-react';
-import { COUNTRIES, DRUGS, IN_PROGRESS_NOTE, entryFor, hasName, getCountry, getDrug, isInProgress, type Country, type CountryCode, type Drug } from '@/data';
+import { COUNTRIES, DRUGS, IN_PROGRESS_NOTE, entryFor, hasName, getCountry, getDrug, isInProgress, type Country, type CountryCode, type CountryEntry, type Drug } from '@/data';
 import { CAUTION_TEXT, carryRuleFor } from '@/data/carry-rules';
+import { evidenceFor } from '@/lib/evidence';
 import { useMyDestinations, useMyMeds } from '@/lib/my-meds';
 import { drugMatches } from '@/lib/search';
 import { Button } from '@/components/ui/button';
@@ -258,17 +259,7 @@ function TravelPass({ country, leg, legs, drugs, onRemove }: TravelPassProps) {
                         </span>
                       </p>
                     )}
-                    {entry.verified?.checks.includes('brand') && entry.confidence !== 'low' ? (
-                      <p className="text-ink-otc mt-1.5 text-xs">Registry-verified: {entry.verified.registry}.</p>
-                    ) : entry.reviewed ? (
-                      <p className="text-primary mt-1.5 text-xs">Pharmacist-reviewed.</p>
-                    ) : entry.confidence !== 'high' && (
-                      <p className="text-ink-mixed mt-1.5 text-xs">
-                        {entry.confidence === 'low'
-                          ? 'Unconfirmed. Check with a local pharmacist.'
-                          : 'General market knowledge, not registry-checked.'}
-                      </p>
-                    )}
+                    <EvidenceLine entry={entry} />
                     <Button
                       variant="outline"
                       className="travel-card__remove no-print hover:border-destructive/40 hover:bg-destructive/10 hover:text-destructive dark:hover:bg-destructive/20 mt-3"
@@ -302,6 +293,19 @@ function TravelPass({ country, leg, legs, drugs, onRemove }: TravelPassProps) {
         Rx Abroad. Not medical or legal advice. Confirm with a local pharmacist or doctor.
       </p>
     </section>
+  );
+}
+
+/** The card's one-line evidence note, decided by the same rule as the badges on the drug list. */
+function EvidenceLine({ entry }: { entry: CountryEntry }) {
+  const evidence = evidenceFor(entry);
+  if (evidence.kind === 'verified') return <p className="text-ink-otc mt-1.5 text-xs">Registry-verified: {evidence.verified.registry}.</p>;
+  if (evidence.kind === 'reviewed') return <p className="text-primary mt-1.5 text-xs">Pharmacist-reviewed.</p>;
+  if (evidence.confidence === 'high') return null;
+  return (
+    <p className="text-ink-mixed mt-1.5 text-xs">
+      {evidence.confidence === 'low' ? 'Unconfirmed. Check with a local pharmacist.' : 'General market knowledge, not registry-checked.'}
+    </p>
   );
 }
 
