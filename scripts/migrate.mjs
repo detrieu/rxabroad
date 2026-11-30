@@ -1,5 +1,6 @@
 // Applies db/migrations/*.sql in order, once each, recording them in public.schema_migrations.
 // Usage: node --env-file=.env.local scripts/migrate.mjs   (uses DATABASE_URL_UNPOOLED, falling back to DATABASE_URL)
+// Run npm run db:backup against the same database first (scripts/backup.mjs): Neon Free keeps only 6 hours of history.
 
 import fs from 'node:fs';
 import path from 'node:path';
