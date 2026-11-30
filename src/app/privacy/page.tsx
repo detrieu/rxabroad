@@ -92,7 +92,8 @@ export default function PrivacyPage() {
           <li><strong>Clerk</strong>: accounts and sign-in</li>
           <li><strong>Neon</strong>: our database, hosted in the United States</li>
           <li><strong>Vercel</strong>: hosting and server logs</li>
-          <li><strong>Google</strong>: only if you choose to sign in with Google</li>
+          <li><strong>ImprovMX</strong>: forwards email sent to hello@rxabroad.com</li>
+          <li><strong>Google</strong>: Gmail, where we read and answer that email, and sign-in if you choose Google</li>
         </ul>
         <p>
           We may also disclose data if the law requires it. We don&apos;t sell personal information or share it for

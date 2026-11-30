@@ -40,6 +40,7 @@ export default function ConsumerHealthDataPage() {
         <ul className={LIST}>
           <li>Neon, our database host, and Vercel, our web host, which process it only on our instructions.</li>
           <li>Clerk, our sign-in provider, which keeps the record of your consent with your account.</li>
+          <li>ImprovMX and Google (Gmail), which forward and hold any email you send us.</li>
           <li>No one else. We don&apos;t sell consumer health data, and we don&apos;t use geofencing.</li>
         </ul>
       </LegalSection>
