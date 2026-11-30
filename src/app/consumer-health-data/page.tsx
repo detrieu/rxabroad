@@ -17,14 +17,15 @@ export default function ConsumerHealthDataPage() {
   return (
     <LegalPage
       title="Consumer health data policy"
-      updated="2026-11-24"
+      updated="2026-11-29"
       intro={<>For residents of Washington, Nevada, Connecticut and other states with consumer health data laws.</>}
     >
       <LegalSection id="what" title="What we collect">
         <p>
           The only consumer health data we collect is the list of medicines in trips you save to an account. Anything you
           put in a Report a problem message is not linked to you, but please don&apos;t include health details there.
-          Medicines you add without an account stay in your browser and never reach us.
+          Medicines you add without an account stay in your browser and never reach us. If you look up a US medicine
+          name, our host&apos;s short-lived server logs record that name with your IP address. We don&apos;t keep it.
         </p>
       </LegalSection>
 
@@ -38,6 +39,7 @@ export default function ConsumerHealthDataPage() {
       <LegalSection id="sharing" title="Who it's shared with">
         <ul className={LIST}>
           <li>Neon, our database host, and Vercel, our web host, which process it only on our instructions.</li>
+          <li>Clerk, our sign-in provider, which keeps the record of your consent with your account.</li>
           <li>No one else. We don&apos;t sell consumer health data, and we don&apos;t use geofencing.</li>
         </ul>
       </LegalSection>

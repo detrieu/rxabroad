@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useMemo } from 'react';
+import { useCallback, useEffect, useMemo } from 'react';
 import { DRUGS, getCountry, type CountryCode } from '@/data';
 import { useStoredString } from './storage';
 
@@ -43,4 +43,21 @@ const ACTIVE_TRIP_KEY = 'rxabroad-active-trip';
 /** Which saved trip (if any) the travel card is currently editing; changes autosave to it. */
 export function useActiveTripId(): [string | null, (id: string | null) => void] {
   return useStoredString(ACTIVE_TRIP_KEY);
+}
+
+/**
+ * Opening a saved trip copies its medicines into this browser. Once no one is signed in, that copy is removed, so the
+ * next person on a shared computer doesn't see it. A list made without an account (no open trip) is left alone, and
+ * nothing is cleared offline, where Clerk can't say who is signed in and the card must keep working.
+ */
+export function useForgetTripWhenSignedOut(signedOut: boolean) {
+  const [activeId, setActiveId] = useActiveTripId();
+  const { clear } = useMyMeds();
+  const [, setDests] = useMyDestinations();
+  useEffect(() => {
+    if (!signedOut || !activeId || !navigator.onLine) return;
+    clear();
+    setDests([]);
+    setActiveId(null);
+  }, [signedOut, activeId, clear, setDests, setActiveId]);
 }

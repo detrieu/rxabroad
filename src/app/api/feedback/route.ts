@@ -10,6 +10,8 @@ const DRUG_IDS = new Set(DRUGS.map((d) => d.id));
 const CODES = new Set<string>(COUNTRIES.map((c) => c.code));
 
 export async function POST(req: Request) {
+  // Only the app's own fetch sends JSON; a cross-site HTML form can't.
+  if (!req.headers.get('content-type')?.startsWith('application/json')) return new Response(null, { status: 415 });
   const body = await req.json().catch(() => null);
   const drugId = String(body?.drugId ?? '');
   const country = String(body?.country ?? '');
