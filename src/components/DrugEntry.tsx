@@ -78,19 +78,36 @@ export function DrugEntry({ drug, countries, query, open, countryHits }: DrugEnt
   );
 }
 
+/** The id of a country's row, unique even when many drugs' tables share a page. */
+export const countryRowId = (drugId: string, countrySlug: string) => `${drugId}-${countrySlug}`;
+
 /** One small flag per destination, underlined in that country's stamp ink: a status overview at a glance. */
-function VisaStrip({ drug, countries }: { drug: Drug; countries: readonly Country[] }) {
+export function VisaStrip({ drug, countries, linkRows = false }: { drug: Drug; countries: readonly Country[]; linkRows?: boolean }) {
   if (countries.length <= 1) return null;
   return (
     <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Status by destination">
       {countries.map((co) => {
         const e = entryFor(drug, co.code);
         const label = `${co.name}: ${statusMeta(e.status).label}`;
-        return (
-          <li key={co.code} title={label} className={cn('flex flex-col items-center gap-[3px]', inkClass(e.status))}>
+        const content = (
+          <>
             <Flag code={co.code} className="h-3.5" />
             <span className="h-[3px] w-full rounded-full bg-(--ink)" />
             <span className="sr-only">{label}</span>
+          </>
+        );
+        return linkRows ? (
+          <li key={co.code} title={label} className={inkClass(e.status)}>
+            <a
+              href={`#${countryRowId(drug.id, co.slug)}`}
+              className="flex flex-col items-center gap-[3px] rounded-sm focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none"
+            >
+              {content}
+            </a>
+          </li>
+        ) : (
+          <li key={co.code} title={label} className={cn('flex flex-col items-center gap-[3px]', inkClass(e.status))}>
+            {content}
           </li>
         );
       })}
@@ -130,8 +147,9 @@ function CountryRow({
   return (
     <div
       role="row"
+      id={countryRowId(drug.id, country.slug)}
       className={cn(
-        'grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1.5 border-t px-4 py-3.5 [.sr-only+&]:border-t-0 sm:grid-cols-[10.5rem_minmax(0,1fr)_7.5rem] sm:px-5',
+        'scroll-mt-4 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1.5 border-t px-4 py-3.5 [.sr-only+&]:border-t-0 sm:grid-cols-[10.5rem_minmax(0,1fr)_7.5rem] sm:px-5',
         isMatch && 'bg-mark/25',
       )}
     >

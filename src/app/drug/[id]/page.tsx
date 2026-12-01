@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { COUNTRIES, DRUGS, SYMPTOMS, getDrug, type Drug } from '@/data';
-import { DrugTable } from '@/components/DrugEntry';
+import { COUNTRIES, DRUGS, SYMPTOMS, getDrug, riskFirst, type Drug } from '@/data';
+import { DrugTable, VisaStrip } from '@/components/DrugEntry';
 import { AddMedButton } from '@/components/AddMedButton';
 import { CONTAINER } from '@/components/Masthead';
 import { PageHero } from '@/components/PageHero';
@@ -44,6 +44,7 @@ export async function generateMetadata({ params }: PageProps<'/drug/[id]'>): Pro
 export default async function DrugPage({ params }: PageProps<'/drug/[id]'>) {
   const drug = getDrug((await params).id);
   if (!drug) notFound();
+  const countries = riskFirst(drug, COUNTRIES);
   const brands = headlineBrands(drug, 3);
   const symptoms = SYMPTOMS.filter((s) => drug.symptoms?.includes(s.id));
 
@@ -74,6 +75,7 @@ export default async function DrugPage({ params }: PageProps<'/drug/[id]'>) {
       </PageHero>
 
       <div className={`${CONTAINER} pt-6`}>
+        <VisaStrip drug={drug} countries={countries} linkRows />
         <div className="no-print mb-3 flex justify-end gap-1">
           <SourcesToggle />
           <PrintButton />
@@ -82,7 +84,7 @@ export default async function DrugPage({ params }: PageProps<'/drug/[id]'>) {
           <div className="text-muted-foreground border-b px-5 py-3 font-mono text-[0.65rem] tracking-[0.2em] uppercase">
             {COUNTRIES.length} destinations
           </div>
-          <DrugTable drug={drug} countries={COUNTRIES} />
+          <DrugTable drug={drug} countries={countries} />
         </div>
       </div>
     </main>
