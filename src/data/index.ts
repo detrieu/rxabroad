@@ -1,4 +1,4 @@
-import type { Country, CountryCode, CountryEntry, Drug, Symptom } from './types';
+import type { Country, CountryCode, CountryEntry, Drug, Status, Symptom } from './types';
 import drugsJson from './drugs.json';
 import { COUNTRIES as COUNTRY_LIST, SHOWN_COUNTRIES } from './countries';
 import { STATUS } from './status';
@@ -52,4 +52,12 @@ export const drugsFor = (symptom: Symptom) => DRUGS.filter((d) => d.symptoms?.in
 
 export function isSafeSource(source: string | null): source is string {
   return !!source && /^https?:\/\//i.test(source);
+}
+
+const RISK_RANK: Partial<Record<Status, number>> = { BANNED: 0, CONTROLLED: 1, RX: 2 };
+
+/** Banned, controlled and Rx-only destinations first; the rest keep their usual order. */
+export function riskFirst(drug: Drug, countries: readonly Country[]): Country[] {
+  const rank = (co: Country) => RISK_RANK[entryFor(drug, co.code).status] ?? 3;
+  return [...countries].sort((a, b) => rank(a) - rank(b));
 }
