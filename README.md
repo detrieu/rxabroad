@@ -123,7 +123,7 @@ one. India has no registry check and is hidden from the site: every `abdm.gov.in
 
 The cloud routine runs in the "Default" cloud environment, whose network access is set to Custom so it can reach the
 registries: `rxnav.nlm.nih.gov`, `api.fda.gov`, `health-products.canada.ca`, `data.gov.sg`,
-`base-donnees-publique.medicaments.gouv.fr`, `mhraproducts4853.search.windows.net`, `www.mhlw.go.jp`, `portal.bfarm.de`, `auth.bfarm.de`, `registros.cofepris.gob.mx`, `api.aifa.gov.it`, `cima.aemps.es`, `titck.gov.tr`, `www.titck.gov.tr`, `dichvucong.dav.gov.vn`, `api.eris.efda.gov.et`, `www.efda.gov.et`, `extranet.infarmed.pt` and `www.ammps.gov.ma`, plus the default package
+`base-donnees-publique.medicaments.gouv.fr`, `isd.digital.nhs.uk`, `mhraproducts4853.search.windows.net`, `www.mhlw.go.jp`, `portal.bfarm.de`, `auth.bfarm.de`, `registros.cofepris.gob.mx`, `api.aifa.gov.it`, `cima.aemps.es`, `titck.gov.tr`, `www.titck.gov.tr`, `dichvucong.dav.gov.vn`, `api.eris.efda.gov.et`, `www.efda.gov.et`, `extranet.infarmed.pt` and `www.ammps.gov.ma`, plus the default package
 list. If a run reports HTTP 403 from a registry, check that list first.
 
 **Live lookup.** `GET /api/rxnorm/resolve?q=<name>` (`src/app/api/rxnorm/resolve/route.ts`, logic in
