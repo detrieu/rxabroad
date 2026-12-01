@@ -109,8 +109,8 @@ product is *registered*, not that a given pharmacy stocks it. After a run, refre
 
 **Keeping it current.** Registries change (the NHS dictionary weekly, the others every few weeks), so re-run the
 checks about once a month. A scheduled cloud routine ("Rx Abroad monthly registry check", the 1st of each month)
-does a dry run and reports what changed at https://claude.ai/code/routines; it can't see the TRUD key, so it skips
-UK legal status. To update the data yourself:
+does a dry run and reports what changed at https://claude.ai/code/routines; it has the TRUD key, so it checks UK
+legal status too. To update the data yourself:
 
 1. Open a terminal in the project folder (in VS Code: Terminal > New Terminal, or `cd ~/dev/pill-trotter`).
 2. `npm run verify` is a dry run of all twenty checked countries. It changes no data, only the report files in
@@ -128,7 +128,7 @@ one. India has no registry check and is hidden from the site: every `abdm.gov.in
 
 The cloud routine runs in the "Default" cloud environment, whose network access is set to Custom so it can reach the
 registries: `rxnav.nlm.nih.gov`, `api.fda.gov`, `health-products.canada.ca`, `data.gov.sg`,
-`base-donnees-publique.medicaments.gouv.fr`, `isd.digital.nhs.uk`, `mhraproducts4853.search.windows.net`, `www.mhlw.go.jp`, `portal.bfarm.de`, `auth.bfarm.de`, `registros.cofepris.gob.mx`, `api.aifa.gov.it`, `cima.aemps.es`, `titck.gov.tr`, `www.titck.gov.tr`, `dichvucong.dav.gov.vn`, `api.eris.efda.gov.et`, `www.efda.gov.et`, `extranet.infarmed.pt` and `www.ammps.gov.ma`, plus the default package
+`base-donnees-publique.medicaments.gouv.fr`, `isd.digital.nhs.uk`, `mhraproducts4853.search.windows.net`, `www.mhlw.go.jp`, `portal.bfarm.de`, `auth.bfarm.de`, `registros.cofepris.gob.mx`, `api.aifa.gov.it`, `cima.aemps.es`, `titck.gov.tr`, `www.titck.gov.tr`, `dichvucong.dav.gov.vn`, `api.eris.efda.gov.et`, `www.efda.gov.et`, `extranet.infarmed.pt`, `www.ammps.gov.ma`, `www.geneesmiddeleninformatiebank.nl`, `www.hpra.ie`, `nedrug.mfds.go.kr`, `shafafiyaportal.doh.gov.ae`, `r4.ontoserver.csiro.au` and `api.prod.legislation.gov.au`, plus the default package
 list. If a run reports HTTP 403 from a registry, check that list first.
 
 **Live lookup.** `GET /api/rxnorm/resolve?q=<name>` (`src/app/api/rxnorm/resolve/route.ts`, logic in
