@@ -3,12 +3,12 @@
 **Know what to ask for, wherever you land.** — live at https://rxabroad.vercel.app
 
 Every drug has one international name (its INN) and a different local brand name almost everywhere you go.
-Rx Abroad covers 82 common medicines across 15 destinations (India is hidden for now). Search a brand, a generic name, or a
+Rx Abroad covers 82 common medicines across 20 destinations (India is hidden for now). Search a brand, a generic name, or a
 country to see what to ask for at the pharmacy counter and whether it's OTC, prescription-only,
 pharmacist-only, controlled, or banned.
 
 Destinations: US, UK, Canada, Germany, France, Mexico, Ethiopia, Japan, Vietnam, Singapore,
-Morocco, Portugal, Türkiye, Italy, Spain. (India's entries are kept but hidden.)
+Morocco, Portugal, Türkiye, Italy, Spain, Netherlands, Ireland, Australia, South Korea, UAE. (India's entries are kept but hidden.)
 
 ## Features
 
@@ -73,7 +73,7 @@ browser only.
 
 ### Registry verification and US name lookup
 
-**Offline verification.** `node scripts/verify/run.mjs <US|CA|SG|FR|GB|JP|DE|MX|IT|ES|TR|VN|ET|PT>` checks one country's entries against
+**Offline verification.** `node scripts/verify/run.mjs <US|CA|SG|FR|GB|JP|DE|MX|IT|ES|TR|VN|ET|PT|MA|NL|IE|KR|AE|AU>` checks one country's entries against
 its official registry and writes the evidence and every mismatch to `research/verification/<CC>.json`.
 That is a dry run; add `--write` to update `drugs.json`. Nothing here runs when the site is built or served.
 
@@ -94,6 +94,11 @@ That is a dry run; add `--write` to update `drugs.json`. Nothing here runs when 
 | ET | [EFDA register](https://eris.efda.gov.et/public/products) + [Over-the-Counter Medicines List](https://www.efda.gov.et/wp-content/uploads/2022/09/OTC-medicines-list.pdf) | Brand ↔ ingredient for approved medicines, from the register's one-file export. Legal status comes from the OTC list (third edition, July 2022): on it means no prescription, anything else needs one. The list is a PDF, so its entries for our medicines are keyed into `et-eris.mjs` by hand. Each run checks the PDF is unchanged and refuses `--write` if EFDA has replaced it |
 | PT | [Infomed](https://extranet.infarmed.pt/INFOMED-fo/pesquisa-avancada.xhtml) (INFARMED) | Brand ↔ ingredient for marketed products, and the dispensing class: no prescription, no prescription but pharmacy only, prescription, or special prescription. It has no download, so the check runs about 330 searches on its web form; a first run takes about 12 minutes. Benzodiazepines are on an ordinary prescription there, so that class does not contradict a controlled entry |
 | MA | [Liste Marocaine des Médicaments](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments) (AMMPS) | Brand ↔ ingredient, and whether a product is on sale ("Commercialisé"). Rows marked "Commercialisé AO" or "Commercialisé Export" don't count. It has no legal class, so status is not checked. A public search page, about 6 minutes uncached |
+| NL | [CBG-MEB Medicines Information Bank](https://www.geneesmiddeleninformatiebank.nl/) | Brand ↔ ingredient for every medicine authorised for the Dutch market, national and EU-wide, from its one-file metadata export, and the dispensing status: general sale or drugstore, pharmacy only, or prescription only. Products sold by pack size count as drugstore sale, since the smaller packs are on the shelf. Opium Act medicines are a plain prescription in the register, so a controlled status can't be confirmed |
+| IE | [HPRA authorised medicines list](https://www.hpra.ie/) | Brand ↔ ingredient for every medicine authorised for Ireland, national and EU-wide, from one XML file republished daily. Supply status: general sale, pharmacy only or prescription. A Misuse of Drugs schedule 2, 3 or 4 confirms a controlled status; schedule 5 (low-dose codeine combinations sold at the counter) does not |
+| KR | [MFDS drug database](https://nedrug.mfds.go.kr/searchDrug) (nedrug) | Brand ↔ ingredient for approved products that are not cancelled, from the search's Excel export, one request per ingredient. Each product is marked prescription or non-prescription, and narcotic and psychotropic products confirm a controlled status |
+| AE | [Abu Dhabi DoH drug list](https://www.doh.gov.ae/) (Shafafiya drug coding) | Brand ↔ ingredient for every product registered for sale, from one Excel file, and its dispensing mode: over the counter, pharmacist only, prescription, or narcotic and controlled. "Over the counter, pharmacy" is sold off the shelf, in pharmacies only. Creams and gels are judged on topical products only |
+| AU | [Australian Medicines Terminology](https://www.healthterminologies.gov.au/) + [Poisons Standard](https://www.legislation.gov.au/) | Brand ↔ ingredient for every medicine on the Australian market, from the AMT through CSIRO's public FHIR server, since the TGA's register refuses scripted access. Legal status comes from the schedules in the Poisons Standard in force: 2 pharmacy, 3 pharmacist only, 4 prescription, 8 controlled. The index doesn't say which strength falls under which schedule, so a medicine sold at several levels reads as "OTC / Rx" |
 
 Every check is free and needs no key, apart from the UK's legal-status step. `--write` is deliberately conservative: it never edits `brand`, `status`
 or `note`; it attaches `verified` when the registry confirms the entry; and it raises confidence to `high`
@@ -108,7 +113,7 @@ does a dry run and reports what changed at https://claude.ai/code/routines; it c
 UK legal status. To update the data yourself:
 
 1. Open a terminal in the project folder (in VS Code: Terminal > New Terminal, or `cd ~/dev/pill-trotter`).
-2. `npm run verify` is a dry run of all fifteen checked countries. It changes no data, only the report files in
+2. `npm run verify` is a dry run of all twenty checked countries. It changes no data, only the report files in
    `research/verification/`, and takes about half an hour on the first run, most of it Germany, Portugal and Vietnam
    (results are cached for a day).
 3. `npm run verify:write` does the same and also updates `src/data/drugs.json` and the confidence report.
