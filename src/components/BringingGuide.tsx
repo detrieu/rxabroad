@@ -1,5 +1,6 @@
 import type { CountryCode } from '@/data';
-import { guideFor } from '@/data/guides';
+import { guideFor, reviewNote } from '@/data/guides';
+import { SourceLink } from './DrugEntry';
 
 /** Anchor the travel card links to: /country/<slug>#bringing */
 export const BRINGING_ANCHOR = 'bringing';
@@ -11,6 +12,7 @@ export const hasBringingGuide = (code: CountryCode) => !!guideFor(code);
 export function BringingGuide({ code, name }: { code: CountryCode; name: string }) {
   const guide = guideFor(code);
   if (!guide) return null;
+  const reviewed = reviewNote(guide);
   return (
     <section id={BRINGING_ANCHOR} aria-labelledby="bringing-heading" className="bg-card mt-6 scroll-mt-4 rounded-2xl border p-5 shadow-sm">
       <p className="text-muted-foreground mb-1 font-mono text-[0.65rem] tracking-[0.2em] uppercase">Customs</p>
@@ -36,6 +38,10 @@ export function BringingGuide({ code, name }: { code: CountryCode; name: string 
             </a>
           </div>
         ))}
+      </div>
+      <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1">
+        <SourceLink source={guide.source} />
+        {reviewed && <p className="text-muted-foreground font-mono text-[0.68rem]">{reviewed}</p>}
       </div>
     </section>
   );

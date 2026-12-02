@@ -34,7 +34,7 @@ export const JP_GUIDE: CountryGuide = {
       link: { label: 'Import confirmation: online application', href: 'https://impconf.mhlw.go.jp/about_en.htm' },
     },
     {
-      title: 'Not allowed at all',
+      title: 'Not allowed',
       body: 'Amphetamine and methamphetamine medicines, including Adderall, cannot be brought in by any traveler, even with a prescription. Do not bring them.',
       link: { label: 'Health ministry: bringing medicines into Japan', href: MHLW },
     },
