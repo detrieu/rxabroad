@@ -20,6 +20,10 @@ export type Rule = {
   permit?: boolean | string;
   maxSupply?: string;
   documents?: string;
+  /** The most active ingredient, in mg, you can bring without a permit. */
+  thresholdMg?: number;
+  /** A concentration threshold in percent. Type-only for now: nothing reads it. */
+  thresholdPct?: number;
 };
 const JP_PERMIT = 'https://www.ncd.mhlw.go.jp/en/application2.html';
 const JP_NARCOTIC: Rule = {
@@ -154,6 +158,6 @@ export function carryRuleFor(drug: Drug, code: CountryCode, entry: CountryEntry)
   const countryRule = CONTROLLED_RULE[code];
   const rule = countryRule?.byDrug?.[drug.id] ?? (entry.status === 'CONTROLLED' ? countryRule : undefined);
   const caution = entry.status === 'BANNED' || entry.status === 'CONTROLLED' ? entry.status : rule ? 'CONTROLLED' : undefined;
-  const own = rule && { text: rule.text, source: rule.source, permit: rule.permit, maxSupply: rule.maxSupply, documents: rule.documents };
+  const own = rule && { text: rule.text, source: rule.source, permit: rule.permit, maxSupply: rule.maxSupply, documents: rule.documents, thresholdMg: rule.thresholdMg };
   return { rule: own, caution };
 }
