@@ -20,8 +20,10 @@ export type Rule = {
   permit?: boolean | string;
   maxSupply?: string;
   documents?: string;
-  /** The most active ingredient, in mg, you can bring without a permit. */
+  /** The most active ingredient, in mg, you can bring in total before you need `thresholdNeeds`. */
   thresholdMg?: number;
+  /** What you need above `thresholdMg`. Defaults to a permit. */
+  thresholdNeeds?: 'permit' | 'certificate';
   /** A concentration threshold in percent. Type-only for now: nothing reads it. */
   thresholdPct?: number;
 };
@@ -33,12 +35,14 @@ const JP_NARCOTIC: Rule = {
   maxSupply: 'One month',
   documents: 'Written permission from a Regional Bureau of Health and Welfare, and a doctor’s certificate',
 };
-const jpPsychotropic = (limit: string): Rule => ({
+const jpPsychotropic = (limit: string, limitMg: number): Rule => ({
   text: `Controlled here as a psychotropic under Japanese law. You may carry up to ${limit} in total without permission (not injections). For more, carry a doctor’s certificate stating your condition and the amount you need. Bring no more than a one-month supply.`,
   source: 'https://www.ncd.mhlw.go.jp/dl_data/keitai/total.pdf',
   permit: false,
   maxSupply: `One month, and up to ${limit} in total without a certificate`,
   documents: `A doctor’s certificate if you carry more than ${limit}`,
+  thresholdMg: limitMg,
+  thresholdNeeds: 'certificate',
 });
 const AE_PERMIT = 'https://www.ede.gov.ae/en/w/issue-of-permit-to-import-medicines-for-personal-use';
 const AE_LISTED: Rule = {
@@ -134,8 +138,8 @@ const CONTROLLED_RULE: Partial<Record<CountryCode, Rule & { byDrug?: Record<stri
     byDrug: {
       oxycodone: JP_NARCOTIC,
       hydrocodone: JP_NARCOTIC,
-      alprazolam: jpPsychotropic('72 mg'),
-      methylphenidate: jpPsychotropic('2.16 g'),
+      alprazolam: jpPsychotropic('72 mg', 72),
+      methylphenidate: jpPsychotropic('2.16 g', 2160),
       pseudoephedrine: {
         text: 'Controlled here. Products with more than 10% pseudoephedrine count as a stimulant raw material and need written permission before you travel (apply at least 14 days ahead with a doctor’s certificate). Products with 10% or less are outside that rule. Bring no more than a one-month supply.',
         source: JP_PERMIT,
@@ -158,6 +162,6 @@ export function carryRuleFor(drug: Drug, code: CountryCode, entry: CountryEntry)
   const countryRule = CONTROLLED_RULE[code];
   const rule = countryRule?.byDrug?.[drug.id] ?? (entry.status === 'CONTROLLED' ? countryRule : undefined);
   const caution = entry.status === 'BANNED' || entry.status === 'CONTROLLED' ? entry.status : rule ? 'CONTROLLED' : undefined;
-  const own = rule && { text: rule.text, source: rule.source, permit: rule.permit, maxSupply: rule.maxSupply, documents: rule.documents, thresholdMg: rule.thresholdMg };
+  const own = rule && { text: rule.text, source: rule.source, permit: rule.permit, maxSupply: rule.maxSupply, documents: rule.documents, thresholdMg: rule.thresholdMg, thresholdNeeds: rule.thresholdNeeds };
   return { rule: own, caution };
 }

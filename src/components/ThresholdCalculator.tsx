@@ -3,11 +3,11 @@
 import { useId, useState } from 'react';
 import { Input } from '@/components/ui/input';
 import { cn } from '@/lib/utils';
-import { formatGrams, parsePositive, totalActiveMg } from '@/lib/threshold';
+import { parsePositive, thresholdSentence, totalActiveMg } from '@/lib/threshold';
 
 const LABEL = 'text-muted-foreground mb-1.5 block font-mono text-[0.65rem] tracking-[0.2em] uppercase';
 
-export function ThresholdCalculator({ thresholdMg, className }: { thresholdMg: number; className?: string }) {
+export function ThresholdCalculator({ thresholdMg, needs, className }: { thresholdMg: number; needs?: 'permit' | 'certificate'; className?: string }) {
   const id = useId();
   const [dose, setDose] = useState('');
   const [perDay, setPerDay] = useState('');
@@ -43,7 +43,7 @@ export function ThresholdCalculator({ thresholdMg, className }: { thresholdMg: n
         ))}
       </div>
       <p aria-live="polite" className="text-[0.82rem] leading-relaxed">
-        {filled && `Total for your trip: ${formatGrams(totalActiveMg(d, p, n))} g. Limit without a permit: ${formatGrams(thresholdMg)} g.`}
+        {filled && thresholdSentence(totalActiveMg(d, p, n), thresholdMg, needs)}
       </p>
     </div>
   );
