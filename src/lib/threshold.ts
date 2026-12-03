@@ -28,3 +28,9 @@ export function parsePositive(value: string): number | null {
 export function hasThreshold(thresholdMg: number | undefined): thresholdMg is number {
   return typeof thresholdMg === 'number' && Number.isFinite(thresholdMg) && thresholdMg > 0;
 }
+
+/** The result line under the calculator. Names what the rule asks for above the limit. */
+export function thresholdSentence(totalMg: number, thresholdMg: number, needs: 'permit' | 'certificate' = 'permit'): string {
+  const without = needs === 'certificate' ? 'a doctor’s certificate' : 'a permit';
+  return `Total for your trip: ${formatGrams(totalMg)} g. Limit without ${without}: ${formatGrams(thresholdMg)} g.`;
+}

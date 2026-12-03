@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { compareToThreshold, formatGrams, hasThreshold, parsePositive, totalActiveMg } from './threshold';
+import { compareToThreshold, formatGrams, hasThreshold, parsePositive, thresholdSentence, totalActiveMg } from './threshold';
 
 describe('totalActiveMg', () => {
   it('multiplies dose, doses a day and days', () => {
@@ -54,5 +54,15 @@ describe('hasThreshold', () => {
     expect(hasThreshold(-5)).toBe(false);
     expect(hasThreshold(NaN)).toBe(false);
     expect(hasThreshold(72)).toBe(true);
+  });
+});
+
+describe('thresholdSentence', () => {
+  it('names a doctor’s certificate when the rule asks for one', () => {
+    expect(thresholdSentence(30, 72, 'certificate')).toBe('Total for your trip: 0.03 g. Limit without a doctor’s certificate: 0.072 g.');
+  });
+
+  it('names a permit by default', () => {
+    expect(thresholdSentence(900, 2160)).toBe('Total for your trip: 0.9 g. Limit without a permit: 2.16 g.');
   });
 });

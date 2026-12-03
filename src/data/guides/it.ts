@@ -5,6 +5,8 @@ const SALUTE = 'https://www.salute.gov.it/new/en/tema/medicinali-stupefacenti-e-
 export const IT_GUIDE: CountryGuide = {
   intro: 'Italy asks for paperwork only for controlled medicines.',
   source: SALUTE,
+  reviewedAt: '2026-12-02',
+  reviewedBy: 'pharmacist',
   sections: [
     {
       title: 'Narcotics and psychotropics',

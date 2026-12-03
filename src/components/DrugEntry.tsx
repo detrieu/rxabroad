@@ -176,7 +176,7 @@ function CountryRow({
       </span>
       {entry.note && <p className="text-muted-foreground col-span-full text-[0.82rem] leading-relaxed">{entry.note}</p>}
       {entry.pharmacistNote && <PharmacistNote note={entry.pharmacistNote} className="col-span-full" />}
-      {rule && hasThreshold(rule.thresholdMg) && <ThresholdCalculator thresholdMg={rule.thresholdMg} className="col-span-full" />}
+      {rule && hasThreshold(rule.thresholdMg) && <ThresholdCalculator thresholdMg={rule.thresholdMg} needs={rule.thresholdNeeds} className="col-span-full" />}
       <div className="col-span-full flex flex-wrap items-center gap-x-4 gap-y-1">
         <SourceLink source={entry.source ?? entry.verified?.url ?? null} />
         <Link

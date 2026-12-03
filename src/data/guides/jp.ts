@@ -5,6 +5,8 @@ const MHLW = 'https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyak
 export const JP_GUIDE: CountryGuide = {
   intro: 'Japan’s rule depends on the medicine, so find yours below.',
   source: MHLW,
+  reviewedAt: '2026-12-02',
+  reviewedBy: 'pharmacist',
   sections: [
     {
       title: 'Narcotics and stimulant raw materials',
