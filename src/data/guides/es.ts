@@ -5,6 +5,8 @@ const AEMPS = 'https://www.aemps.gob.es/industria-farmaceutica/comercio-exterior
 export const ES_GUIDE: CountryGuide = {
   intro: 'Spain asks for a permit only for controlled medicines.',
   source: AEMPS,
+  reviewedAt: '2026-12-02',
+  reviewedBy: 'pharmacist',
   sections: [
     {
       title: 'Narcotics and psychotropics',

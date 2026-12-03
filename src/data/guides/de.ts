@@ -5,6 +5,8 @@ const BFARM = 'https://www.bfarm.de/EN/Federal-Opium-Agency/Narcotic-drugs/Trave
 export const DE_GUIDE: CountryGuide = {
   intro: 'Germany asks for paperwork only for narcotic medicines.',
   source: BFARM,
+  reviewedAt: '2026-12-02',
+  reviewedBy: 'pharmacist',
   sections: [
     {
       title: 'Narcotics',

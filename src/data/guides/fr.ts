@@ -5,6 +5,8 @@ const DOUANE = 'https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-medica
 export const FR_GUIDE: CountryGuide = {
   intro: 'France asks for your original prescription, and limits how much you bring.',
   source: DOUANE,
+  reviewedAt: '2026-12-02',
+  reviewedBy: 'pharmacist',
   sections: [
     {
       title: 'Narcotics and psychotropics',
