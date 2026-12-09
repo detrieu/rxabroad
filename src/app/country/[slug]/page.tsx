@@ -29,10 +29,9 @@ export async function generateMetadata({ params }: PageProps<'/country/[slug]'>)
   if (!country) return {};
   if (isEntryRules(country)) {
     return {
-      title: `Bringing medicines into ${country.name}: banned and controlled`,
+      title: `Medicines in ${country.name}: what you can bring`,
       description:
-        `Traveling to ${country.name}? See which of ${DRUGS.length} common medicines are banned or controlled there, ` +
-        `and the rules for bringing your own.`,
+        `Which common medicines are banned or controlled in ${country.name}, and the rules for bringing your own.`,
       alternates: { canonical: `/country/${country.slug}` },
     };
   }

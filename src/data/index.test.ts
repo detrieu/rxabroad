@@ -85,8 +85,8 @@ describe('entryForCountry', () => {
     expect(out).toMatchObject({ status: 'BANNED', note: 'n', source: 's' });
     expect((d.countries as Record<string, CountryEntry>).XX.brand).toBe('Not known');
   });
-  it('replaces "Not sold here" in an entry-rules country', () => {
-    expect(entryForCountry(rawDrug({ brand: 'Not sold here' }), kindCo('entry-rules')).brand).toBe(ENTRY_RULES_BRAND);
+  it('keeps "Not sold here" in an entry-rules country', () => {
+    expect(entryForCountry(rawDrug({ brand: 'Not sold here' }), kindCo('entry-rules')).brand).toBe('Not sold here');
   });
   it('uses the placeholder and UNCONFIRMED with no entry', () => {
     const out = entryForCountry(rawDrug(), kindCo('entry-rules'));

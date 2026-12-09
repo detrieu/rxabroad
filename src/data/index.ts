@@ -37,7 +37,8 @@ export function entryForCountry(drug: Drug, country: Country): CountryEntry {
   const raw = drug.countries[country.code];
   if (!isEntryRules(country)) return raw ?? FALLBACK_ENTRY;
   if (!raw) return { ...FALLBACK_ENTRY, brand: ENTRY_RULES_BRAND };
-  if (!hasName(raw)) return { ...raw, brand: ENTRY_RULES_BRAND };
+  // Only an unknown brand gets the placeholder. "Not sold here" is a sourced fact and stays.
+  if (raw.brand === 'Not known') return { ...raw, brand: ENTRY_RULES_BRAND };
   return raw;
 }
 

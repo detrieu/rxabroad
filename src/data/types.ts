@@ -19,7 +19,7 @@ export interface Country {
    * 'full' (default when missing): local brands checked against a registry.
    * 'entry-rules': the pages answer "Can I bring it?" from sourced rules and statuses only. Entries hold
    * status, source, note and review fields like any entry, with `brand: "Not known"`. The site shows
-   * "Local brand not checked yet" in its place (see entryForCountry).
+   * "Local brand not checked yet" in its place (see entryForCountry). "Not sold here" is shown as it is.
    */
   kind?: 'full' | 'entry-rules';
 }
