@@ -1,4 +1,5 @@
 import type { Country, CountryEntry, Drug } from '@/data/types';
+import { carryQuestion } from '@/lib/carry-page';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 
 export interface Crumb {
@@ -15,18 +16,24 @@ export function breadcrumbList(crumbs: Crumb[]) {
   };
 }
 
-export function drugInCountryJsonLd(drug: Drug, country: Country, entry: CountryEntry): object {
+export function drugInCountryJsonLd(
+  drug: Drug, country: Country, entry: CountryEntry,
+  opts: { questionFirst: boolean; ruleCheckedAt?: string } = { questionFirst: false },
+): object {
   const url = `${SITE_URL}/drug/${drug.id}/${country.slug}`;
+  const entryDate = entry.verified?.checked ?? entry.reviewed;
+  const lastReviewed =
+    opts.questionFirst && opts.ruleCheckedAt && (!entryDate || opts.ruleCheckedAt > entryDate) ? opts.ruleCheckedAt : entryDate;
   return {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'MedicalWebPage',
-        name: `${drug.generic} in ${country.name}`,
+        name: opts.questionFirst ? carryQuestion(drug.generic, country.name) : `${drug.generic} in ${country.name}`,
         url,
         inLanguage: 'en',
         about: { '@type': 'Drug', name: drug.generic, nonProprietaryName: drug.generic },
-        ...(entry.verified ? { lastReviewed: entry.verified.checked } : entry.reviewed ? { lastReviewed: entry.reviewed } : {}),
+        ...(lastReviewed ? { lastReviewed } : {}),
         isPartOf: WEBSITE,
       },
       breadcrumbList([

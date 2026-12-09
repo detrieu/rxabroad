@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { COUNTRIES, DRUGS, entryFor, getDrug } from '@/data';
 import type { CountryCode, CountryEntry, Drug, Status } from '@/data/types';
-import { CARRY_DEFAULTS, CONTROLLED_RULE, carryRuleFor, type CarryDefaults, type DefaultRule } from './carry-rules';
+import { CARRY_DEFAULTS, CONTROLLED_RULE, carryRuleFor, hasCarryAnswer, type CarryDefaults, type DefaultRule } from './carry-rules';
 
 const ruleFor = (id: string, code: 'JP' | 'US') => {
   const drug = getDrug(id)!;
@@ -120,5 +120,21 @@ describe('carry-rule parity with the previous behaviour', () => {
         expect(now.kind).toBe(now.caution ? 'controlled' : 'none');
       }
     }
+  });
+});
+
+describe('hasCarryAnswer', () => {
+  it('is true for a medicine rule, a country controlled rule, and a caution with no rule', () => {
+    expect(hasCarryAnswer(carryRuleFor(getDrug('alprazolam')!, 'JP', entry('RX'), {}))).toBe(true);
+    const us = carryRuleFor(FIXTURE, 'US', entry('CONTROLLED'), {});
+    expect(us.rule).toBeDefined();
+    expect(hasCarryAnswer(us)).toBe(true);
+    expect(hasCarryAnswer(run('GB', 'CONTROLLED', {}))).toBe(true);
+    expect(hasCarryAnswer(run('GB', 'BANNED', {}))).toBe(true);
+  });
+
+  it('is true for a country default and false when there is no carry rule', () => {
+    expect(hasCarryAnswer(run('GB', 'RX'))).toBe(true);
+    expect(hasCarryAnswer(run('GB', 'RX', {}))).toBe(false);
   });
 });
