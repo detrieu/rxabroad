@@ -16,7 +16,9 @@ import { InProgressBanner } from './InProgressBanner';
 import { PrintButton, SourcesToggle } from './Toolbar';
 import { StepNumber, StepStrip, stepStates } from './Steps';
 import { TripChecker } from './TripChecker';
+import { NotCoveredYet } from './NotCoveredYet';
 import { UsNameHint } from './UsNameHint';
+import { normaliseQuery, showNotCovered } from '@/lib/notCovered';
 import { useMyDestinations, useMyMeds } from '@/lib/my-meds';
 
 /** Reads ?q=, ?c=JP,FR and ?s=cough so a shared link restores the same view. */
@@ -48,6 +50,7 @@ interface FormularyViewProps {
 
 export function FormularyView({ initialQuery = '', initialCountries = [], initialSymptom = '', syncUrl = false }: FormularyViewProps) {
   const [rawQuery, setRawQuery] = useState(initialQuery);
+  const [coveredFor, setCoveredFor] = useState<string | null>(null);
   const [symptomId, setSymptomId] = useState(initialSymptom);
   // Destinations are shared with the travel card. A link's ?c= wins for this view until the traveler
   // changes the selection; with no ?c=, the homepage opens on the saved destinations.
@@ -336,7 +339,8 @@ export function FormularyView({ initialQuery = '', initialCountries = [], initia
             <div className="bg-card rounded-2xl border border-dashed p-10 text-center">
               <p className="font-heading text-lg font-semibold">No matches</p>
               <p className="text-muted-foreground mt-1 text-sm">Try a different brand, generic name, or destination.</p>
-              <UsNameHint query={query} onSearch={setRawQuery} />
+              <UsNameHint query={query} onMatch={(f) => setCoveredFor(f ? normaliseQuery(query) : null)} onSearch={setRawQuery} />
+              {showNotCovered(query, coveredFor) && <NotCoveredYet query={query} className="mt-6 border-t pt-6" />}
             </div>
           ) : grouped ? (
             KIT_GROUPS.map((group) => {

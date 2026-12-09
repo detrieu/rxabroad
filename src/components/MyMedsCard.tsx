@@ -12,6 +12,7 @@ import { ScrollArea } from '@/components/ui/scroll-area';
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 import { cn } from '@/lib/utils';
 import { Flag } from './Flag';
+import { NotCoveredYet } from './NotCoveredYet';
 import { PrintButton } from './Toolbar';
 import { TravelPass } from './TravelPass';
 import { TripDatesFields } from './TripDatesFields';
@@ -144,7 +145,12 @@ export function MyMedsCard() {
         {/* Radix lays the viewport content out as a table, which grows to the longest name; block keeps it to the column width. */}
         <ScrollArea className="mt-2 h-72 rounded-lg border [&_[data-slot=scroll-area-viewport]>div]:!block">
           <div role="group" aria-label="Medicines" className="p-1">
-            {options.length === 0 && <p className="text-muted-foreground p-3 text-sm italic">No medicines match “{filter}”.</p>}
+            {options.length === 0 && (
+              <>
+                <p className="text-muted-foreground p-3 text-sm italic">No medicines match “{filter}”.</p>
+                <NotCoveredYet query={filter} className="px-3 pb-3" />
+              </>
+            )}
             {options.map((d) => {
               const checked = meds.includes(d.id);
               return (
