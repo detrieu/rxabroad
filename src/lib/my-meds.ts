@@ -10,6 +10,8 @@ import { useStoredString } from './storage';
 
 const MEDS_KEY = 'rxabroad-my-meds';
 const DEST_KEY = 'rxabroad-my-dest';
+const TRIP_DATES_KEY = 'rxabroad-my-trip-dates';
+const LAYOVERS_KEY = 'rxabroad-my-layovers';
 const SHOWN_CODES = new Set<string>(SHOWN_COUNTRIES.map((c) => c.code));
 
 /**
@@ -42,6 +44,66 @@ export function useMyDestinations(): [CountryCode[], (codes: CountryCode[]) => v
   return [dests, save];
 }
 
+export type TripDates = { depart: string | null; days: number | null };
+const NO_DATES: TripDates = { depart: null, days: null };
+
+function validDate(s: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return false;
+  const [y, m, d] = s.split('-').map(Number);
+  const t = new Date(Date.UTC(y, m - 1, d));
+  return t.getUTCFullYear() === y && t.getUTCMonth() === m - 1 && t.getUTCDate() === d;
+}
+
+/** Stored as "{depart}|{days}", either part may be empty. Each part is checked alone; a bad part reads as unset. */
+export function parseTripDates(raw: string | null): TripDates {
+  if (raw === null) return NO_DATES;
+  const parts = raw.split('|');
+  if (parts.length !== 2) return NO_DATES;
+  const [d, n] = parts;
+  const days = /^\d+$/.test(n) && Number(n) >= 1 && Number(n) <= 365 ? Number(n) : null;
+  return { depart: validDate(d) ? d : null, days };
+}
+
+export function serializeTripDates(t: TripDates): string | null {
+  if (t.depart === null && t.days === null) return null;
+  return `${t.depart ?? ''}|${t.days ?? ''}`;
+}
+
+/** The stops flagged as layovers, kept only for stops still on the trip and returned in trip order. */
+export function parseLayovers(raw: string | null, dests: readonly CountryCode[]): CountryCode[] {
+  const flagged = new Set(raw ? raw.split(',') : []);
+  return dests.filter((c) => flagged.has(c));
+}
+
+/** The trip's departure date and length in days. */
+export function useTripDates(): [TripDates, (t: TripDates) => void] {
+  const [raw, setRaw] = useStoredString(TRIP_DATES_KEY);
+  const trip = useMemo(() => parseTripDates(raw), [raw]);
+  const save = useCallback((t: TripDates) => setRaw(serializeTripDates(t)), [setRaw]);
+  return [trip, save];
+}
+
+/** Which stops are layovers. Flags for stops no longer on the trip are removed from storage. */
+export function useLayovers(): [ReadonlySet<CountryCode>, (codes: CountryCode[]) => void] {
+  const [dests] = useMyDestinations();
+  const [raw, setRaw] = useStoredString(LAYOVERS_KEY);
+  const list = useMemo(() => parseLayovers(raw, dests), [raw, dests]);
+  const set = useMemo(() => new Set(list), [list]);
+  const save = useCallback(
+    (codes: CountryCode[]) => {
+      const kept = parseLayovers(codes.join(','), dests);
+      setRaw(kept.length ? kept.join(',') : null);
+    },
+    [dests, setRaw],
+  );
+  useEffect(() => {
+    if (raw === null) return;
+    const next = list.length ? list.join(',') : null;
+    if (next !== raw) setRaw(next);
+  }, [raw, list, setRaw]);
+  return [set, save];
+}
+
 const ACTIVE_TRIP_KEY = 'rxabroad-active-trip';
 
 /** Which saved trip (if any) the travel card is currently editing; changes autosave to it. */
@@ -58,10 +120,14 @@ export function useForgetTripWhenSignedOut(signedOut: boolean) {
   const [activeId, setActiveId] = useActiveTripId();
   const { clear } = useMyMeds();
   const [, setDests] = useMyDestinations();
+  const [, setTripDates] = useTripDates();
+  const [, setLayovers] = useLayovers();
   useEffect(() => {
     if (!signedOut || !activeId || !navigator.onLine) return;
     clear();
     setDests([]);
+    setTripDates({ depart: null, days: null });
+    setLayovers([]);
     setActiveId(null);
-  }, [signedOut, activeId, clear, setDests, setActiveId]);
+  }, [signedOut, activeId, clear, setDests, setTripDates, setLayovers, setActiveId]);
 }

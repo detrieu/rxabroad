@@ -15,6 +15,7 @@ import { Flag } from './Flag';
 import { InProgressBanner } from './InProgressBanner';
 import { PrintButton, SourcesToggle } from './Toolbar';
 import { StepNumber, StepStrip, stepStates } from './Steps';
+import { TripChecker } from './TripChecker';
 import { UsNameHint } from './UsNameHint';
 import { useMyDestinations, useMyMeds } from '@/lib/my-meds';
 
@@ -54,8 +55,13 @@ export function FormularyView({ initialQuery = '', initialCountries = [], initia
   const [picked, setPicked] = useState<CountryCode[] | null>(initialCountries.length ? initialCountries : null);
   const active = picked ?? (syncUrl ? dests : NONE);
   const setActive = (codes: CountryCode[]) => {
-    setPicked(codes);
-    if (syncUrl) setDests(codes);
+    if (syncUrl) {
+      // Drop a ?c= link's selection so the chips follow the saved stops again, including ones added in the trip checker.
+      setPicked(null);
+      setDests(codes);
+    } else {
+      setPicked(codes);
+    }
   };
   const activeSet = useMemo(() => new Set(active), [active]);
   const query = rawQuery.trim();
@@ -134,6 +140,7 @@ export function FormularyView({ initialQuery = '', initialCountries = [], initia
             Every medicine has one international generic name and a different brand almost everywhere you go. Find the
             name a local pharmacist will recognize.
           </p>
+          <TripChecker className="mt-6" />
 
           </div>
           {/* Overview beside the headline on wide screens; on smaller screens the numbered labels carry the steps. */}
