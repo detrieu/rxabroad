@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { SearchIcon } from 'lucide-react';
-import { COUNTRIES, DRUGS, IN_PROGRESS_NOTE, entryFor, hasName, getCountryBySlug, isInProgress, type CountryCode, type Status } from '@/data';
+import { COUNTRIES, DRUGS, bannerNote, entryFor, hasName, getCountryBySlug, isEntryRules, isInProgress, type CountryCode, type Status } from '@/data';
 import { Button } from '@/components/ui/button';
 import { StatusPill } from '@/components/StatusPill';
 import { EntryBadges } from '@/components/ConfBadge';
@@ -27,6 +27,14 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<'/country/[slug]'>): Promise<Metadata> {
   const country = getCountryBySlug((await params).slug);
   if (!country) return {};
+  if (isEntryRules(country)) {
+    return {
+      title: `Medicines in ${country.name}: what you can bring`,
+      description:
+        `Which common medicines are banned or controlled in ${country.name}, and the rules for bringing your own.`,
+      alternates: { canonical: `/country/${country.slug}` },
+    };
+  }
   return {
     title: `Medicines in ${country.name}: local brand names & rules`,
     description:
@@ -80,7 +88,7 @@ export default async function CountryPage({ params }: PageProps<'/country/[slug]
       <div className={CONTAINER}>
         {isInProgress(country.code) && (
           <div className="bg-card -mt-5 mb-9 rounded-xl shadow-sm">
-            <InProgressBanner>{IN_PROGRESS_NOTE}</InProgressBanner>
+            <InProgressBanner>{bannerNote(country)}</InProgressBanner>
           </div>
         )}
         {/* Visa page: stamp counts */}

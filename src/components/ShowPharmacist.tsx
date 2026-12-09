@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ChevronLeftIcon, ChevronRightIcon, PlaneIcon, StoreIcon, XIcon } from 'lucide-react';
-import { entryFor, hasName, type Country, type Drug } from '@/data';
+import { entryFor, hasName, isEntryRules, type Country, type Drug } from '@/data';
 import { cn } from '@/lib/utils';
 import { Button } from './ui/button';
 import { Flag } from './Flag';
@@ -104,6 +104,7 @@ export function ShowPharmacist({ country, drugs }: { country: Country; drugs: Dr
           >
             {drugs.map((drug, i) => {
               const entry = entryFor(drug, country.code);
+              const entryRules = isEntryRules(country);
               const named = hasName(entry);
               const [first, ...more] = named ? entry.brand.split(' / ') : [entry.brand];
               return (
@@ -113,25 +114,37 @@ export function ShowPharmacist({ country, drugs }: { country: Country; drugs: Dr
                   className="flex w-full shrink-0 snap-center overflow-y-auto px-4 py-6 sm:px-6"
                 >
                   <div className="ticket bg-card m-auto w-full max-w-xl rounded-2xl border p-6 shadow-md sm:p-8">
-                    <p className={LABEL}>{named ? 'Do you have' : 'Ask for'}</p>
-                    <p className={cn('font-heading mt-2 text-4xl leading-tight font-extrabold break-words sm:text-5xl', !named && 'text-muted-foreground')}>
-                      {first}
-                    </p>
-                    {more.map((b) => (
-                      <p key={b} className="font-heading mt-2 text-2xl leading-snug font-bold break-words">
-                        <span className="text-muted-foreground mr-2 text-base font-medium">or</span>{b}
-                      </p>
-                    ))}
-
-                    <div className="perforation-h my-6" />
-
-                    {entry.localName && (
+                    {entryRules ? (
                       <>
                         <p className={LABEL}>Generic name</p>
-                        <p className="mt-2 text-3xl leading-snug font-bold sm:text-4xl">{withoutReading(entry.localName)}</p>
+                        <p className="font-heading mt-2 text-4xl leading-tight font-extrabold break-words sm:text-5xl">
+                          {entry.localName ? withoutReading(entry.localName) : drug.generic}
+                        </p>
+                        {entry.localName && <p className="text-muted-foreground mt-1 text-xl">{drug.generic}</p>}
+                      </>
+                    ) : (
+                      <>
+                        <p className={LABEL}>{named ? 'Do you have' : 'Ask for'}</p>
+                        <p className={cn('font-heading mt-2 text-4xl leading-tight font-extrabold break-words sm:text-5xl', !named && 'text-muted-foreground')}>
+                          {first}
+                        </p>
+                        {more.map((b) => (
+                          <p key={b} className="font-heading mt-2 text-2xl leading-snug font-bold break-words">
+                            <span className="text-muted-foreground mr-2 text-base font-medium">or</span>{b}
+                          </p>
+                        ))}
+
+                        <div className="perforation-h my-6" />
+
+                        {entry.localName && (
+                          <>
+                            <p className={LABEL}>Generic name</p>
+                            <p className="mt-2 text-3xl leading-snug font-bold sm:text-4xl">{withoutReading(entry.localName)}</p>
+                          </>
+                        )}
+                        <p className={cn(entry.localName ? 'text-muted-foreground mt-1 text-xl' : 'text-3xl font-bold')}>{drug.generic}</p>
                       </>
                     )}
-                    <p className={cn(entry.localName ? 'text-muted-foreground mt-1 text-xl' : 'text-3xl font-bold')}>{drug.generic}</p>
 
                     <StatusPill status={entry.status} className="mt-6" />
                   </div>

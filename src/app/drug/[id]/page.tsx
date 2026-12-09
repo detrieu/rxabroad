@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { COUNTRIES, DRUGS, SYMPTOMS, getDrug, riskFirst, type Drug } from '@/data';
+import { COUNTRIES, DRUGS, SYMPTOMS, getDrug, hasName, riskFirst, type Drug } from '@/data';
 import { DrugTable, VisaStrip } from '@/components/DrugEntry';
 import { AddMedButton } from '@/components/AddMedButton';
 import { CONTAINER } from '@/components/Masthead';
@@ -22,6 +22,7 @@ function headlineBrands(drug: Drug, max = 4) {
   for (const co of COUNTRIES) {
     const e = drug.countries[co.code];
     if (!e || e.confidence !== 'high' || e.brand.length > 28) continue;
+    if (!hasName(e)) continue;
     if (e.status === 'BANNED' || /^(sold generic|not |ask |generic|prescription|unavailable)/i.test(e.brand)) continue;
     const brand = e.brand.split(' / ')[0].replace(/\s*\(.*\)\s*$/, '');
     seen.add(brand);

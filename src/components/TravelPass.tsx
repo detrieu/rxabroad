@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { PlaneIcon, Trash2Icon } from 'lucide-react';
-import { IN_PROGRESS_NOTE, entryFor, hasName, isInProgress, type Country, type CountryEntry, type Drug } from '@/data';
+import { bannerNote, entryFor, hasName, isInProgress, type Country, type CountryEntry, type Drug } from '@/data';
 import { CAUTION_TEXT, carryRuleFor } from '@/data/carry-rules';
 import { evidenceFor } from '@/lib/evidence';
 import { formatDate } from '@/lib/dates';
@@ -60,7 +60,7 @@ export function TravelPass({ country, leg, legs, drugs, onRemove, layover, trip 
             <div className="no-print border-b px-5 py-3"><ShowPharmacist country={country} drugs={drugs} /></div>
           )}
           {country && isInProgress(country.code) && (
-            <div className="border-b px-5 py-3"><InProgressBanner>{IN_PROGRESS_NOTE}</InProgressBanner></div>
+            <div className="border-b px-5 py-3"><InProgressBanner>{bannerNote(country)}</InProgressBanner></div>
           )}
 
           {!country || drugs.length === 0 ? (
