@@ -15,6 +15,13 @@ export interface Country {
   slug: string;
   /** Kept in the data but left off the site, e.g. while no official registry can be checked. */
   hidden?: boolean;
+  /**
+   * 'full' (default when missing): local brands checked against a registry.
+   * 'entry-rules': the pages answer "Can I bring it?" from sourced rules and statuses only. Entries hold
+   * status, source, note and review fields like any entry, with `brand: "Not known"`. The site shows
+   * "Local brand not checked yet" in its place (see entryForCountry).
+   */
+  kind?: 'full' | 'entry-rules';
 }
 
 /** Travel-essentials group; unset for everything else (shown under "Other"). */

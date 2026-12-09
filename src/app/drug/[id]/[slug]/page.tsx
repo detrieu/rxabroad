@@ -3,12 +3,13 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
-  COUNTRIES, DRUGS, IN_PROGRESS_NOTE, entryFor, getCountryBySlug, getDrug, hasName, isInProgress,
+  COUNTRIES, DRUGS, bannerNote, entryFor, entryForCountry, getCountryBySlug, getDrug, hasName, isInProgress,
 } from '@/data';
 import { STATUS_DESCRIPTION } from '@/data/status';
 import { CAUTION_TEXT, carryRuleFor, hasCarryAnswer } from '@/data/carry-rules';
 import { drugInCountryMeta, ruleCheckedLine } from '@/lib/carry-page';
 import { REVIEWED, TIPS, evidenceFor, whatWasChecked } from '@/lib/evidence';
+import { isIndexable } from '@/lib/indexing';
 import { drugInCountryJsonLd } from '@/lib/json-ld';
 import { cn } from '@/lib/utils';
 import { AddMedButton } from '@/components/AddMedButton';
@@ -36,7 +37,7 @@ async function load(params: PageProps<'/drug/[id]/[slug]'>['params']) {
   const { id, slug } = await params;
   const drug = getDrug(id);
   const country = getCountryBySlug(slug);
-  return drug && country ? { drug, country, entry: entryFor(drug, country.code) } : null;
+  return drug && country ? { drug, country, entry: entryForCountry(drug, country) } : null;
 }
 
 export async function generateMetadata({ params }: PageProps<'/drug/[id]/[slug]'>): Promise<Metadata> {
@@ -48,6 +49,7 @@ export async function generateMetadata({ params }: PageProps<'/drug/[id]/[slug]'
     ...drugInCountryMeta(drug, country, entry, carry),
     alternates: { canonical: `/drug/${drug.id}/${country.slug}` },
     twitter: { card: 'summary_large_image' },
+    ...(isIndexable(drug, country) ? {} : { robots: { index: false, follow: true } }),
   };
 }
 
@@ -105,7 +107,7 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
 
       <div className={`${CONTAINER} grid gap-5 pt-6`}>
         {isInProgress(country.code) && (
-          <div className="bg-card rounded-xl shadow-sm"><InProgressBanner>{IN_PROGRESS_NOTE}</InProgressBanner></div>
+          <div className="bg-card rounded-xl shadow-sm"><InProgressBanner>{bannerNote(country)}</InProgressBanner></div>
         )}
 
         {questionFirst && (

@@ -29,8 +29,23 @@ const FALLBACK_ENTRY: CountryEntry = {
   brand: 'Unavailable', status: 'UNCONFIRMED', confidence: 'low', note: null, source: null,
 };
 
+export const ENTRY_RULES_BRAND = 'Local brand not checked yet';
+export const isEntryRules = (country: Country): boolean => country.kind === 'entry-rules';
+
+/** The entry to show for a country. Entry-rules countries show ENTRY_RULES_BRAND where no brand is known. */
+export function entryForCountry(drug: Drug, country: Country): CountryEntry {
+  const raw = drug.countries[country.code];
+  if (!isEntryRules(country)) return raw ?? FALLBACK_ENTRY;
+  if (!raw) return { ...FALLBACK_ENTRY, brand: ENTRY_RULES_BRAND };
+  if (!hasName(raw)) return { ...raw, brand: ENTRY_RULES_BRAND };
+  return raw;
+}
+
+const BY_CODE = new Map<string, Country>(COUNTRY_LIST.map((c: Country) => [c.code, c]));
+
 export function entryFor(drug: Drug, code: CountryCode): CountryEntry {
-  return drug.countries[code] ?? FALLBACK_ENTRY;
+  const country = BY_CODE.get(code);
+  return country ? entryForCountry(drug, country) : (drug.countries[code] ?? FALLBACK_ENTRY);
 }
 
 // Countries not yet checked against an official registry: none of their entries carry a registry check.
@@ -38,6 +53,10 @@ const IN_PROGRESS = new Set(COUNTRIES.map((c) => c.code).filter((code) => !DRUGS
 export const isInProgress = (code: CountryCode) => IN_PROGRESS.has(code);
 export const IN_PROGRESS_NOTE =
   'These entries have not been checked against the official medicines registry yet. Confirm with a local pharmacist before relying on them.';
+export const ENTRY_RULES_NOTE = (countryName: string) =>
+  `Local brand names for ${countryName} are not checked yet. These pages cover what you can bring in.`;
+export const bannerNote = (country: Country): string =>
+  isEntryRules(country) ? ENTRY_RULES_NOTE(country.name) : IN_PROGRESS_NOTE;
 
 export function statusMeta(status: string) {
   return STATUS[status as keyof typeof STATUS] ?? STATUS.UNCONFIRMED;
@@ -52,8 +71,9 @@ const COUNTRY_CODES = new Set<string>(COUNTRIES.map((c) => c.code));
 /** For checking ids that come from a request or from storage. */
 export const isDrugId = (id: string) => DRUG_IDS.has(id);
 export const isCountryCode = (code: string): code is CountryCode => COUNTRY_CODES.has(code);
-/** False when there is no name to ask for: "Not sold here" or "Not known". */
-export const hasName = (entry: CountryEntry) => !/^Not (sold here|known)$/.test(entry.brand);
+/** False when there is no name to ask for: "Not sold here", "Not known" or the entry-rules placeholder. */
+export const hasName = (entry: CountryEntry) =>
+  !/^Not (sold here|known)$/.test(entry.brand) && entry.brand !== ENTRY_RULES_BRAND;
 
 export const getSymptom = (id: string) => SYMPTOMS.find((s) => s.id === (MERGED_SYMPTOMS[id] ?? id));
 export const drugsFor = (symptom: Symptom) => DRUGS.filter((d) => d.symptoms?.includes(symptom.id));

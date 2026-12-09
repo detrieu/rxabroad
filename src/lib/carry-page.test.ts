@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { entryFor, getCountryBySlug, getDrug, statusMeta } from '@/data';
+import { entryFor, entryForCountry, getCountryBySlug, getDrug, statusMeta, type Country, type Drug } from '@/data';
 import { carryRuleFor } from '@/data/carry-rules';
 import { askName, carryDescription, drugInCountryMeta, firstSentence, ruleCheckedLine, truncateAtWord } from './carry-page';
 import { formatDate } from './dates';
@@ -78,5 +78,31 @@ describe('drugInCountryMeta', () => {
     expect(meta.title).toBe('Can you bring Methylphenidate into Japan?');
     expect(meta.description.startsWith('Controlled here as a psychotropic under Japanese law.')).toBe(true);
     expect(meta.description.length).toBeLessThanOrEqual(160);
+  });
+});
+
+describe('entry-rules entries', () => {
+  const country = { code: 'XX', slug: 'xx', name: 'Testland', kind: 'entry-rules' } as unknown as Country;
+  const drugFor = (status: string) =>
+    ({
+      id: 'd', generic: 'Foo', cls: 'c',
+      countries: { XX: { brand: 'Not known', status, confidence: 'low', note: null, source: null } },
+    }) as unknown as Drug;
+
+  it('has no ask-for name', () => {
+    expect(askName(entryForCountry(drugFor('RX'), country))).toBeNull();
+  });
+  it('has no Ask for in the no-carry meta and no title suffix', () => {
+    const d = drugFor('RX');
+    const e = entryForCountry(d, country);
+    const meta = drugInCountryMeta(d, country, e, carryRuleFor(d, country.code, e));
+    expect(meta.description).not.toContain('Ask for');
+    expect(meta.title).toBe('Foo in Testland');
+  });
+  it('has no Ask for in the carry description', () => {
+    const d = drugFor('CONTROLLED');
+    const e = entryForCountry(d, country);
+    const meta = drugInCountryMeta(d, country, e, carryRuleFor(d, country.code, e));
+    expect(meta.description).not.toContain(' Ask for ');
   });
 });

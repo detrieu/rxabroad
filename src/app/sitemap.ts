@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { COUNTRIES, DRUGS, SYMPTOMS } from '@/data';
+import { indexableDrugCountryPaths } from '@/lib/indexing';
 import { SITE_URL } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -13,9 +14,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/my-meds`, changeFrequency: 'monthly', priority: 0.5 },
     ...DRUGS.map((d) => ({ url: `${SITE_URL}/drug/${d.id}`, changeFrequency: 'monthly' as const, priority: 0.8 })),
     ...COUNTRIES.map((c) => ({ url: `${SITE_URL}/country/${c.slug}`, changeFrequency: 'monthly' as const, priority: 0.8 })),
-    ...DRUGS.flatMap((d) =>
-      COUNTRIES.map((c) => ({ url: `${SITE_URL}/drug/${d.id}/${c.slug}`, changeFrequency: 'monthly' as const, priority: 0.6 })),
-    ),
+    ...indexableDrugCountryPaths(DRUGS, COUNTRIES).map((p) => ({
+      url: `${SITE_URL}${p}`,
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    })),
     ...SYMPTOMS.map((s) => ({ url: `${SITE_URL}/symptom/${s.id}`, changeFrequency: 'monthly' as const, priority: 0.7 })),
   ];
 }
