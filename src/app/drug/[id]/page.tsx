@@ -6,6 +6,8 @@ import { DrugTable, VisaStrip } from '@/components/DrugEntry';
 import { AddMedButton } from '@/components/AddMedButton';
 import { CONTAINER } from '@/components/Masthead';
 import { PageHero } from '@/components/PageHero';
+import { JsonLd } from '@/components/JsonLd';
+import { drugJsonLd } from '@/lib/json-ld';
 import { PrintButton, SourcesToggle } from '@/components/Toolbar';
 
 export const dynamicParams = false;
@@ -50,6 +52,7 @@ export default async function DrugPage({ params }: PageProps<'/drug/[id]'>) {
 
   return (
     <main>
+      <JsonLd data={drugJsonLd(drug)} />
       <PageHero
         eyebrow={<>{drug.cls} · ATC {drug.atc}</>}
         title={drug.generic}

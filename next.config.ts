@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { MERGED_SYMPTOMS } from "./src/data/symptoms";
+import { siteRedirects } from "./src/lib/redirects";
 
 const isDev = process.env.NODE_ENV === 'development';
 
@@ -52,13 +52,12 @@ const nextConfig: NextConfig = {
       },
     ];
   },
-  // Merged symptom pages keep their old addresses working.
   redirects() {
-    return Object.entries(MERGED_SYMPTOMS).map(([from, to]) => ({
-      source: `/symptom/${from}`,
-      destination: `/symptom/${to}`,
-      permanent: true,
-    }));
+    return siteRedirects();
+  },
+  // The share image reads these two files with fs at runtime.
+  outputFileTracingIncludes: {
+    '/drug/**': ['./src/data/drugs.json', './src/assets/fonts/Geist-Regular.ttf'],
   },
 };
 

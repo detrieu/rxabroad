@@ -22,7 +22,7 @@ const PAGE = 'https://eris.efda.gov.et/public/products';
 const DIR = path.join(ROOT, 'node_modules/.cache/rxabroad-verify/et');
 const TABLE = path.join(DIR, 'table.json');
 const CHECK_EVERY_MS = 24 * 60 * 60 * 1000;
-const UA = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.vercel.app)' };
+const UA = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.com)' };
 
 export const registry = { code: 'ET', name: 'EFDA register of approved medicines (Ethiopia)' };
 export const cannotDetect = ['MIXED', 'CONTROLLED'];

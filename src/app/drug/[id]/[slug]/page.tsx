@@ -4,12 +4,12 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
   COUNTRIES, DRUGS, IN_PROGRESS_NOTE, entryFor, getCountryBySlug, getDrug, hasName, isInProgress, statusMeta,
-  type Country, type CountryEntry, type Drug,
+  type CountryEntry,
 } from '@/data';
 import { STATUS_DESCRIPTION } from '@/data/status';
 import { CAUTION_TEXT, carryRuleFor } from '@/data/carry-rules';
 import { REVIEWED, TIPS, evidenceFor, whatWasChecked } from '@/lib/evidence';
-import { SITE_NAME, SITE_URL } from '@/lib/site';
+import { drugInCountryJsonLd } from '@/lib/json-ld';
 import { cn } from '@/lib/utils';
 import { AddMedButton } from '@/components/AddMedButton';
 import { BRINGING_ANCHOR, hasBringingGuide } from '@/components/BringingGuide';
@@ -17,6 +17,7 @@ import { CautionBox } from '@/components/CautionBox';
 import { EntryBadges } from '@/components/ConfBadge';
 import { LocalName, SourceLink } from '@/components/DrugEntry';
 import { Flag } from '@/components/Flag';
+import { JsonLd } from '@/components/JsonLd';
 import { InProgressBanner } from '@/components/InProgressBanner';
 import { CONTAINER } from '@/components/Masthead';
 import { PageHero } from '@/components/PageHero';
@@ -61,32 +62,7 @@ export async function generateMetadata({ params }: PageProps<'/drug/[id]/[slug]'
       `${ask}. Status: ${statusMeta(entry.status).label}.` +
       (entry.verified ? ` Checked against ${entry.verified.registry} on ${formatDate(entry.verified.checked)}.` : ''),
     alternates: { canonical: `/drug/${drug.id}/${country.slug}` },
-  };
-}
-
-function jsonLd(drug: Drug, country: Country, entry: CountryEntry) {
-  const url = `${SITE_URL}/drug/${drug.id}/${country.slug}`;
-  return {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'MedicalWebPage',
-        name: `${drug.generic} in ${country.name}`,
-        url,
-        inLanguage: 'en',
-        about: { '@type': 'Drug', name: drug.generic, nonProprietaryName: drug.generic },
-        ...(entry.verified ? { lastReviewed: entry.verified.checked } : entry.reviewed ? { lastReviewed: entry.reviewed } : {}),
-        isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: SITE_URL },
-      },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'All medicines', item: SITE_URL },
-          { '@type': 'ListItem', position: 2, name: country.name, item: `${SITE_URL}/country/${country.slug}` },
-          { '@type': 'ListItem', position: 3, name: drug.generic, item: url },
-        ],
-      },
-    ],
+    twitter: { card: 'summary_large_image' },
   };
 }
 
@@ -114,11 +90,7 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
 
   return (
     <main>
-      <script
-        type="application/ld+json"
-        // JSON in a script tag: escape "<" so no value can close the tag.
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(drug, country, entry)).replace(/</g, '\\u003c') }}
-      />
+      <JsonLd data={drugInCountryJsonLd(drug, country, entry)} />
       <PageHero
         eyebrow={
           <>
