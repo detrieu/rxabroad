@@ -27,10 +27,10 @@ export function tripCheck(rule: Rule | undefined, kind: CarryKind, trip: Trip): 
   return out;
 }
 
-export type CarryRowLine = { kind: 'notChecked' | 'applyBy' | 'overMax'; text: string };
+export type CarryRowLine = { kind: 'applyBy' | 'overMax'; text: string };
 
+/** Extra lines under a card row. A row with no carry rule gets none, until the country allowances are ruled. */
 export function carryRowLines(result: CarryRuleResult, trip: Trip): CarryRowLine[] {
-  if (result.kind === 'none' && !result.caution) return [{ kind: 'notChecked', text: 'Carry rule not checked yet.' }];
   const check = tripCheck(result.rule, result.kind, trip);
   const lines: CarryRowLine[] = [];
   if (check.applyBy) lines.push({ kind: 'applyBy', text: `Apply by ${formatDate(check.applyBy)}` });

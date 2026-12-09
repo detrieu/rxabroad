@@ -169,10 +169,7 @@ function CarryRow({ drug, country, onRemove, trip }: { drug: Drug; country: Coun
         <CautionBox caution="DEFAULT" className="mt-2 py-2 text-[0.8rem] leading-snug">{rule.text}</CautionBox>
       )}
       {carryRowLines({ rule, caution, kind }, trip).map((line) => (
-        <p
-          key={line.kind}
-          className={line.kind === 'notChecked' ? 'text-muted-foreground mt-2 text-xs' : 'mt-2 text-[0.8rem] font-semibold leading-snug'}
-        >
+        <p key={line.kind} className="mt-2 text-[0.8rem] font-semibold leading-snug">
           {line.text}
         </p>
       ))}

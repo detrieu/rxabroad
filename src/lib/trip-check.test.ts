@@ -43,8 +43,8 @@ describe('tripCheck', () => {
 });
 
 describe('carryRowLines', () => {
-  it('says the rule is not checked when there is none', () => {
-    expect(carryRowLines({ kind: 'none' }, trip(null, null))).toEqual([{ kind: 'notChecked', text: 'Carry rule not checked yet.' }]);
+  it('adds nothing when there is no carry rule', () => {
+    expect(carryRowLines({ kind: 'none' }, trip('2027-03-15', 31))).toEqual([]);
   });
   it('adds the apply-by line', () => {
     const lines = carryRowLines({ rule: RULE, kind: 'default' }, trip('2027-03-15', null));
