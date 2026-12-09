@@ -5,11 +5,11 @@ import { CONTACT_EMAIL, SITE_NAME } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Privacy policy',
-  description: `What ${SITE_NAME} collects, why, and how to see or delete it. No ads, no tracking, and nothing is sold.`,
+  description: `What ${SITE_NAME} collects, why, and how to see or delete it. No ads, no tracking cookies, and nothing is sold.`,
   alternates: { canonical: '/privacy' },
 };
 
-const UPDATED = '2026-11-29';
+const UPDATED = '2026-12-08';
 
 const LINK = 'text-primary underline underline-offset-4';
 const Email = () => <a href={`mailto:${CONTACT_EMAIL}`} className={LINK}>{CONTACT_EMAIL}</a>;
@@ -19,7 +19,7 @@ export default function PrivacyPage() {
     <LegalPage
       title="Privacy policy"
       updated={UPDATED}
-      intro={<>You can use {SITE_NAME} without an account. There are no ads or tracking, and we don&apos;t sell or share your data.</>}
+      intro={<>You can use {SITE_NAME} without an account. We count page views in aggregate, without cookies. There are no ads or tracking cookies, and we don&apos;t sell or share your data.</>}
     >
       <LegalSection id="who" title="Who we are">
         <p>
@@ -63,6 +63,12 @@ export default function PrivacyPage() {
             next. This isn&apos;t linked to anyone.
           </li>
           <li>
+            <strong>Page views.</strong> Counts of which pages are visited, in aggregate, with no cookies, user ID, IP
+            address or search terms. Used to see which pages help travelers and to improve the site. Page views aren&apos;t
+            counted when your browser sends Do Not Track or Global Privacy Control. Basis: our legitimate interest in
+            improving the site (art. 6(1)(f)).
+          </li>
+          <li>
             <strong>US medicine names.</strong> When you look up a US brand name, our server sends only that name to
             RxNorm at the U.S. National Library of Medicine. We don&apos;t keep these lookups, but the name is part of
             the page address, so our host&apos;s short-lived server logs record it with your IP address.
@@ -81,8 +87,10 @@ export default function PrivacyPage() {
       <LegalSection id="cookies" title="Cookies and browser storage">
         <p>
           We use only what&apos;s strictly needed for features you ask for: Clerk&apos;s sign-in cookies, and browser
-          storage for your My Meds card and its offline copy. There are no analytics, advertising or tracking cookies, so
-          there&apos;s nothing to opt in or out of.
+          storage for your My Meds card and its offline copy. We count page views in aggregate with Vercel Web Analytics.
+          It sets no cookies and stores no user ID or IP address, and we drop search terms and other query text from the
+          page address before anything is recorded. There are no advertising or tracking cookies, and we don&apos;t sell
+          or share data, so there&apos;s nothing to opt in or out of.
         </p>
       </LegalSection>
 
@@ -91,7 +99,7 @@ export default function PrivacyPage() {
         <ul className={LIST}>
           <li><strong>Clerk</strong>: accounts and sign-in</li>
           <li><strong>Neon</strong>: our database, hosted in the United States</li>
-          <li><strong>Vercel</strong>: hosting and server logs</li>
+          <li><strong>Vercel</strong>: hosting, server logs and aggregate page-view counts (Vercel Web Analytics)</li>
           <li><strong>ImprovMX</strong>: forwards email sent to hello@rxabroad.com</li>
           <li><strong>Google</strong>: Gmail, where we read and answer that email, and sign-in if you choose Google</li>
         </ul>

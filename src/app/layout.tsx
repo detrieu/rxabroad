@@ -4,6 +4,7 @@ import { shadcn } from '@clerk/ui/themes';
 import { Bricolage_Grotesque, Geist, IBM_Plex_Mono } from 'next/font/google';
 import { Masthead } from '@/components/Masthead';
 import { Footer } from '@/components/Footer';
+import { SiteAnalytics } from '@/components/SiteAnalytics';
 import { Toaster } from 'sonner';
 import { headInitScript } from '@/lib/theme';
 import { SITE_NAME, SITE_TAGLINE, SITE_URL } from '@/lib/site';
@@ -47,6 +48,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
           <Footer />
           <Toaster position="top-center" richColors closeButton />
         </ClerkProvider>
+        <SiteAnalytics />
       </body>
     </html>
   );
