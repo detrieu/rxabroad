@@ -214,7 +214,7 @@ function TravelPass({ country, leg, legs, drugs, onRemove }: TravelPassProps) {
             <ol>
               {drugs.map((drug) => {
                 const entry = entryFor(drug, country.code);
-                const { rule, caution } = carryRuleFor(drug, country.code, entry);
+                const { rule, caution, kind } = carryRuleFor(drug, country.code, entry);
                 return (
                   <li key={drug.id} className="travel-card__row border-t px-5 py-4 first:border-t-0">
                     <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
@@ -253,6 +253,9 @@ function TravelPass({ country, leg, legs, drugs, onRemove }: TravelPassProps) {
                             </>
                           )}
                       </CautionBox>
+                    )}
+                    {!caution && kind === 'default' && rule && (
+                      <CautionBox caution="DEFAULT" className="mt-2 py-2 text-[0.8rem] leading-snug">{rule.text}</CautionBox>
                     )}
                     <EvidenceLine entry={entry} />
                     <Button

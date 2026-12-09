@@ -83,7 +83,7 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
   if (!page) notFound();
   const { drug, country, entry } = page;
   const meaning = STATUS_DESCRIPTION.find((s) => s.status === entry.status)?.text;
-  const { rule, caution } = carryRuleFor(drug, country.code, entry);
+  const { rule, caution, kind } = carryRuleFor(drug, country.code, entry);
   const evidence = evidenceFor(entry);
   const tip = TIPS[entry.confidence];
   const others = COUNTRIES.filter((c) => c.code !== country.code);
@@ -162,6 +162,11 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
               </Link>
             )}
           </section>
+        )}
+        {!caution && kind === 'default' && rule && (
+          <div className={SECTION}>
+            <CautionBox caution="DEFAULT" className="py-2.5 text-[0.88rem] leading-snug">{rule.text}</CautionBox>
+          </div>
         )}
 
         <section aria-labelledby="checked-heading" className={SECTION}>
