@@ -13,7 +13,7 @@
 //   anything else    refused
 //
 // Writes these fields of drugs[<drugId>].countries[<CC>]: brand, status, source (source_url),
-// note (the sheet's, else the current one), confidence (medium), reviewed, and localName when the sheet has one.
+// note (the sheet's, else the current one), confidence (medium, or high if it was high), reviewed, and localName when the sheet has one.
 // It never touches `verified`, `pharmacistNote`, other keys, other countries or drug-level fields.
 //
 // A row is refused (and the rest still run) when: the decision is not approve, edit or reject; the drug id is

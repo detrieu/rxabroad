@@ -176,6 +176,12 @@ describe('applyProposals', () => {
     const { drugs } = apply([sheetRow('alpha', { status: 'otc', note: 'new note' })]);
     expect(drugs[0].countries.ES).toMatchObject({ status: 'OTC', note: 'new note' });
   });
+  it('keeps high confidence and raises anything lower to medium', () => {
+    const drugs = base();
+    drugs[0].countries.ES.confidence = 'high';
+    expect(apply([sheetRow('alpha')], drugs).drugs[0].countries.ES.confidence).toBe('high');
+    expect(apply([sheetRow('beta')]).drugs.find((d) => d.id === 'beta').countries.ES.confidence).toBe('medium');
+  });
   it('keeps the current note when the sheet has none', () => {
     expect(apply([sheetRow('alpha')]).drugs[0].countries.ES.note).toBe('keep me');
   });

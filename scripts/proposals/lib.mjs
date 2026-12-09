@@ -169,8 +169,10 @@ export function applyProposals({ rows, drugs, code }) {
     if (!DATE_RE.test(r.reviewed)) return refuse('reviewed must be YYYY-MM-DD');
 
     const note = r.note || entry?.note || null;
+    // Approval raises confidence to medium but never lowers a high entry.
+    const confidence = entry?.confidence === 'high' ? 'high' : 'medium';
     const values = {
-      brand: r.brand, status, confidence: 'medium', note, source: r.source_url || null,
+      brand: r.brand, status, confidence, note, source: r.source_url || null,
       ...(r.local_name ? { localName: r.local_name } : {}),
       reviewed: r.reviewed,
     };
