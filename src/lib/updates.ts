@@ -14,3 +14,9 @@ export function normaliseEmail(input: unknown): string | null {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return null;
   return email;
 }
+
+// Kept under the Resend plan's daily sending limit (Dez confirms that limit).
+export const EMAIL_DAILY_CAP = 90;
+// Unconfirmed addresses are deleted after this many days (the confirmation email says 30).
+export const UNCONFIRMED_RETENTION_DAYS = 30;
+export type TokenFormState = 'idle' | 'done' | 'bad';

@@ -34,7 +34,7 @@ export function UpdatesSignup() {
   if (state === 'sent') {
     return (
       <div aria-live="polite" className="mt-3">
-        <p>Thanks. You&apos;re on the list.</p>
+        <p>Thanks. Check your email to confirm.</p>
       </div>
     );
   }

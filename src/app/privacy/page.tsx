@@ -64,8 +64,7 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong>Updates list</strong> (optional). Your email address and the day you joined (not the time). We store
-            it apart from any search. We use it only to email you about new medicines and countries. Basis: your consent (art. 6(1)(a)). You can leave at any time by emailing us, and from a link
-            in every email once we start sending them.
+            it apart from any search. We use it only to email you about new medicines and countries. Basis: your consent (art. 6(1)(a)). You can leave at any time from the link in every email, or by emailing us. We send a confirmation email first, and delete addresses that aren&apos;t confirmed within 30 days. Our emails carry no tracking pixels or link tracking.
           </li>
           <li>
             <strong>Page views.</strong> Counts of which pages are visited, in aggregate, with no cookies, IP address or
@@ -105,6 +104,7 @@ export default function PrivacyPage() {
           <li><strong>Clerk</strong>: accounts and sign-in</li>
           <li><strong>Neon</strong>: our database, hosted in the United States</li>
           <li><strong>Vercel</strong>: hosting, server logs and aggregate page-view counts (Vercel Web Analytics)</li>
+          <li><strong>Resend</strong>: sends our emails, hosted in the United States</li>
           <li><strong>ImprovMX</strong>: forwards email sent to hello@rxabroad.com</li>
           <li><strong>Google</strong>: Gmail, where we read and answer that email, and sign-in if you choose Google</li>
         </ul>
@@ -125,7 +125,7 @@ export default function PrivacyPage() {
       <LegalSection id="retention" title="How long we keep it">
         <ul className={LIST}>
           <li>Your account and saved trips: until you delete them, withdraw consent, or delete your account.</li>
-          <li>Updates list: until you leave it.</li>
+          <li>Updates list: until you leave it, or 30 days if you don&apos;t confirm.</li>
           <li>Deleting your account from Manage account deletes your account and all your saved trips.</li>
           <li>Backups: our database keeps 6 hours of restore history, so deleted data is gone for good within 6 hours.</li>
           <li>Server logs: a short time, under our host&apos;s retention limits.</li>
