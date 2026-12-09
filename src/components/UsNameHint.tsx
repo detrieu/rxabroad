@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { normaliseQuery as normalise } from '@/lib/notCovered';
 import { ArrowRightIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import type { UsNameMatch } from '@/lib/rxnorm';
@@ -8,16 +9,22 @@ import type { UsNameMatch } from '@/lib/rxnorm';
 /** Searches already counted in this visit. */
 const logged = new Set<string>();
 
-/** The form the API route normalises to, so the same medicine always hits the same cached answer. */
-const normalise = (q: string) => q.trim().replace(/\s+/g, ' ').toLowerCase();
-
 /**
  * Shown when a search matches nothing in the formulary. Asks RxNorm what the name is in the US
  * ("Zestoretic" → lisinopril + hydrochlorothiazide) and points to the ingredients we do cover.
  * Renders nothing while loading, when RxNorm has no answer, or if the lookup fails. Also counts the miss
  * (anonymously, see /api/search-miss) so the medicines people look for get added next.
  */
-export function UsNameHint({ query, onSearch }: { query: string; onSearch: (generic: string) => void }) {
+export function UsNameHint({
+  query,
+  onSearch,
+  onMatch,
+}: {
+  query: string;
+  onSearch: (generic: string) => void;
+  /** Called with true when RxNorm mapped this query to medicines Rx Abroad covers, false otherwise. */
+  onMatch?: (found: boolean) => void;
+}) {
   const q = normalise(query);
   const [result, setResult] = useState<{ q: string; match: UsNameMatch | null } | null>(null);
 
@@ -54,6 +61,11 @@ export function UsNameHint({ query, onSearch }: { query: string; onSearch: (gene
   }, [q]);
 
   const match = result?.q === q ? result.match : null;
+  const found = !!match && match.ingredients.some((i) => i.drugId && i.generic);
+  useEffect(() => {
+    onMatch?.(found);
+  }, [found, q, onMatch]);
+
   if (!match) return null;
 
   const covered = match.ingredients.filter((i) => i.drugId && i.generic);

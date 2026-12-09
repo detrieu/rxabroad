@@ -12,7 +12,9 @@ import { Input } from '@/components/ui/input';
 import { cn } from '@/lib/utils';
 import { Flag } from './Flag';
 import { TripDatesFields } from './TripDatesFields';
+import { NotCoveredYet } from './NotCoveredYet';
 import { UsNameHint } from './UsNameHint';
+import { normaliseQuery, showNotCovered } from '@/lib/notCovered';
 
 const LABEL = 'text-muted-foreground mb-1.5 block font-mono text-[0.65rem] tracking-[0.2em] uppercase';
 
@@ -23,6 +25,7 @@ export function TripChecker({ className }: { className?: string }) {
   const [dests, setDests] = useMyDestinations();
   const [layovers, setLayovers] = useLayovers();
   const [query, setQuery] = useState('');
+  const [coveredFor, setCoveredFor] = useState<string | null>(null);
 
   const q = query.trim();
   const hits = q ? DRUGS.filter((d) => drugMatches(d, q).matches) : [];
@@ -71,7 +74,8 @@ export function TripChecker({ className }: { className?: string }) {
         {q && hits.length === 0 && (
           <>
             <p className="text-muted-foreground p-3 text-sm italic">No medicines match “{q}”.</p>
-            <UsNameHint query={q} onSearch={setQuery} />
+            <UsNameHint query={q} onMatch={(f) => setCoveredFor(f ? normaliseQuery(q) : null)} onSearch={setQuery} />
+            {showNotCovered(q, coveredFor) && <NotCoveredYet query={q} className="mt-3 px-3" />}
           </>
         )}
         {addedDrugs.length > 0 && (

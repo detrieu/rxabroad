@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/privacy' },
 };
 
-const UPDATED = '2026-12-08';
+const UPDATED = '2026-12-09';
 
 const LINK = 'text-primary underline underline-offset-4';
 const Email = () => <a href={`mailto:${CONTACT_EMAIL}`} className={LINK}>{CONTACT_EMAIL}</a>;
@@ -63,6 +63,11 @@ export default function PrivacyPage() {
             next. This isn&apos;t linked to anyone.
           </li>
           <li>
+            <strong>Updates list</strong> (optional). Your email address and the day you joined (not the time). We store
+            it apart from any search. We use it only to email you about new medicines and countries. Basis: your consent (art. 6(1)(a)). You can leave at any time by emailing us, and from a link
+            in every email once we start sending them.
+          </li>
+          <li>
             <strong>Page views.</strong> Counts of which pages are visited, in aggregate, with no cookies, IP address or
             search terms. Visitors are told apart only by a code that resets every day. Used to see which pages help travelers and to improve the site. Page views aren&apos;t
             counted when your browser sends Do Not Track or Global Privacy Control. Basis: our legitimate interest in
@@ -79,7 +84,7 @@ export default function PrivacyPage() {
           </li>
         </ul>
         <p>
-          Giving us data is never required to use the site. An email address is needed only if you want an account. We
+          Giving us data is never required to use the site. An email address is needed only if you want an account or the updates list. We
           don&apos;t use your data for advertising, profiling or automated decisions.
         </p>
       </LegalSection>
@@ -120,6 +125,7 @@ export default function PrivacyPage() {
       <LegalSection id="retention" title="How long we keep it">
         <ul className={LIST}>
           <li>Your account and saved trips: until you delete them, withdraw consent, or delete your account.</li>
+          <li>Updates list: until you leave it.</li>
           <li>Deleting your account from Manage account deletes your account and all your saved trips.</li>
           <li>Backups: our database keeps 6 hours of restore history, so deleted data is gone for good within 6 hours.</li>
           <li>Server logs: a short time, under our host&apos;s retention limits.</li>
@@ -153,7 +159,7 @@ export default function PrivacyPage() {
           past 12 months:
         </p>
         <ul className={LIST}>
-          <li><strong>Identifiers</strong>, like your email address: from you or Google, to run your account.</li>
+          <li><strong>Identifiers</strong>, like your email address: from you or Google, to run your account and the updates list.</li>
           <li>
             <strong>Sensitive personal information</strong>, namely the medicines in your saved trips: from you, only to
             show your trips back to you. We don&apos;t use it to infer anything about you.
