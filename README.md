@@ -1,6 +1,6 @@
 # Rx Abroad
 
-**Know what to ask for, wherever you land.** — live at https://rxabroad.vercel.app
+**Know what to ask for, wherever you land.** — live at https://rxabroad.com
 
 Every drug has one international name (its INN) and a different local brand name almost everywhere you go.
 Rx Abroad covers 82 common medicines across 20 destinations (India is hidden for now). Search a brand, a generic name, or a

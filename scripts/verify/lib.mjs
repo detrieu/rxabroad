@@ -41,7 +41,7 @@ export function createClient({ perSecond = 5, useCache = true } = {}) {
       next = Math.max(Date.now(), next) + gap;
       if (wait > 0) await sleep(wait);
       try {
-        const headers = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.vercel.app)', ...(body ? { 'Content-Type': contentType } : {}) };
+        const headers = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.com)', ...(body ? { 'Content-Type': contentType } : {}) };
         const res = await fetch(url, body ? { method: 'POST', headers, body } : { headers });
         if (res.status === 404) return null;
         if (!res.ok) throw new Error(`HTTP ${res.status}`);

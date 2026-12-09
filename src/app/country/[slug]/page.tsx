@@ -14,6 +14,8 @@ import { BringingGuide } from '@/components/BringingGuide';
 import { Flag } from '@/components/Flag';
 import { CONTAINER } from '@/components/Masthead';
 import { PageHero } from '@/components/PageHero';
+import { JsonLd } from '@/components/JsonLd';
+import { countryJsonLd } from '@/lib/json-ld';
 import { PrintButton, SourcesToggle } from '@/components/Toolbar';
 
 export const dynamicParams = false;
@@ -61,6 +63,7 @@ export default async function CountryPage({ params }: PageProps<'/country/[slug]
 
   return (
     <main>
+      <JsonLd data={countryJsonLd(country)} />
       <PageHero
         eyebrow={<>Destination · {country.code}</>}
         title={

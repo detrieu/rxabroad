@@ -20,7 +20,7 @@ import { ROOT, aggregateStatus, brandMatches, hasIngredient, leadingNames, loadD
 const FORM = 'https://extranet.infarmed.pt/INFOMED-fo/pesquisa-avancada.xhtml';
 const DIR = path.join(ROOT, 'node_modules/.cache/rxabroad-verify/pt');
 const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
-const UA = 'rxabroad-verify (+https://rxabroad.vercel.app)';
+const UA = 'rxabroad-verify (+https://rxabroad.com)';
 const SESSIONS = 2;
 const GAP_MS = 1000; // between two requests of one session
 const PAGE_SIZE = 100; // the most the result list shows per page

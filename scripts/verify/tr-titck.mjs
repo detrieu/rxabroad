@@ -17,7 +17,7 @@ const ON_SALE = 'https://www.titck.gov.tr/dinamikmodul/43';
 const DIR = path.join(ROOT, 'node_modules/.cache/rxabroad-verify/tr');
 const TABLE = path.join(DIR, 'table.json');
 const CHECK_EVERY_MS = 24 * 60 * 60 * 1000;
-const UA = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.vercel.app)' };
+const UA = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.com)' };
 
 export const registry = { code: 'TR', name: 'TİTCK licensed medicines lists (Türkiye)' };
 export const cannotDetect = ['OTC', 'PHARMACY', 'MIXED', 'RX'];

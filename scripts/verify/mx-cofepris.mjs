@@ -17,7 +17,7 @@ const FILE = `${PAGE}public/completo/Visor_Registros_Medicamentos.xlsx`;
 const DIR = path.join(ROOT, 'node_modules/.cache/rxabroad-verify/mx');
 const TABLE = path.join(DIR, 'table.json');
 const CHECK_EVERY_MS = 24 * 60 * 60 * 1000;
-const UA = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.vercel.app)' };
+const UA = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.com)' };
 
 export const registry = { code: 'MX', name: 'COFEPRIS medicine register (Mexico)' };
 export const cannotDetect = [];

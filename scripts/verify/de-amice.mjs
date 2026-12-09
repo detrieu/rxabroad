@@ -17,7 +17,7 @@ import { ROOT, aggregateStatus, brandMatches, leadingNames, loadDrugs } from './
 const BASE = 'https://portal.bfarm.de/amguifree';
 const DIR = path.join(ROOT, 'node_modules/.cache/rxabroad-verify/de');
 const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
-const UA = 'rxabroad-verify (+https://rxabroad.vercel.app)';
+const UA = 'rxabroad-verify (+https://rxabroad.com)';
 const SESSIONS = 4;
 const PAGE_SIZE = 100; // the most the site will list per page
 const TIMEOUT_MS = 120_000;

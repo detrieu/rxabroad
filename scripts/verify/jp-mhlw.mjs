@@ -16,7 +16,7 @@ const INDEX = 'https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000078916.html'
 const DIR = path.join(ROOT, 'node_modules/.cache/rxabroad-verify/jp');
 const TABLE = path.join(DIR, 'table.json');
 const CHECK_EVERY_MS = 24 * 60 * 60 * 1000;
-const UA = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.vercel.app)' };
+const UA = { 'User-Agent': 'rxabroad-verify (+https://rxabroad.com)' };
 
 export const registry = { code: 'JP', name: 'MHLW drug price list (Japan, prescription medicines)' };
 // The list holds prescription products only, so it can agree with an RX claim and nothing else.
