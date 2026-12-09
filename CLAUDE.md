@@ -24,6 +24,7 @@ Rx Abroad is read by travelers and reviewed by a pharmacist. These rules apply t
 
 - Never commit `.env*` files, secrets or personal email addresses.
 - Don't run `npm run db:*`, `verify:write` or `feedback`, and don't call registry sites. They touch the database or outside services.
+- Don't run `scripts/apply-proposals.mjs` with `--write` against `src/data/drugs.json`. It writes the pharmacist's rulings, and only the maintainer runs it.
 - Never push to or merge into `main`, and never force-push.
 
 ## Checks
