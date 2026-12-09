@@ -1,0 +1,31 @@
+{
+  "resultados": [
+    {
+      "nregistro": "61459",
+      "nombre": "NEOSAYOMOL 20 mg/ g CREMA",
+      "labtitular": "Laboratorios Cinfa S.A.",
+      "cpresc": "Sin Receta",
+      "vtm": {
+        "nombre": "difenhidramina"
+      }
+    },
+    {
+      "nregistro": "38322",
+      "nombre": "SOÑODOR DIFENHIDRAMINA 50 mg COMPRIMIDOS",
+      "labtitular": "Laboratorios Urgo S.L.",
+      "cpresc": "Sin Receta",
+      "vtm": {
+        "nombre": "difenhidramina"
+      }
+    },
+    {
+      "nregistro": "69543",
+      "nombre": "BISOLVON ANTITUSIVO COMPOSITUM 3 mg/ml + 1,5 mg/ml SOLUCION ORAL",
+      "labtitular": "Opella Healthcare Spain S.L.",
+      "cpresc": "Sin Receta",
+      "vtm": {
+        "nombre": "dextrometorfano + difenhidramina"
+      }
+    }
+  ]
+}

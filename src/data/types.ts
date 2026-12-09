@@ -86,6 +86,8 @@ export interface Drug {
   /** RxNorm ingredient id; lets the live US-name lookup map RxNorm ingredients to this drug. */
   rxcui?: string;
   kit?: KitGroup;
+  /** Kept in drugs.json but left off the site, e.g. a new medicine whose countries are still being ruled. */
+  hidden?: boolean;
   symptoms?: SymptomId[];
   countries: Partial<Record<CountryCode, CountryEntry>>;
 }

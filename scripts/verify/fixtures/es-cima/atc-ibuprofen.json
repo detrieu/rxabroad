@@ -1,0 +1,94 @@
+{
+  "resultados": [
+    {
+      "nregistro": "74559",
+      "nombre": "DIFENADOL RAPID 400 mg GRANULADO PARA SOLUCION ORAL",
+      "labtitular": "Laboratorios Normon S.A.",
+      "cpresc": "Sin Receta",
+      "vtm": {
+        "nombre": "ibuprofeno"
+      }
+    },
+    {
+      "nregistro": "64584",
+      "nombre": "DOLORAC 600 mg POLVO PARA SUSPENSION ORAL",
+      "labtitular": "Laboratorio De Aplicaciones Farmacodinamicas S.A.",
+      "cpresc": "Medicamento Sujeto A Prescripción Médica",
+      "vtm": {
+        "nombre": "ibuprofeno"
+      }
+    },
+    {
+      "nregistro": "85161",
+      "nombre": "IBUPROFENO B. BRAUN PEDIATRICO 200 MG SOLUCION PARA PERFUSION",
+      "labtitular": "B. Braun Melsungen Ag",
+      "cpresc": "Uso Hospitalario",
+      "vtm": {
+        "nombre": "ibuprofeno"
+      }
+    },
+    {
+      "nregistro": "88314",
+      "nombre": "DIFENADOL 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+      "labtitular": "Laboratorios Normon S.A.",
+      "cpresc": "Sin Receta",
+      "vtm": {
+        "nombre": "ibuprofeno"
+      }
+    },
+    {
+      "nregistro": "65843",
+      "nombre": "ESPIDIDOL 400 mg COMPRIMIDOS RECUBIERTOS",
+      "labtitular": "Zambon S.A.U.",
+      "cpresc": "Sin Receta",
+      "vtm": {
+        "nombre": "ibuprofeno"
+      }
+    },
+    {
+      "nregistro": "68344",
+      "nombre": "ESPIDIDOL 400 mg GRANULADO PARA SOLUCION ORAL SABOR MENTA",
+      "labtitular": "Zambon S.A.U.",
+      "cpresc": "Sin Receta",
+      "vtm": {
+        "nombre": "ibuprofeno"
+      }
+    },
+    {
+      "nregistro": "60514",
+      "nombre": "ESPIDIFEN 400 mg GRANULADO PARA SOLUCION ORAL SABOR MENTA",
+      "labtitular": "Zambon S.A.U.",
+      "cpresc": "Medicamento Sujeto A Prescripción Médica",
+      "vtm": {
+        "nombre": "ibuprofeno"
+      }
+    },
+    {
+      "nregistro": "68222",
+      "nombre": "ESPIDIFEN 600 mg GRANULADO PARA SOLUCION ORAL SABOR ALBARICOQUE",
+      "labtitular": "Zambon S.A.U.",
+      "cpresc": "Medicamento Sujeto A Prescripción Médica",
+      "vtm": {
+        "nombre": "ibuprofeno"
+      }
+    },
+    {
+      "nregistro": "80719",
+      "nombre": "ESPIDIFEN 600 MG GRANULADO PARA SOLUCION ORAL SABOR COLA-LIMON",
+      "labtitular": "Zambon S.A.U.",
+      "cpresc": "Medicamento Sujeto A Prescripción Médica",
+      "vtm": {
+        "nombre": "ibuprofeno"
+      }
+    },
+    {
+      "nregistro": "73840",
+      "nombre": "ESPIDIFEN 600 mg GRANULADO PARA SOLUCION ORAL SABOR MENTA EFG",
+      "labtitular": "Zambon S.A.U.",
+      "cpresc": "Medicamento Sujeto A Prescripción Médica",
+      "vtm": {
+        "nombre": "ibuprofeno"
+      }
+    }
+  ]
+}

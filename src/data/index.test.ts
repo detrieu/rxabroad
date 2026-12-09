@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Country, CountryEntry, Drug } from '@/data';
-import { riskFirst } from './index';
+import { DRUGS, getDrug, riskFirst, visibleDrugs } from './index';
 
 const co = (code: string) => ({ code, slug: code.toLowerCase(), name: code }) as unknown as Country;
 const entry = (status: string): CountryEntry =>
@@ -38,4 +38,26 @@ describe('riskFirst', () => {
     const drug = drugWith({ A: 'OTC', B: 'MIXED', C: 'PHARMACY' });
     expect(codes(riskFirst(drug, ['C', 'A', 'B'].map(co)))).toEqual(['C', 'A', 'B']);
   });
+});
+
+describe('visibleDrugs', () => {
+  const list = [
+    { id: 'a', countries: { ES: entry('OTC'), XX: entry('RX') } },
+    { id: 'b', hidden: true, countries: { ES: entry('OTC') } },
+  ] as unknown as Drug[];
+
+  it('drops hidden drugs and strips hidden countries', () => {
+    const out = visibleDrugs(list, new Set(['XX']));
+    expect(out.map((d) => d.id)).toEqual(['a']);
+    expect(Object.keys(out[0].countries)).toEqual(['ES']);
+  });
+  it('leaves the input alone', () => {
+    visibleDrugs(list, new Set(['XX']));
+    expect(Object.keys(list[0].countries)).toEqual(['ES', 'XX']);
+  });
+});
+
+describe('DRUGS', () => {
+  it('has no hidden drug', () => expect(DRUGS.every((d) => !d.hidden)).toBe(true));
+  it('still resolves a real id', () => expect(getDrug('ibuprofen')?.id).toBe('ibuprofen'));
 });

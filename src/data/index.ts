@@ -10,11 +10,19 @@ export { KIT_GROUPS } from './kit';
 
 export const COUNTRIES = SHOWN_COUNTRIES;
 const HIDDEN = new Set<string>(COUNTRY_LIST.filter((c: Country) => c.hidden).map((c) => c.code));
-// Hidden countries' entries stay in drugs.json but never reach a page.
-export const DRUGS = (drugsJson as Drug[]).map((d) => ({
-  ...d,
-  countries: Object.fromEntries(Object.entries(d.countries).filter(([code]) => !HIDDEN.has(code))),
-})) as Drug[];
+
+/** Drops hidden drugs and strips hidden countries' entries from the rest. */
+export function visibleDrugs(drugs: readonly Drug[], hiddenCountries: ReadonlySet<string>): Drug[] {
+  return drugs
+    .filter((d) => !d.hidden)
+    .map((d) => ({
+      ...d,
+      countries: Object.fromEntries(Object.entries(d.countries).filter(([code]) => !hiddenCountries.has(code))),
+    })) as Drug[];
+}
+
+// Hidden drugs and hidden countries' entries stay in drugs.json but never reach a page.
+export const DRUGS = visibleDrugs(drugsJson as Drug[], HIDDEN);
 export const SYMPTOMS: readonly Symptom[] = SYMPTOM_LIST;
 
 const FALLBACK_ENTRY: CountryEntry = {

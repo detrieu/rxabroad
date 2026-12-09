@@ -6,7 +6,7 @@
 // Every pack carries a supply class: OTC, SOP (no prescription, behind the counter), RR / RNR and the
 // hospital classes (prescription), RMR (narcotic prescription).
 
-import { aggregateStatus, brandMatches, leadingNames, norm, statusPool } from './lib.mjs';
+import { aggregateStatus, brandMatches, leadingNames, norm, primaryIngredient, statusPool } from './lib.mjs';
 
 const REST = 'https://api.aifa.gov.it/aifa-bdf-eif-be/1.0.0/formadosaggio/ricerca';
 const SITE = 'https://medicinali.aifa.gov.it/';
@@ -69,11 +69,55 @@ const legal = (cls) => (cls === 'OTC' ? 'OTC' : cls === 'SOP' ? 'PHARMACY' : cls
 const isSingle = (p) => p.ingredients.length === 1;
 const summarise = (p) => ({ aic: p.id, product: p.name, form: p.form, ingredients: p.ingredients.join(' + '), classes: [...new Set(p.classes)].join(', ') });
 
-export async function verify({ drug, parsed }) {
+/** Matches a product by ATC code or, when the drug has an Italian name, by ingredient. */
+function matcher(drug) {
   const it = IT_NAMES[drug.id];
   const key = it ? norm(it) : null;
-  const has = (p) => (drug.atc && p.atc.some((a) => a.startsWith(drug.atc))) || (key && p.ingredients.some((i) => norm(i) === key || norm(i).startsWith(`${key} `)));
-  const found = it ? (await search(it)).filter((p) => p.marketed && has(p)) : [];
+  return (p) => (drug.atc && p.atc.some((a) => a.startsWith(drug.atc))) || (key && p.ingredients.some((i) => norm(i) === key || norm(i).startsWith(`${key} `)));
+}
+
+/** Marketed forms from a free-text search that match the drug. */
+async function marketedForms(drug, query) {
+  const has = matcher(drug);
+  return (await search(query)).filter((p) => p.marketed && has(p));
+}
+
+const evidence = (classes) => {
+  const tally = {};
+  for (const c of classes) tally[c] = (tally[c] ?? 0) + 1;
+  return classes.length ? { source: 'AIFA supply class (classe di fornitura), per marketed pack', products: tally } : null;
+};
+
+/** A product's status must be a valid Status, and we don't assert one without evidence. */
+const productStatus = (p) => {
+  const s = aggregateStatus(p.classes.map(legal));
+  return s === 'NO_RX' || s === null ? 'UNCONFIRMED' : s;
+};
+
+/** A draft of the drug's entry from the registry alone, for scripts/propose.mjs. See the contract in lib.mjs. */
+export async function discover({ drug }) {
+  const it = IT_NAMES[drug.id];
+  if (!it && !drug.atc) {
+    return { searched: null, url: SITE, products: [], registryStatus: null, statusEvidence: null, note: 'No Italian name or ATC code to search' };
+  }
+  // AIFA only searches free text, so without an Italian name the English INN is searched and ATC decides.
+  const term = it ?? primaryIngredient(drug);
+  const found = await marketedForms(drug, term);
+  const classes = statusPool(drug, found, isSingle).flatMap((p) => p.classes);
+  return {
+    searched: term,
+    url: SITE,
+    ...(it ? { localName: it } : {}),
+    products: found.map((p) => ({ name: p.name, id: p.id, url: SITE, legalClass: [...new Set(p.classes)].join(', '), status: productStatus(p) })),
+    registryStatus: aggregateStatus(classes.map(legal)),
+    statusEvidence: evidence(classes),
+  };
+}
+
+export async function verify({ drug, parsed }) {
+  const it = IT_NAMES[drug.id];
+  const has = matcher(drug);
+  const found = it ? await marketedForms(drug, it) : [];
 
   const brands = [];
   for (const name of parsed.names) {
@@ -98,14 +142,12 @@ export async function verify({ drug, parsed }) {
 
   const scoped = parsed.kind === 'brand' ? brands.flatMap((b) => b.rows) : found;
   const classes = statusPool(drug, scoped, isSingle).flatMap((p) => p.classes);
-  const tally = {};
-  for (const c of classes) tally[c] = (tally[c] ?? 0) + 1;
 
   return {
     ingredient: { registered: found.length > 0, id: found[0]?.id ?? null, url: SITE, searched: it ?? null, marketedForms: found.length },
     brands: brands.map(({ rows, ...b }) => ({ ...b, products: rows.slice(0, 6).map(summarise) })),
     registryStatus: aggregateStatus(classes.map(legal)),
-    statusEvidence: classes.length ? { source: 'AIFA supply class (classe di fornitura), per marketed pack', products: tally } : null,
+    statusEvidence: evidence(classes),
     flags: [],
   };
 }

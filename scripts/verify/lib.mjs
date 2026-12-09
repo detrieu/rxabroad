@@ -13,8 +13,46 @@ export const DRUGS_PATH = path.join(ROOT, 'src/data/drugs.json');
 const CACHE_DIR = path.join(ROOT, 'node_modules/.cache/rxabroad-verify');
 const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 
-export const loadDrugs = () => JSON.parse(fs.readFileSync(DRUGS_PATH, 'utf8'));
-export const saveDrugs = (drugs) => fs.writeFileSync(DRUGS_PATH, JSON.stringify(drugs, null, 2) + '\n');
+// Optional adapter export, used by scripts/propose.mjs to draft a new entry:
+//   discover({ drug, keys }) → { searched, url, localName?, products, registryStatus, statusEvidence, note? }
+// It searches the registry for the drug without reading the current entry.
+//   searched        the term or ATC code searched, or null when there was nothing to search
+//   url             the page to cite as the entry's source (a product record, else the registry home)
+//   localName       the ingredient's name in the country's language, when known
+//   products        marketed products only: [{ name, id, url, legalClass, status }]
+//                   legalClass is the registry's own class text; status is one of the app's Status values
+//   registryStatus  aggregateStatus() over the products, so it can also be 'NO_RX' or null
+//   statusEvidence  { source, products: { <class>: count } } or null
+//   note            why nothing was searched, when that happens
+// Only es-cima.mjs and it-aifa.mjs have it so far.
+export const ADAPTERS = {
+  US: './us-rxnorm.mjs',
+  CA: './ca-dpd.mjs',
+  SG: './sg-hsa.mjs',
+  FR: './fr-bdpm.mjs',
+  GB: './gb-mhra.mjs',
+  JP: './jp-mhlw.mjs',
+  DE: './de-amice.mjs',
+  MX: './mx-cofepris.mjs',
+  IT: './it-aifa.mjs',
+  ES: './es-cima.mjs',
+  TR: './tr-titck.mjs',
+  VN: './vn-dav.mjs',
+  ET: './et-eris.mjs',
+  PT: './pt-infomed.mjs',
+  MA: './ma-ammps.mjs',
+  NL: './nl-cbg.mjs',
+  IE: './ie-hpra.mjs',
+  KR: './kr-mfds.mjs',
+  AE: './ae-doh.mjs',
+  AU: './au-amt.mjs',
+};
+
+export const loadAdapter = (code) => import(new URL(ADAPTERS[code], import.meta.url).href);
+
+export const loadDrugs = (file = DRUGS_PATH) => JSON.parse(fs.readFileSync(file, 'utf8'));
+export const serializeDrugs = (drugs) => JSON.stringify(drugs, null, 2) + '\n';
+export const saveDrugs = (drugs, file = DRUGS_PATH) => fs.writeFileSync(file, serializeDrugs(drugs));
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
