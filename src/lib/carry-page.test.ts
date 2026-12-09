@@ -1,0 +1,82 @@
+import { describe, expect, it } from 'vitest';
+import { entryFor, getCountryBySlug, getDrug, statusMeta } from '@/data';
+import { carryRuleFor } from '@/data/carry-rules';
+import { askName, carryDescription, drugInCountryMeta, firstSentence, ruleCheckedLine, truncateAtWord } from './carry-page';
+import { formatDate } from './dates';
+
+describe('firstSentence', () => {
+  it('returns only the first sentence', () => {
+    expect(firstSentence('Controlled here. More text.')).toBe('Controlled here.');
+  });
+  it('does not split on 2.16 g', () => {
+    expect(firstSentence('Up to 2.16 g in total. Then more.')).toBe('Up to 2.16 g in total.');
+  });
+  it('returns the whole text with no terminator', () => {
+    expect(firstSentence('No terminator here ')).toBe('No terminator here');
+  });
+});
+
+describe('truncateAtWord', () => {
+  it('keeps all 160 characters when the next char is a space', () => {
+    const text = `${'a'.repeat(159)}b c`;
+    expect(text[160]).toBe(' ');
+    expect(truncateAtWord(text)).toBe(text.slice(0, 160));
+  });
+});
+
+describe('carryDescription', () => {
+  it('joins the first sentence and the ask-for name', () => {
+    expect(carryDescription('Controlled here. More text.', 'Ritalin')).toBe('Controlled here. Ask for Ritalin.');
+  });
+  it('leaves out Ask for when there is no name', () => {
+    expect(carryDescription('Controlled here. More text.', null)).toBe('Controlled here.');
+  });
+  it('cuts a long first sentence on a whole word', () => {
+    const text = `${'word '.repeat(60).trim()}.`;
+    const out = carryDescription(text, 'Ritalin');
+    expect(out.length).toBeLessThanOrEqual(160);
+    expect(out.endsWith(' ')).toBe(false);
+    expect(text.startsWith(out)).toBe(true);
+    expect(text[out.length]).toBe(' ');
+  });
+});
+
+describe('ruleCheckedLine', () => {
+  it('formats the date, or gives null', () => {
+    expect(ruleCheckedLine({ checkedAt: '2026-11-20' })).toBe('Checked Nov 20, 2026');
+    expect(ruleCheckedLine(undefined)).toBeNull();
+    expect(ruleCheckedLine({})).toBeNull();
+  });
+});
+
+describe('drugInCountryMeta', () => {
+  it('keeps today’s title and description where there is no carry answer', () => {
+    const drug = getDrug('amoxicillin')!;
+    const country = getCountryBySlug('france')!;
+    const entry = entryFor(drug, country.code);
+    const name = askName(entry);
+    const ask = !name ? entry.brand.toLowerCase()
+      : entry.brand.startsWith('Sold generic as') ? `ask for "${name}", sold as a generic`
+      : `ask for ${entry.brand}`;
+    const legacy = {
+      title: `${drug.generic} in ${country.name}${name ? `: ${name}` : ''}`,
+      description:
+        `${drug.generic}${drug.usAlt ? ` (${drug.usAlt})` : ''} in ${country.name}: ` +
+        `${ask}. Status: ${statusMeta(entry.status).label}.` +
+        (entry.verified ? ` Checked against ${entry.verified.registry} on ${formatDate(entry.verified.checked)}.` : ''),
+    };
+    const meta = drugInCountryMeta(drug, country, entry, carryRuleFor(drug, country.code, entry));
+    expect(meta).toEqual(legacy);
+    expect(meta.title).toBe('Amoxicillin in France: Clamoxyl');
+  });
+
+  it('asks the question where there is a carry answer', () => {
+    const drug = getDrug('methylphenidate')!;
+    const country = getCountryBySlug('japan')!;
+    const entry = entryFor(drug, country.code);
+    const meta = drugInCountryMeta(drug, country, entry, carryRuleFor(drug, country.code, entry));
+    expect(meta.title).toBe('Can you bring Methylphenidate into Japan?');
+    expect(meta.description.startsWith('Controlled here as a psychotropic under Japanese law.')).toBe(true);
+    expect(meta.description.length).toBeLessThanOrEqual(160);
+  });
+});

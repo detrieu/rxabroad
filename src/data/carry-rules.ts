@@ -205,3 +205,8 @@ export function carryRuleFor(drug: Drug, code: CountryCode, entry: CountryEntry,
     : undefined;
   return def ? { rule: { ...def }, kind: 'default' } : { kind: 'none' };
 }
+
+/** True when the page can answer "Can you bring it?": a caution applies, or the country has a default rule. */
+export function hasCarryAnswer(result: CarryRuleResult): boolean {
+  return result.caution !== undefined || (result.kind === 'default' && result.rule !== undefined);
+}

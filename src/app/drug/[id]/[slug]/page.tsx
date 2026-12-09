@@ -3,11 +3,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
-  COUNTRIES, DRUGS, IN_PROGRESS_NOTE, entryFor, getCountryBySlug, getDrug, hasName, isInProgress, statusMeta,
-  type CountryEntry,
+  COUNTRIES, DRUGS, IN_PROGRESS_NOTE, entryFor, getCountryBySlug, getDrug, hasName, isInProgress,
 } from '@/data';
 import { STATUS_DESCRIPTION } from '@/data/status';
-import { CAUTION_TEXT, carryRuleFor } from '@/data/carry-rules';
+import { CAUTION_TEXT, carryRuleFor, hasCarryAnswer } from '@/data/carry-rules';
+import { drugInCountryMeta, ruleCheckedLine } from '@/lib/carry-page';
 import { REVIEWED, TIPS, evidenceFor, whatWasChecked } from '@/lib/evidence';
 import { drugInCountryJsonLd } from '@/lib/json-ld';
 import { cn } from '@/lib/utils';
@@ -39,28 +39,13 @@ async function load(params: PageProps<'/drug/[id]/[slug]'>['params']) {
   return drug && country ? { drug, country, entry: entryFor(drug, country.code) } : null;
 }
 
-/** The one name to put in a title: the first brand, or the local generic name. */
-function askName(entry: CountryEntry) {
-  if (!hasName(entry)) return null;
-  const generic = entry.brand.match(/^Sold generic as "([^"]+)"/);
-  return generic ? generic[1] : entry.brand.split(' / ')[0].replace(/\s*\(.*\)\s*$/, '');
-}
-
-
 export async function generateMetadata({ params }: PageProps<'/drug/[id]/[slug]'>): Promise<Metadata> {
   const page = await load(params);
   if (!page) return {};
   const { drug, country, entry } = page;
-  const name = askName(entry);
-  const ask = !name ? entry.brand.toLowerCase()
-    : entry.brand.startsWith('Sold generic as') ? `ask for "${name}", sold as a generic`
-    : `ask for ${entry.brand}`;
+  const carry = carryRuleFor(drug, country.code, entry);
   return {
-    title: `${drug.generic} in ${country.name}${name ? `: ${name}` : ''}`,
-    description:
-      `${drug.generic}${drug.usAlt ? ` (${drug.usAlt})` : ''} in ${country.name}: ` +
-      `${ask}. Status: ${statusMeta(entry.status).label}.` +
-      (entry.verified ? ` Checked against ${entry.verified.registry} on ${formatDate(entry.verified.checked)}.` : ''),
+    ...drugInCountryMeta(drug, country, entry, carry),
     alternates: { canonical: `/drug/${drug.id}/${country.slug}` },
     twitter: { card: 'summary_large_image' },
   };
@@ -83,14 +68,17 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
   if (!page) notFound();
   const { drug, country, entry } = page;
   const meaning = STATUS_DESCRIPTION.find((s) => s.status === entry.status)?.text;
-  const { rule, caution, kind } = carryRuleFor(drug, country.code, entry);
+  const carry = carryRuleFor(drug, country.code, entry);
+  const { rule, caution } = carry;
+  const questionFirst = hasCarryAnswer(carry);
+  const checkedLine = ruleCheckedLine(rule);
   const evidence = evidenceFor(entry);
   const tip = TIPS[entry.confidence];
   const others = COUNTRIES.filter((c) => c.code !== country.code);
 
   return (
     <main>
-      <JsonLd data={drugInCountryJsonLd(drug, country, entry)} />
+      <JsonLd data={drugInCountryJsonLd(drug, country, entry, { questionFirst, ruleCheckedAt: rule?.checkedAt })} />
       <PageHero
         eyebrow={
           <>
@@ -100,9 +88,15 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
           </>
         }
         title={
-          <span className="flex flex-wrap items-center gap-x-4">
-            {drug.generic} <span className="text-navy-foreground/70 flex items-center gap-3 font-bold">in <Flag code={country.code} className="h-[0.7em]" /> {country.name}</span>
-          </span>
+          questionFirst ? (
+            <span className="flex flex-wrap items-center gap-x-4">
+              <span>Can you bring {drug.generic}</span> <span className="text-navy-foreground/70 flex items-center gap-3 font-bold">into <Flag code={country.code} className="h-[0.7em]" /> {country.name}?</span>
+            </span>
+          ) : (
+            <span className="flex flex-wrap items-center gap-x-4">
+              {drug.generic} <span className="text-navy-foreground/70 flex items-center gap-3 font-bold">in <Flag code={country.code} className="h-[0.7em]" /> {country.name}</span>
+            </span>
+          )
         }
         aside={<AddMedButton drugId={drug.id} generic={drug.generic} className="bg-card text-card-foreground dark:bg-card" />}
       >
@@ -112,6 +106,34 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
       <div className={`${CONTAINER} grid gap-5 pt-6`}>
         {isInProgress(country.code) && (
           <div className="bg-card rounded-xl shadow-sm"><InProgressBanner>{IN_PROGRESS_NOTE}</InProgressBanner></div>
+        )}
+
+        {questionFirst && (
+          <section aria-labelledby="rule-heading" className={SECTION}>
+            <h2 id="rule-heading" className={SECTION_LABEL}>The rule</h2>
+            {rule && (rule.permit !== undefined || rule.maxSupply || rule.documents) && (
+              <dl className="mb-4 grid gap-x-6 gap-y-3 sm:grid-cols-3">
+                {rule.permit !== undefined && <QuickFact label="Permit before you travel">{typeof rule.permit === 'string' ? rule.permit : rule.permit ? 'Yes' : 'No'}</QuickFact>}
+                {rule.maxSupply && <QuickFact label="Most you can bring">{rule.maxSupply}</QuickFact>}
+                {rule.documents && <QuickFact label="Carry">{rule.documents}</QuickFact>}
+              </dl>
+            )}
+            <CautionBox caution={caution ?? 'DEFAULT'} className="py-2.5 text-[0.88rem] leading-snug">
+              {rule?.text ?? (caution ? CAUTION_TEXT[caution] : null)}
+              {rule?.source && (
+                <>
+                  {' '}
+                  <a href={rule.source} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Official rule</a>
+                </>
+              )}
+            </CautionBox>
+            {hasBringingGuide(country.code) && (
+              <Link href={`/country/${country.slug}#${BRINGING_ANCHOR}`} className="text-primary mt-3 inline-block text-sm underline underline-offset-4">
+                How to bring medicines into {country.name}
+              </Link>
+            )}
+            {checkedLine && <p className="text-muted-foreground mt-3 text-xs">{checkedLine}</p>}
+          </section>
         )}
 
         <section aria-label="What to ask for" className="ticket bg-card text-card-foreground overflow-hidden rounded-2xl border shadow-sm">
@@ -136,38 +158,6 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
             <ReportProblem drug={drug} country={country} />
           </div>
         </section>
-
-        {caution && (
-          <section aria-labelledby="bringing-heading" className={SECTION}>
-            <h2 id="bringing-heading" className={SECTION_LABEL}>Bringing your own</h2>
-            {rule && (rule.permit !== undefined || rule.maxSupply || rule.documents) && (
-              <dl className="mb-4 grid gap-x-6 gap-y-3 sm:grid-cols-3">
-                {rule.permit !== undefined && <QuickFact label="Permit before you travel">{typeof rule.permit === 'string' ? rule.permit : rule.permit ? 'Yes' : 'No'}</QuickFact>}
-                {rule.maxSupply && <QuickFact label="Most you can bring">{rule.maxSupply}</QuickFact>}
-                {rule.documents && <QuickFact label="Carry">{rule.documents}</QuickFact>}
-              </dl>
-            )}
-            <CautionBox caution={caution} className="py-2.5 text-[0.88rem] leading-snug">
-              {rule?.text ?? CAUTION_TEXT[caution]}
-              {rule?.source && (
-                <>
-                  {' '}
-                  <a href={rule.source} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Official rule</a>
-                </>
-              )}
-            </CautionBox>
-            {hasBringingGuide(country.code) && (
-              <Link href={`/country/${country.slug}#${BRINGING_ANCHOR}`} className="text-primary mt-3 inline-block text-sm underline underline-offset-4">
-                How to bring medicines into {country.name}
-              </Link>
-            )}
-          </section>
-        )}
-        {!caution && kind === 'default' && rule && (
-          <div className={SECTION}>
-            <CautionBox caution="DEFAULT" className="py-2.5 text-[0.88rem] leading-snug">{rule.text}</CautionBox>
-          </div>
-        )}
 
         <section aria-labelledby="checked-heading" className={SECTION}>
           <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">

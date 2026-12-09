@@ -1,0 +1,64 @@
+import { hasName, statusMeta } from '@/data';
+import { CAUTION_TEXT, hasCarryAnswer, type CarryRuleResult, type Rule } from '@/data/carry-rules';
+import type { Country, CountryEntry, Drug } from '@/data/types';
+import { formatDate } from '@/lib/dates';
+
+export const MAX_DESCRIPTION = 160;
+
+/** The one name to put in a title: the first brand, or the local generic name. */
+export function askName(entry: CountryEntry) {
+  if (!hasName(entry)) return null;
+  const generic = entry.brand.match(/^Sold generic as "([^"]+)"/);
+  return generic ? generic[1] : entry.brand.split(' / ')[0].replace(/\s*\(.*\)\s*$/, '');
+}
+
+export function carryQuestion(generic: string, countryName: string): string {
+  return `Can you bring ${generic} into ${countryName}?`;
+}
+
+/** The text up to the first sentence end. A full stop followed by a digit does not end it. */
+export function firstSentence(text: string): string {
+  const m = text.match(/^[\s\S]*?[.!?](?=\s|$)/);
+  return (m ? m[0] : text).trim();
+}
+
+/** Cut at a word boundary to at most `max` characters, with no trailing space or comma and no ellipsis. */
+export function truncateAtWord(text: string, max = MAX_DESCRIPTION): string {
+  if (text.length <= max) return text;
+  let slice = text.slice(0, max);
+  if (text[max] !== ' ') {
+    const i = slice.lastIndexOf(' ');
+    if (i === -1) return slice;
+    slice = slice.slice(0, i);
+  }
+  return slice.trimEnd().replace(/[,;:]+$/, '');
+}
+
+export function carryDescription(text: string, name: string | null): string {
+  return truncateAtWord(firstSentence(text) + (name ? ` Ask for ${name}.` : ''));
+}
+
+/** "Checked <date>" when the rule has a check date, else null. */
+export function ruleCheckedLine(rule?: Pick<Rule, 'checkedAt'>): string | null {
+  return rule?.checkedAt ? `Checked ${formatDate(rule.checkedAt)}` : null;
+}
+
+export function drugInCountryMeta(drug: Drug, country: Country, entry: CountryEntry, carry: CarryRuleResult): { title: string; description: string } {
+  const name = askName(entry);
+  if (hasCarryAnswer(carry)) {
+    return {
+      title: carryQuestion(drug.generic, country.name),
+      description: carryDescription(carry.rule?.text ?? (carry.caution ? CAUTION_TEXT[carry.caution] : undefined) ?? '', name),
+    };
+  }
+  const ask = !name ? entry.brand.toLowerCase()
+    : entry.brand.startsWith('Sold generic as') ? `ask for "${name}", sold as a generic`
+    : `ask for ${entry.brand}`;
+  return {
+    title: `${drug.generic} in ${country.name}${name ? `: ${name}` : ''}`,
+    description:
+      `${drug.generic}${drug.usAlt ? ` (${drug.usAlt})` : ''} in ${country.name}: ` +
+      `${ask}. Status: ${statusMeta(entry.status).label}.` +
+      (entry.verified ? ` Checked against ${entry.verified.registry} on ${formatDate(entry.verified.checked)}.` : ''),
+  };
+}

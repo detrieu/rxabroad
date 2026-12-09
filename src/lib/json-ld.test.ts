@@ -39,6 +39,36 @@ describe('drugInCountryJsonLd', () => {
   });
 });
 
+describe('drugInCountryJsonLd question-first options', () => {
+  const drug = DRUGS[0];
+  const country = COUNTRIES[0];
+  const entry = entryFor(drug, country.code);
+  const verified = { registry: 'R', id: '1', url: 'https://example.org', checked: '2026-11-20', checks: [] };
+  const page = (e: typeof entry, opts?: { questionFirst: boolean; ruleCheckedAt?: string }) =>
+    graph(drugInCountryJsonLd(drug, country, e, opts)).find((n) => n['@type'] === 'MedicalWebPage')!;
+
+  it('names the page by the question only when question-first', () => {
+    expect(page(entry).name).toBe(`${drug.generic} in ${country.name}`);
+    expect(page(entry, { questionFirst: true }).name).toBe(`Can you bring ${drug.generic} into ${country.name}?`);
+  });
+
+  it('uses a later ruleCheckedAt, not an earlier one', () => {
+    const e = { ...entry, verified, reviewed: undefined };
+    expect(page(e, { questionFirst: true, ruleCheckedAt: '2026-12-01' }).lastReviewed).toBe('2026-12-01');
+    expect(page(e, { questionFirst: true, ruleCheckedAt: '2026-11-01' }).lastReviewed).toBe('2026-11-20');
+  });
+
+  it('uses ruleCheckedAt when there is no entry date', () => {
+    const e = { ...entry, verified: undefined, reviewed: undefined };
+    expect(page(e, { questionFirst: true, ruleCheckedAt: '2026-12-01' }).lastReviewed).toBe('2026-12-01');
+  });
+
+  it('ignores ruleCheckedAt when not question-first', () => {
+    const e = { ...entry, verified, reviewed: undefined };
+    expect(page(e, { questionFirst: false, ruleCheckedAt: '2026-12-01' }).lastReviewed).toBe('2026-11-20');
+  });
+});
+
 describe('drugJsonLd', () => {
   it('is a MedicalWebPage about a Drug with two crumbs', () => {
     const data = drugJsonLd(DRUGS[0]);
