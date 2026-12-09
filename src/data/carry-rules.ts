@@ -26,7 +26,24 @@ export type Rule = {
   thresholdNeeds?: 'permit' | 'certificate';
   /** A concentration threshold in percent. Type-only for now: nothing reads it. */
   thresholdPct?: number;
+  verdict?: 'allowed' | 'limit' | 'document' | 'permit' | 'banned';
+  /** The longest supply you can bring, in days. */
+  maxDays?: number;
+  /** How many days before departure to apply for a permit. */
+  applyDaysBefore?: number;
+  /** ISO date the rule was last checked against its source. */
+  checkedAt?: string;
 };
+/** A country-wide allowance for medicines that are not controlled there. */
+export type DefaultRule = Rule & {
+  source: string;
+  checkedAt: string;
+  /** Whether the allowance also covers medicines not registered in that country. */
+  coversUnregistered?: boolean;
+};
+export type CarryDefaults = Partial<Record<CountryCode, { rx?: DefaultRule; otc?: DefaultRule }>>;
+export type CarryKind = 'controlled' | 'default' | 'none';
+export type CarryRuleResult = { rule?: Rule; caution?: 'BANNED' | 'CONTROLLED'; kind: CarryKind };
 const JP_PERMIT = 'https://www.ncd.mhlw.go.jp/en/application2.html';
 const JP_NARCOTIC: Rule = {
   text: 'Controlled here as a narcotic under Japanese law. You need written permission from a Regional Bureau of Health and Welfare before you travel: apply at least 14 days ahead with a doctor’s certificate. Without it you cannot bring it in, even with a prescription. Bring no more than a one-month supply.',
@@ -60,7 +77,7 @@ const AE_SEMI: Rule = {
   maxSupply: 'Up to three months',
   documents: 'Your prescription',
 };
-const CONTROLLED_RULE: Partial<Record<CountryCode, Rule & { byDrug?: Record<string, Rule> }>> = {
+export const CONTROLLED_RULE: Partial<Record<CountryCode, Rule & { byDrug?: Record<string, Rule> }>> = {
   AE: {
     ...AE_LISTED,
     byDrug: {
@@ -154,14 +171,37 @@ const CONTROLLED_RULE: Partial<Record<CountryCode, Rule & { byDrug?: Record<stri
   },
 };
 
+// Values come from the pharmacist's rulings, each with a source and a date.
+export const CARRY_DEFAULTS: CarryDefaults = {};
+
+function withoutByDrug(r: Rule & { byDrug?: Record<string, Rule> }): Rule {
+  const copy = { ...r };
+  delete copy.byDrug;
+  return copy;
+}
+
 /**
  * The rule for carrying this medicine into this country, and which caution it falls under.
  * A medicine that isn't sold here can still be controlled for travelers carrying their own.
+ * Order: a rule for this medicine; the country's controlled rule (CONTROLLED); no rule (CONTROLLED, BANNED);
+ * then the country's default (rx for RX and MIXED, otc for OTC and PHARMACY, rx for UNAVAILABLE when it
+ * covers unregistered medicines); otherwise none.
  */
-export function carryRuleFor(drug: Drug, code: CountryCode, entry: CountryEntry): { rule?: Rule; caution?: 'BANNED' | 'CONTROLLED' } {
+export function carryRuleFor(drug: Drug, code: CountryCode, entry: CountryEntry, defaults: CarryDefaults = CARRY_DEFAULTS): CarryRuleResult {
   const countryRule = CONTROLLED_RULE[code];
-  const rule = countryRule?.byDrug?.[drug.id] ?? (entry.status === 'CONTROLLED' ? countryRule : undefined);
-  const caution = entry.status === 'BANNED' || entry.status === 'CONTROLLED' ? entry.status : rule ? 'CONTROLLED' : undefined;
-  const own = rule && { text: rule.text, source: rule.source, permit: rule.permit, maxSupply: rule.maxSupply, documents: rule.documents, thresholdMg: rule.thresholdMg, thresholdNeeds: rule.thresholdNeeds };
-  return { rule: own, caution };
+  const own = countryRule?.byDrug?.[drug.id];
+  if (own) {
+    return { rule: withoutByDrug(own), caution: entry.status === 'BANNED' || entry.status === 'CONTROLLED' ? entry.status : 'CONTROLLED', kind: 'controlled' };
+  }
+  if (entry.status === 'CONTROLLED') {
+    return { rule: countryRule ? withoutByDrug(countryRule) : undefined, caution: 'CONTROLLED', kind: 'controlled' };
+  }
+  if (entry.status === 'BANNED') return { caution: 'BANNED', kind: 'controlled' };
+  const d = defaults[code];
+  const def =
+    entry.status === 'RX' || entry.status === 'MIXED' ? d?.rx
+    : entry.status === 'OTC' || entry.status === 'PHARMACY' ? d?.otc
+    : entry.status === 'UNAVAILABLE' && d?.rx?.coversUnregistered === true ? d.rx
+    : undefined;
+  return def ? { rule: { ...def }, kind: 'default' } : { kind: 'none' };
 }

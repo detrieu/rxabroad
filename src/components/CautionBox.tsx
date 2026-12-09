@@ -1,13 +1,14 @@
 import type { ReactNode } from 'react';
-import { BanIcon, ShieldAlertIcon } from 'lucide-react';
+import { BanIcon, InfoIcon, ShieldAlertIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const STYLE = {
   BANNED: { icon: BanIcon, ink: 'text-ink-banned bg-ink-banned/8 border-ink-banned/30' },
   CONTROLLED: { icon: ShieldAlertIcon, ink: 'text-ink-controlled bg-ink-controlled/8 border-ink-controlled/30' },
+  DEFAULT: { icon: InfoIcon, ink: 'text-foreground bg-muted border-border' },
 };
 
-/** The banned or controlled warning on the travel card and the drug page. Each passes its own size and links. */
+/** The banned or controlled warning on the travel card and the drug page, or the neutral box for a country default. Each passes its own size and links. */
 export function CautionBox({ caution, className, children }: { caution: keyof typeof STYLE; className?: string; children: ReactNode }) {
   const { icon: Icon, ink } = STYLE[caution];
   return (
