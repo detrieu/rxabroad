@@ -37,8 +37,9 @@ export function TravelPass({ country, leg, legs, drugs, onRemove, layover, trip 
         </span>
         <h2 id={headingId} className="font-mono text-[0.65rem] tracking-[0.25em] uppercase">
           <span className="whitespace-nowrap">{country ? `${country.name} card` : 'Travel meds card'}</span>
-          {legs > 1 && <span className="text-gold whitespace-nowrap"> · Leg {leg} of {legs}</span>}
-          {layover && <span className="text-gold whitespace-nowrap"> · Layover</span>}
+          {/* The space sits outside each no-wrap piece, so the heading can break between pieces on a narrow card. */}
+          {legs > 1 && <>{' '}<span className="text-gold whitespace-nowrap">· Leg {leg} of {legs}</span></>}
+          {layover && <>{' '}<span className="text-gold whitespace-nowrap">· Layover</span></>}
         </h2>
       </header>
 
