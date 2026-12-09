@@ -16,10 +16,10 @@ export function checkedLine(entry: Pick<CountryEntry, 'verified' | 'reviewed'>):
   return date ? `Checked ${formatDate(date)}` : null;
 }
 
-/** Null when the id is unknown or the slug is not a shown country. A shown country with no entry
+/** Null when the id is unknown or hidden, or the slug is not a shown country. A shown country with no entry
  *  gives "Status unknown" and checked null, the same as entryFor's fallback on the page. */
 export function shareCard(drugs: readonly Drug[], id: string, slug: string): ShareCard | null {
-  const drug = drugs.find((d) => d.id === id);
+  const drug = drugs.find((d) => d.id === id && !d.hidden);
   const country = SHOWN_COUNTRIES.find((c) => c.slug === slug);
   if (!drug || !country) return null;
   const entry = drug.countries[country.code];

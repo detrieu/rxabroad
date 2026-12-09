@@ -1,0 +1,96 @@
+// Drafts a review sheet from a country's official medicines registry, for the pharmacist to mark
+// approve, edit or reject. scripts/apply-proposals.mjs then writes the approved rows to drugs.json.
+//
+// Usage: node scripts/propose.mjs <CC> [drugId] [--candidates] [--all] [--force]
+//
+// Scope:
+//   default       drugs whose entry for <CC> is missing, UNCONFIRMED or low confidence
+//   <drugId>      only that drug (it must be in scope, else the script stops)
+//   --all         every drug, whatever its entry says
+//   --candidates  also drugs marked `hidden` in drugs.json (new medicines not yet on the site)
+//
+//   --force       replace the sheet even when it holds the pharmacist's marks. Without it, a sheet with a
+//                 decision, brand, status, note or reviewed cell filled in (or one that can't be read) is never replaced.
+//
+// This calls the registry, so only a person runs it, never an agent. Only countries whose adapter has
+// discover() work: ES and IT so far.
+//
+// Writes research/proposals/<CC>.csv, replacing a sheet with no marks on it. The output is deterministic:
+// same registry answers and same day give the same bytes.
+//
+// Columns (the pharmacist fills the last five; everything before is filled in by this script):
+//   drugId, generic         the medicine
+//   current_brand/_status/_confidence   what drugs.json says now; apply-proposals refuses the row if it has changed since
+//   candidate_brands        names the registry lists most for this ingredient, for context
+//   registry_status         the legal class the registry shows
+//   suggested_status        starts as registry_status; used when `status` is left blank on an approve
+//   local_name              the ingredient's name in the country's language
+//   source_url              the registry page to cite as the entry's source
+//   discovered              the date this sheet was drafted
+//   decision                approve, edit or reject (pharmacist)
+//   brand                   (pharmacist) what to say at the counter. Holds only a name: a local brand, or
+//                           Sold generic as "…". Reasons go in `note`, and the legal position in `status`.
+//   status                  (pharmacist) OTC, RX, MIXED, PHARMACY, CONTROLLED, BANNED, UNCONFIRMED or UNAVAILABLE
+//   note                    (pharmacist) shown to the traveler; blank keeps the current note
+//   reviewed                (pharmacist) the date of the ruling, YYYY-MM-DD
+//
+// registry_status can be NO_RX (not prescription-only; the registry can't tell shelf from counter) or blank.
+// apply-proposals refuses those rows unless `status` is filled in.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { ADAPTERS, ROOT, createClient, loadAdapter, loadDrugs } from './verify/lib.mjs';
+import { hasDiscover, markedRows, proposeRows, toCsv } from './proposals/lib.mjs';
+
+const args = process.argv.slice(2);
+const positional = args.filter((a) => !a.startsWith('--'));
+const code = (positional[0] ?? '').toUpperCase();
+const drugId = positional[1];
+const all = args.includes('--all');
+const candidates = args.includes('--candidates');
+const force = args.includes('--force');
+
+if (!ADAPTERS[code]) {
+  console.error(`Usage: node scripts/propose.mjs <${Object.keys(ADAPTERS).join('|')}> [drugId] [--candidates] [--all] [--force]`);
+  process.exit(1);
+}
+
+const adapter = await loadAdapter(code);
+if (!hasDiscover(adapter)) {
+  console.error(`${code}: the ${adapter.registry.name} adapter has no discover() yet, so there is nothing to propose. Only ES and IT have one.`);
+  process.exit(2);
+}
+
+const drugs = loadDrugs();
+if (drugId && !drugs.some((d) => d.id === drugId)) {
+  console.error(`Unknown drug id "${drugId}"`);
+  process.exit(1);
+}
+
+const dir = path.join(ROOT, 'research/proposals');
+const sheet = path.join(dir, `${code}.csv`);
+if (!force && fs.existsSync(sheet)) {
+  let marked;
+  try {
+    marked = markedRows(fs.readFileSync(sheet, 'utf8'));
+  } catch {
+    marked = 'some'; // unreadable: treated as marked
+  }
+  if (marked !== 0) {
+    console.error(`research/proposals/${code}.csv has the pharmacist's marks on ${marked} rows. Apply or move it first, or pass --force to replace it.`);
+    process.exit(1);
+  }
+}
+
+await adapter.open({ createClient });
+const today = new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD, local time
+const { rows, notes, outOfScope } = await proposeRows({ adapter, drugs, code, drugId, all, candidates, today });
+if (outOfScope) {
+  console.error(`${drugId} is out of scope for ${code}: pass --all, or --candidates for a hidden drug.`);
+  process.exit(1);
+}
+for (const n of notes) console.error(`  ${n.drugId}: ${n.note}`);
+
+fs.mkdirSync(dir, { recursive: true });
+fs.writeFileSync(sheet, toCsv(rows));
+console.log(`Wrote research/proposals/${code}.csv (${rows.length} rows)`);

@@ -29,6 +29,11 @@ describe('checkedLine', () => {
 });
 
 describe('shareCard', () => {
+  it('returns null for a hidden drug', () => {
+    const hidden = { ...drug({ JP: entry() }), hidden: true };
+    expect(shareCard([hidden], 'testol', 'japan')).toBeNull();
+  });
+
   const drugs = [drug({ JP: entry({ verified }), DE: entry({ status: 'BANNED' }) })];
 
   it('maps status labels', () => {

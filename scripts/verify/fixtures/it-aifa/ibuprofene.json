@@ -1,0 +1,219 @@
+{
+  "data": {
+    "content": [
+      {
+        "id": "0000016555",
+        "descrizioneFormaDosaggio": "200 mg COMPRESSA RIVESTITA CON FILM",
+        "codiceAtc": [
+          "M01AE01"
+        ],
+        "principiAttiviIt": [
+          "IBUPROFENE"
+        ],
+        "medicinale": {
+          "denominazioneMedicinale": "IBUPROFENE SANDOZ",
+          "aziendaTitolare": "SANDOZ S.P.A."
+        },
+        "confezioni": [
+          {
+            "aic": "025636034",
+            "flagCommercio": 1,
+            "classiFornitura": [
+              "OTC"
+            ]
+          },
+          {
+            "aic": "025636059",
+            "flagCommercio": 1,
+            "classiFornitura": [
+              "OTC"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "0000048225",
+        "descrizioneFormaDosaggio": "20 mg/ml SOSPENSIONE ORALE",
+        "codiceAtc": [
+          "M01AE01"
+        ],
+        "principiAttiviIt": [
+          "IBUPROFENE"
+        ],
+        "medicinale": {
+          "denominazioneMedicinale": "IBUPROFENE EG",
+          "aziendaTitolare": "EG S.P.A."
+        },
+        "confezioni": [
+          {
+            "aic": "042143014",
+            "flagCommercio": 1,
+            "classiFornitura": [
+              "SOP"
+            ]
+          },
+          {
+            "aic": "042143026",
+            "flagCommercio": 1,
+            "classiFornitura": [
+              "SOP"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "0000049910",
+        "descrizioneFormaDosaggio": "600 mg COMPRESSA RIVESTITA CON FILM",
+        "codiceAtc": [
+          "M01AE01"
+        ],
+        "principiAttiviIt": [
+          "IBUPROFENE"
+        ],
+        "medicinale": {
+          "denominazioneMedicinale": "IBUPROFENE DOC",
+          "aziendaTitolare": "DOC GENERICI SRL"
+        },
+        "confezioni": [
+          {
+            "aic": "043109038",
+            "flagCommercio": 1,
+            "classiFornitura": [
+              "RR"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "0000049909",
+        "descrizioneFormaDosaggio": "400 mg COMPRESSA RIVESTITA CON FILM",
+        "codiceAtc": [
+          "M01AE01"
+        ],
+        "principiAttiviIt": [
+          "IBUPROFENE"
+        ],
+        "medicinale": {
+          "denominazioneMedicinale": "IBUPROFENE DOC",
+          "aziendaTitolare": "DOC GENERICI SRL"
+        },
+        "confezioni": [
+          {
+            "aic": "043109026",
+            "flagCommercio": 1,
+            "classiFornitura": [
+              "RR"
+            ]
+          },
+          {
+            "aic": "043109040",
+            "flagCommercio": 1,
+            "classiFornitura": [
+              "SOP"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "0000050711",
+        "descrizioneFormaDosaggio": "600 mg COMPRESSA RIVESTITA CON FILM",
+        "codiceAtc": [
+          "M01AE01"
+        ],
+        "principiAttiviIt": [
+          "IBUPROFENE"
+        ],
+        "medicinale": {
+          "denominazioneMedicinale": "IBUPROFENE TEVA",
+          "aziendaTitolare": "TEVA ITALIA S.R.L."
+        },
+        "confezioni": [
+          {
+            "aic": "043529015",
+            "flagCommercio": 1,
+            "classiFornitura": [
+              "RR"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "0000050702",
+        "descrizioneFormaDosaggio": "600 mg COMPRESSA RIVESTITA CON FILM",
+        "codiceAtc": [
+          "M01AE01"
+        ],
+        "principiAttiviIt": [
+          "IBUPROFENE"
+        ],
+        "medicinale": {
+          "denominazioneMedicinale": "IBUPROFENE PHARMEG",
+          "aziendaTitolare": "PHARMEG S.R.L."
+        },
+        "confezioni": [
+          {
+            "aic": "043523012",
+            "flagCommercio": 1,
+            "classiFornitura": [
+              "RR"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "0000050707",
+        "descrizioneFormaDosaggio": "600 mg COMPRESSA RIVESTITA CON FILM",
+        "codiceAtc": [
+          "M01AE01"
+        ],
+        "principiAttiviIt": [
+          "IBUPROFENE"
+        ],
+        "medicinale": {
+          "denominazioneMedicinale": "IBUPROFENE  FG",
+          "aziendaTitolare": "FG S.R.L."
+        },
+        "confezioni": [
+          {
+            "aic": "043526019",
+            "flagCommercio": 0,
+            "classiFornitura": [
+              "RR"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "0000050777",
+        "descrizioneFormaDosaggio": "400 mg CAPSULA MOLLE",
+        "codiceAtc": [
+          "M01AE01"
+        ],
+        "principiAttiviIt": [
+          "IBUPROFENE"
+        ],
+        "medicinale": {
+          "denominazioneMedicinale": "IBUPROFENE ZENTIVA",
+          "aziendaTitolare": "ZENTIVA ITALIA S.R.L."
+        },
+        "confezioni": [
+          {
+            "aic": "043555034",
+            "flagCommercio": 1,
+            "classiFornitura": [
+              "OTC"
+            ]
+          },
+          {
+            "aic": "043555059",
+            "flagCommercio": 1,
+            "classiFornitura": [
+              "OTC"
+            ]
+          }
+        ]
+      }
+    ],
+    "last": true
+  }
+}

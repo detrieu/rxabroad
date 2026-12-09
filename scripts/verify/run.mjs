@@ -20,31 +20,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  ROOT, compareStatus, createClient, ingredientKeys, loadDrugs, parseBrand, saveDrugs,
+  ADAPTERS, ROOT, compareStatus, createClient, ingredientKeys, loadAdapter, loadDrugs, parseBrand, saveDrugs,
 } from './lib.mjs';
-
-const ADAPTERS = {
-  US: './us-rxnorm.mjs',
-  CA: './ca-dpd.mjs',
-  SG: './sg-hsa.mjs',
-  FR: './fr-bdpm.mjs',
-  GB: './gb-mhra.mjs',
-  JP: './jp-mhlw.mjs',
-  DE: './de-amice.mjs',
-  MX: './mx-cofepris.mjs',
-  IT: './it-aifa.mjs',
-  ES: './es-cima.mjs',
-  TR: './tr-titck.mjs',
-  VN: './vn-dav.mjs',
-  ET: './et-eris.mjs',
-  PT: './pt-infomed.mjs',
-  MA: './ma-ammps.mjs',
-  NL: './nl-cbg.mjs',
-  IE: './ie-hpra.mjs',
-  KR: './kr-mfds.mjs',
-  AE: './ae-doh.mjs',
-  AU: './au-amt.mjs',
-};
 
 const args = process.argv.slice(2);
 const code = (args.find((a) => !a.startsWith('--')) ?? '').toUpperCase();
@@ -54,7 +31,7 @@ if (!ADAPTERS[code]) {
   process.exit(1);
 }
 
-const adapter = await import(ADAPTERS[code]);
+const adapter = await loadAdapter(code);
 const useCache = !args.includes('--no-cache');
 const session = await adapter.open({ createClient: (opts) => createClient({ ...opts, useCache }) });
 

@@ -55,14 +55,44 @@ export function spanishName(products) {
   return [...tally].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
 }
 
-export async function verify({ drug, parsed }) {
+const ingredients = (p) => p.vtm.split('+').map((s) => norm(s));
+const isSingle = (p) => !p.vtm.includes('+');
+
+/** The marketed products for the drug: searched by Spanish name when it has one, else by ATC code. */
+async function marketed(drug) {
   const byName = ES_NAMES[drug.id];
-  const ingredients = (p) => p.vtm.split('+').map((s) => norm(s));
   const coded = byName
     ? (await search(`practiv1=${encodeURIComponent(byName)}`)).filter((p) => ingredients(p).includes(norm(byName)))
     : drug.atc ? await search(`atc=${encodeURIComponent(drug.atc)}`) : [];
   const local = byName ?? spanishName(coded);
-  const isSingle = (p) => !p.vtm.includes('+');
+  return { coded, byName, local, searched: byName ?? drug.atc ?? null };
+}
+
+const evidence = (pool) => {
+  const tally = {};
+  for (const p of pool) tally[legalClass(p)] = (tally[legalClass(p)] ?? 0) + 1;
+  return pool.length ? { source: 'CIMA prescription condition (cpresc)', products: tally } : null;
+};
+
+/** A draft of the drug's entry from the registry alone, for scripts/propose.mjs. See the contract in lib.mjs. */
+export async function discover({ drug }) {
+  if (!ES_NAMES[drug.id] && !drug.atc) {
+    return { searched: null, url: registry.url, products: [], registryStatus: null, statusEvidence: null, note: 'No Spanish name or ATC code to search' };
+  }
+  const { coded, local, searched } = await marketed(drug);
+  const pool = statusPool(drug, coded, isSingle);
+  return {
+    searched,
+    url: coded[0] ? pageUrl(coded[0].id) : registry.url,
+    ...(local ? { localName: local } : {}),
+    products: coded.map((p) => ({ name: p.name, id: p.id, url: pageUrl(p.id), legalClass: p.cpresc, status: legalClass(p) })),
+    registryStatus: aggregateStatus(pool.map(legalClass)),
+    statusEvidence: evidence(pool),
+  };
+}
+
+export async function verify({ drug, parsed }) {
+  const { coded, byName, local } = await marketed(drug);
 
   const brands = [];
   for (const name of parsed.names) {
@@ -84,14 +114,12 @@ export async function verify({ drug, parsed }) {
   }
 
   const pool = statusPool(drug, parsed.kind === 'brand' ? brands.flatMap((b) => b.rows) : coded, isSingle);
-  const tally = {};
-  for (const p of pool) tally[legalClass(p)] = (tally[legalClass(p)] ?? 0) + 1;
 
   return {
     ingredient: { registered: coded.length > 0, id: coded[0]?.id ?? null, url: coded[0] ? pageUrl(coded[0].id) : null, searched: byName ?? drug.atc, localName: local, marketedProducts: coded.length },
     brands: brands.map(({ rows, ...b }) => ({ ...b, products: rows.slice(0, 6).map(summarise) })),
     registryStatus: aggregateStatus(pool.map(legalClass)),
-    statusEvidence: pool.length ? { source: 'CIMA prescription condition (cpresc)', products: tally } : null,
+    statusEvidence: evidence(pool),
     flags: [],
   };
 }
