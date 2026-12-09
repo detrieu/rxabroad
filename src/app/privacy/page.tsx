@@ -63,9 +63,8 @@ export default function PrivacyPage() {
             next. This isn&apos;t linked to anyone.
           </li>
           <li>
-            <strong>Updates list</strong> (optional). Your email address and the day you joined. We store it apart from any
-            search, and keep only the day you joined, not the time. We use it only to email you about new medicines
-            and countries. Basis: your consent (art. 6(1)(a)). You can leave at any time by emailing us, and from a link
+            <strong>Updates list</strong> (optional). Your email address and the day you joined (not the time). We store
+            it apart from any search. We use it only to email you about new medicines and countries. Basis: your consent (art. 6(1)(a)). You can leave at any time by emailing us, and from a link
             in every email once we start sending them.
           </li>
           <li>

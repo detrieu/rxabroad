@@ -56,7 +56,7 @@ export function UpdatesSignup() {
       />
       {/* Hidden from people; a bot that fills it in is ignored. */}
       <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
-      <p className="text-muted-foreground text-xs">Your email address only. We never store what you searched for.</p>
+      <p className="text-muted-foreground text-xs">Your email address only, kept apart from anything you search for.</p>
       {state === 'invalid' && <p className="text-destructive text-xs">Check the email address.</p>}
       {state === 'error' && <p className="text-destructive text-xs">That didn&apos;t work. Try again later.</p>}
       <Button type="submit" size="sm" disabled={state === 'sending'} className="justify-self-start">
