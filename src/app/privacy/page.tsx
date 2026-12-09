@@ -63,8 +63,8 @@ export default function PrivacyPage() {
             next. This isn&apos;t linked to anyone.
           </li>
           <li>
-            <strong>Page views.</strong> Counts of which pages are visited, in aggregate, with no cookies, user ID, IP
-            address or search terms. Used to see which pages help travelers and to improve the site. Page views aren&apos;t
+            <strong>Page views.</strong> Counts of which pages are visited, in aggregate, with no cookies, IP address or
+            search terms. Visitors are told apart only by a code that resets every day. Used to see which pages help travelers and to improve the site. Page views aren&apos;t
             counted when your browser sends Do Not Track or Global Privacy Control. Basis: our legitimate interest in
             improving the site (art. 6(1)(f)).
           </li>
@@ -88,8 +88,8 @@ export default function PrivacyPage() {
         <p>
           We use only what&apos;s strictly needed for features you ask for: Clerk&apos;s sign-in cookies, and browser
           storage for your My Meds card and its offline copy. We count page views in aggregate with Vercel Web Analytics.
-          It sets no cookies and stores no user ID or IP address, and we drop search terms and other query text from the
-          page address before anything is recorded. There are no advertising or tracking cookies, and we don&apos;t sell
+          It sets no cookies, stores no IP address, and tells visitors apart only by a code that resets every day. We
+          drop search terms and other query text from the page address before anything is recorded. There are no advertising or tracking cookies, and we don&apos;t sell
           or share data, so there&apos;s nothing to opt in or out of.
         </p>
       </LegalSection>
