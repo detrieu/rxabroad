@@ -54,6 +54,9 @@ browser only.
 - Clerk keys (`NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`, `CLERK_SECRET_KEY`) and the Neon `DATABASE_URL` come from
   `.env.local` locally and from Vercel environment variables when deployed. Never expose `CLERK_SECRET_KEY`
   to client code.
+- `RESEND_API_KEY`: Resend API key for sending email (server only; turn off open and click tracking for the domain in Resend).
+- `EMAIL_FROM`: sender for every email, e.g. `Rx Abroad <updates@rxabroad.com>`.
+- `UPDATES_TOKEN_SECRET`: long random string that signs the confirm and leave links; changing it breaks links already sent.
 - `src/proxy.ts` runs `clerkMiddleware()`; routes are public, and the trip server actions check the user.
 - Schema lives in `db/migrations/*.sql`; apply with `npm run db:migrate` (runs each file once).
   `trips.user_id` is the Clerk user id (`user_...`). User profiles stay in Clerk (not copied to Neon).

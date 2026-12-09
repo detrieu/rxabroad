@@ -1,0 +1,17 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`confirmEmail > matches the snapshot 1`] = `
+{
+  "html": "<p>Confirm that you want an email when Rx Abroad adds medicines or countries:</p>
+<p><a href="https://example.com/updates/confirm?t=AAA.BBB">https://example.com/updates/confirm?t=AAA.BBB</a></p>
+<p>If you didn&#39;t ask for this, ignore this email. We&#39;ll delete your address in 30 days.</p>
+<p>Leave the list: <a href="https://example.com/updates/leave?t=CCC.DDD">https://example.com/updates/leave?t=CCC.DDD</a></p>",
+  "subject": "Confirm your Rx Abroad updates",
+  "text": "Confirm that you want an email when Rx Abroad adds medicines or countries:
+https://example.com/updates/confirm?t=AAA.BBB
+
+If you didn't ask for this, ignore this email. We'll delete your address in 30 days.
+
+Leave the list: https://example.com/updates/leave?t=CCC.DDD",
+}
+`;
