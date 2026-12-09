@@ -15,7 +15,7 @@ const CLERK_PROTECT = 'https://cdn.protect.clerk.com'; // Clerk's fraud checks, 
 // No nonces: they would make every page dynamic. Next's inline scripts need 'unsafe-inline' without them.
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''} ${clerkHost} ${TURNSTILE} ${CLERK_PROTECT}`,
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval' https://va.vercel-scripts.com" : ''} ${clerkHost} ${TURNSTILE} ${CLERK_PROTECT}`,
   `connect-src 'self' ${clerkHost} https://*.protect.clerk.com:*${isDev ? ' https://clerk-telemetry.com' : ''}`,
   "img-src 'self' blob: data: https://img.clerk.com",
   "style-src 'self' 'unsafe-inline'",
