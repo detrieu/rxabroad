@@ -1,4 +1,5 @@
 import { clerkClient } from '@clerk/nextjs/server';
+import { isCronAuthorized } from '@/lib/cron';
 import { sql } from '@/lib/db';
 import { reserveEmailSlot } from '@/lib/email/cap';
 import { tripEmailLinks, unsubscribeHeaders } from '@/lib/email/links';
@@ -19,8 +20,7 @@ const CLERK_BATCH = 100;
 const message = (err: unknown) => (err instanceof Error ? err.message : String(err));
 
 export async function GET(req: Request) {
-  const secret = process.env.CRON_SECRET;
-  if (!secret || req.headers.get('authorization') !== `Bearer ${secret}`) return new Response(null, { status: 401 });
+  if (!isCronAuthorized(req)) return new Response(null, { status: 401 });
 
   const today = new Date().toISOString().slice(0, 10);
   let rows: TripRow[];

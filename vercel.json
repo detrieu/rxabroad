@@ -1,1 +1,1 @@
-{ "$schema": "https://openapi.vercel.sh/vercel.json", "crons": [{ "path": "/api/cron/trip-reminders", "schedule": "0 8 * * *" }] }
+{ "$schema": "https://openapi.vercel.sh/vercel.json", "crons": [{ "path": "/api/cron/trip-reminders", "schedule": "0 8 * * *" }, { "path": "/api/cron/rule-alerts", "schedule": "0 7 * * *" }] }

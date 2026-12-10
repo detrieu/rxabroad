@@ -127,10 +127,10 @@ export function TripsPanel({ meds, dests, setMeds, setDests }: TripsPanelProps) 
         <div className="mt-4">
           <label className="flex items-start gap-2.5 text-sm leading-snug">
             <Checkbox checked={tripEmails} disabled={tripEmailsPending} onCheckedChange={(v) => setTripEmails(v === true)} className="mt-0.5" />
-            <span>Email me before permit deadlines on my saved trips. Rx Abroad uses the medicines in my trips to work out the deadlines.</span>
+            <span>Email me about my saved trips: permit deadlines, and rule changes for my medicines in those countries. Rx Abroad uses the medicines in my trips to work out what to send.</span>
           </label>
           <p className="text-muted-foreground mt-1 text-xs">
-            Sent to the email on your account. Emails name the country and date, never your medicines.
+            Sent to the email on your account. Only for trips with a departure date. Emails name the country and date, never your medicines.
           </p>
         </div>
       )}
