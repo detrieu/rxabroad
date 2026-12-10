@@ -25,7 +25,7 @@ export default function ConsumerHealthDataPage() {
           The only consumer health data we collect is the list of medicines in trips you save to an account. We also count page views in aggregate, without cookies, IP addresses or search terms, and they are not linked to anyone. Anything you
           put in a Report a problem message is not linked to you, but please don&apos;t include health details there.
           Medicines you add without an account stay in your browser and never reach us. If you look up a US medicine
-          name, our host&apos;s short-lived server logs record that name with your IP address. We don&apos;t keep it. The updates list holds no consumer health data. It stores your email address and the day you joined, and nothing about your searches.
+          name, our host&apos;s short-lived server logs record that name with your IP address. We don&apos;t keep it. The updates list holds no consumer health data. It stores your email address and the day you joined, and nothing about your searches. If you turn on trip emails, we send them through Resend. They contain no consumer health data: they name countries and dates, never your medicines. The trip itself stays in our database.
         </p>
       </LegalSection>
 

@@ -52,4 +52,30 @@ describe('tokens', () => {
   it('rejects a non-UUID id', () => {
     expect(verifyToken(signToken('not-a-uuid', 'leave'), 'leave')).toBeNull();
   });
+
+  describe('trip-emails-off', () => {
+    const USER = 'user_2abcXYZ';
+
+    it('round-trips a Clerk user id', () => {
+      expect(verifyToken(signToken(USER, 'trip-emails-off'), 'trip-emails-off')).toBe(USER);
+    });
+
+    it('does not expire', () => {
+      const token = signToken(USER, 'trip-emails-off', 0);
+      expect(verifyToken(token, 'trip-emails-off', Date.now() + 10 * CONFIRM_TOKEN_TTL_MS)).toBe(USER);
+    });
+
+    it('fails for the wrong purpose, both ways', () => {
+      expect(verifyToken(signToken(USER, 'trip-emails-off'), 'leave')).toBeNull();
+      expect(verifyToken(signToken(ID, 'leave'), 'trip-emails-off')).toBeNull();
+    });
+
+    it('fails for a UUID id', () => {
+      expect(verifyToken(signToken(ID, 'trip-emails-off'), 'trip-emails-off')).toBeNull();
+    });
+
+    it('fails a user id for the updates list', () => {
+      expect(verifyToken(signToken('user_2abc', 'leave'), 'leave')).toBeNull();
+    });
+  });
 });

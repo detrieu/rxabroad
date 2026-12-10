@@ -4,14 +4,17 @@ vi.mock('@/lib/db', () => ({ sql: vi.fn() }));
 const afterCallbacks: Array<() => unknown> = [];
 vi.mock('next/server', () => ({ after: (cb: () => unknown) => void afterCallbacks.push(cb) }));
 vi.mock('@/lib/email/send', () => ({ sendEmail: vi.fn() }));
+vi.mock('@/lib/email/cap', () => ({ reserveEmailSlot: vi.fn() }));
 
 import { sql } from '@/lib/db';
+import { reserveEmailSlot } from '@/lib/email/cap';
 import { sendEmail } from '@/lib/email/send';
-import { EMAIL_DAILY_CAP, UNCONFIRMED_RETENTION_DAYS, UPDATES_CONSENT_VERSION, UPDATES_MAX_SUBSCRIBERS } from '@/lib/updates';
+import { UNCONFIRMED_RETENTION_DAYS, UPDATES_CONSENT_VERSION, UPDATES_MAX_SUBSCRIBERS } from '@/lib/updates';
 import { POST } from './route';
 
 const mockSql = vi.mocked(sql) as unknown as ReturnType<typeof vi.fn>;
 const sendMock = vi.mocked(sendEmail);
+const slotMock = vi.mocked(reserveEmailSlot);
 const ID = '123e4567-e89b-42d3-a456-426614174000';
 const errorLog = vi.spyOn(console, 'error');
 
@@ -37,6 +40,7 @@ beforeEach(() => {
   afterCallbacks.length = 0;
   mockSql.mockReset();
   sendMock.mockReset();
+  slotMock.mockReset().mockResolvedValue(true);
   errorLog.mockReset();
   errorLog.mockImplementation(() => {});
 });
@@ -77,11 +81,11 @@ describe('POST /api/updates', () => {
   });
 
   it('stores a normalised email with the consent version and cap, and sends once for a new row', async () => {
-    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]).mockResolvedValueOnce([{ n: 0 }]).mockResolvedValueOnce([]);
+    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]).mockResolvedValueOnce([]);
     sendMock.mockResolvedValue({ sent: true });
     const res = await post({ email: '  A@B.CO ' });
     expect(res.status).toBe(204);
-    expect(mockSql).toHaveBeenCalledTimes(4);
+    expect(mockSql).toHaveBeenCalledTimes(3);
     const upsert = mockSql.mock.calls[1];
     expect(upsert.slice(1)).toEqual(['a@b.co', UPDATES_CONSENT_VERSION, UPDATES_MAX_SUBSCRIBERS, 'a@b.co']);
     expect(sendMock).toHaveBeenCalledTimes(1);
@@ -89,7 +93,7 @@ describe('POST /api/updates', () => {
     expect(arg.to).toBe('a@b.co');
     expect(arg.subject).toBe('Confirm your Rx Abroad updates');
     expect(arg.headers).toHaveProperty('List-Unsubscribe');
-    const last = mockSql.mock.calls[3];
+    const last = mockSql.mock.calls[2];
     expect((last[0] as string[]).join('?')).toContain('confirm_sent_on = current_date');
     expect(last.slice(1)).toEqual([ID]);
   });
@@ -105,36 +109,39 @@ describe('POST /api/updates', () => {
   });
 
   it('sends again the next day while unconfirmed', async () => {
-    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: false }]).mockResolvedValueOnce([{ n: 3 }]).mockResolvedValueOnce([]);
+    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: false }]).mockResolvedValueOnce([]);
     sendMock.mockResolvedValue({ sent: true });
     expect((await post({ email: 'a@b.co' })).status).toBe(204);
     expect(sendMock).toHaveBeenCalledTimes(1);
   });
 
   it('sends nothing once the daily cap is reached', async () => {
-    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]).mockResolvedValueOnce([{ n: EMAIL_DAILY_CAP }]);
+    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]);
+    slotMock.mockResolvedValue(false);
     expect((await post({ email: 'a@b.co' })).status).toBe(204);
+    expect(slotMock).toHaveBeenCalledTimes(1);
     expect(sendMock).not.toHaveBeenCalled();
-    expect(mockSql).toHaveBeenCalledTimes(3);
+    expect(mockSql).toHaveBeenCalledTimes(2);
   });
 
   it('does not record a send that failed', async () => {
-    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]).mockResolvedValueOnce([{ n: 0 }]);
+    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]);
     sendMock.mockResolvedValue({ sent: false });
     expect((await post({ email: 'a@b.co' })).status).toBe(204);
-    expect(mockSql).toHaveBeenCalledTimes(3);
+    expect(mockSql).toHaveBeenCalledTimes(2);
   });
 
   it('sends nothing without a token secret', async () => {
     delete process.env.UPDATES_TOKEN_SECRET;
-    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]).mockResolvedValueOnce([{ n: 0 }]);
+    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]);
     expect((await post({ email: 'a@b.co' })).status).toBe(204);
     expect(sendMock).not.toHaveBeenCalled();
-    expect(mockSql).toHaveBeenCalledTimes(3);
+    expect(mockSql).toHaveBeenCalledTimes(2);
+    expect(slotMock).not.toHaveBeenCalled();
   });
 
   it('replies before the cap check, send or update run', async () => {
-    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]).mockResolvedValueOnce([{ n: 0 }]).mockResolvedValueOnce([]);
+    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]).mockResolvedValueOnce([]);
     sendMock.mockResolvedValue({ sent: true });
     const res = await POST(
       new Request('http://localhost/api/updates', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: 'a@b.co' }) }),
@@ -147,7 +154,8 @@ describe('POST /api/updates', () => {
   });
 
   it('scrubs the address when the after() work fails', async () => {
-    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]).mockRejectedValueOnce(new Error('bad (email)=(a@b.co)'));
+    mockSql.mockResolvedValueOnce([]).mockResolvedValueOnce([{ id: ID, is_new: true }]);
+    slotMock.mockRejectedValue(new Error('bad (email)=(a@b.co)'));
     expect((await post({ email: 'a@b.co' })).status).toBe(204);
     expect(errorLog).toHaveBeenCalled();
     for (const call of errorLog.mock.calls) for (const arg of call) expect(String(arg)).not.toContain('a@b.co');

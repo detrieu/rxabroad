@@ -15,3 +15,24 @@ If you didn't ask for this, ignore this email. We'll delete your address in 30 d
 Leave the list: https://example.com/updates/leave?t=CCC.DDD",
 }
 `;
+
+exports[`tripReminderEmail > matches the snapshot 1`] = `
+{
+  "html": "<p>Your trip departs on Mar 15, 2027.</p>
+<p>Japan: apply by Feb 23, 2027.</p>
+<p>Open your trip to see what to apply for:</p>
+<p><a href="https://example.com/my-meds">https://example.com/my-meds</a></p>
+<p>To stop these emails:</p>
+<p><a href="https://example.com/trip-emails/off?t=AAA.BBB">https://example.com/trip-emails/off?t=AAA.BBB</a></p>",
+  "subject": "Permit deadline for your trip to Japan",
+  "text": "Your trip departs on Mar 15, 2027.
+
+Japan: apply by Feb 23, 2027.
+
+Open your trip to see what to apply for:
+https://example.com/my-meds
+
+To stop these emails:
+https://example.com/trip-emails/off?t=AAA.BBB",
+}
+`;
