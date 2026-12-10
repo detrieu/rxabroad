@@ -52,6 +52,14 @@ describe('ruleFingerprint', () => {
     expect(ruleFingerprint(drug({ note: 'other', brand: 'B' }), 'JP', carry({ text: 'new', source: 'x', checkedAt: '2027-01-01' }))).toBe(base);
   });
 
+  it('changes with a yes/no permit, not with free-text rule fields', () => {
+    const base = ruleFingerprint(drug(), 'JP', carry({ permit: true, maxSupply: 'One month', documents: 'A copy of the prescription' }));
+    expect(ruleFingerprint(drug(), 'JP', carry({ permit: false, maxSupply: 'One month', documents: 'A copy of the prescription' }))).not.toBe(base);
+    expect(ruleFingerprint(drug(), 'JP', carry({ permit: true, maxSupply: 'One months', documents: 'A copy of your prescription' }))).toBe(base);
+    const phrase = ruleFingerprint(drug(), 'JP', carry({ permit: 'Yes, above one month' }));
+    expect(ruleFingerprint(drug(), 'JP', carry({ permit: 'Yes, above 1 month' }))).toBe(phrase);
+  });
+
   it('gives null for a hidden country', () => {
     const hidden = ALL.find((c) => c.hidden)!;
     expect(ruleFingerprint(drug(), hidden.code, carry())).toBeNull();

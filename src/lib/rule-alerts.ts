@@ -13,11 +13,13 @@ export const RULE_ALERT_MAX_PAIRS = 50;
 export const RULE_ALERT_MAX_SENDS = 40;
 
 /**
- * Rule fields that change what the traveler is told. Prose and bookkeeping (text, source, checkedAt, thresholdPct) are left out.
+ * Structured rule fields that change what the traveler is told. Free text is left out, so rewording or fixing a typo
+ * never emails anyone: text, source, checkedAt, thresholdPct, maxSupply, documents, and `permit` when it is a phrase
+ * (see ruleFingerprint). A change in paperwork reaches travelers through `verdict`, which the pharmacist sets.
  * Changing this list, or the payload shape in ruleFingerprint, changes every fingerprint. Re-baseline in the same deploy
  * (`truncate public.rule_fingerprints`), or every traveler with a dated trip gets an email.
  */
-export const RULE_FIELDS = ['verdict', 'permit', 'maxSupply', 'maxDays', 'applyDaysBefore', 'thresholdMg', 'thresholdNeeds', 'documents'] as const;
+export const RULE_FIELDS = ['verdict', 'permit', 'maxDays', 'applyDaysBefore', 'thresholdMg', 'thresholdNeeds'] as const;
 
 export type CarryFor = (drug: Drug, code: CountryCode, entry: CountryEntry) => CarryRuleResult;
 
@@ -51,6 +53,8 @@ export function ruleFingerprint(drug: Drug, code: string, carryFor: CarryFor = c
     rule = {};
     const source = result.rule as Record<string, unknown>;
     for (const f of RULE_FIELDS) if (source[f] !== undefined) rule[f] = source[f];
+    // `permit` is Yes/No or a phrase; only the Yes/No counts.
+    if (typeof rule.permit !== 'boolean') delete rule.permit;
   }
   // Changing this payload shape changes every fingerprint: re-baseline as noted at RULE_FIELDS.
   const payload = stableStringify({ status: entry.status, kind: result.kind, caution: result.caution ?? null, rule });
