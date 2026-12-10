@@ -17,7 +17,9 @@ export type DueCountry = { code: CountryCode; applyBy: string; kind: string };
 export type DueEmail = { tripId: string; userId: string; depart: string; countries: DueCountry[] };
 export type RuleFor = (drugId: string, code: CountryCode) => Rule | undefined;
 
-export const reminderKind = (daysBefore: number, code: string) => `apply-${daysBefore}:${code}`;
+/** The deadline date is part of the key, so a trip whose dates move gets reminders for the new deadline. */
+export const reminderKind = (daysBefore: number, code: string, applyByDate: string) =>
+  `apply-${daysBefore}:${code}:${applyByDate}`;
 export const sentKey = (tripId: string, kind: string) => `${tripId} ${kind}`;
 
 /** getDrug + isCountryCode guard, carryRuleFor(drug, code, entryFor(drug, code)); undefined when kind === 'none'. */
@@ -69,7 +71,7 @@ export function selectReminders(
     for (const { code, applyBy: by } of countryDeadlines(trip, ruleFor)) {
       for (const n of REMINDER_DAYS) {
         if (applyBy(by, n) !== input.today) continue;
-        const kind = reminderKind(n, code);
+        const kind = reminderKind(n, code, by);
         if (!input.sent.has(sentKey(trip.id, kind))) countries.push({ code, applyBy: by, kind });
       }
     }

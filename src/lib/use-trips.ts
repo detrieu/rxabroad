@@ -34,6 +34,7 @@ export function useTrips(
   const trips = userId && loaded?.userId === userId ? loaded.trips : null;
   const consented = !!userId && loaded?.userId === userId && loaded.consented;
   const tripEmails = !!userId && loaded?.userId === userId && loaded.tripEmails;
+  const [tripEmailsPending, setTripEmailsPending] = useState(false);
   const [agree, setAgree] = useState(false);
   const setTrips = useCallback(
     (update: (list: Trip[]) => Trip[]) => setLoaded((prev) => (prev ? { ...prev, trips: update(prev.trips) } : prev)),
@@ -156,16 +157,20 @@ export function useTrips(
   }
 
   async function setTripEmails(on: boolean) {
+    if (tripEmailsPending) return;
+    setTripEmailsPending(true);
     try {
       await (on ? giveTripEmailsConsent() : withdrawTripEmailsConsent());
       setLoaded((prev) => (prev ? { ...prev, tripEmails: on } : prev));
     } catch {
       toast.error('Could not change trip emails');
+    } finally {
+      setTripEmailsPending(false);
     }
   }
 
   return {
     isPending, userId, trips, consented, agree, setAgree, active, activeId, name, setName, saveState,
-    open, startNew, saveAsNew, remove, withdraw, tripEmails, setTripEmails,
+    open, startNew, saveAsNew, remove, withdraw, tripEmails, tripEmailsPending, setTripEmails,
   };
 }

@@ -82,7 +82,7 @@ describe('GET /api/cron/trip-reminders', () => {
     expect(msg.text).not.toContain(med);
     const insert = mockSql.mock.calls[2];
     expect((insert[0] as string[]).join('?')).toContain('insert into public.trip_reminders_sent');
-    expect(insert.slice(1)).toEqual([T1, ['apply-30:JP']]);
+    expect(insert.slice(1)).toEqual([T1, ['apply-30:JP:2027-02-23']]);
   });
 
   it('stops sending when the cap is reached', async () => {

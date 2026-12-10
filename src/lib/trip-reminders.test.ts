@@ -21,8 +21,8 @@ const select = (today: string, over: Partial<Parameters<typeof selectReminders>[
 
 describe('selectReminders', () => {
   it('is due 30 and 14 days before the deadline', () => {
-    expect(select('2027-01-24')[0].countries).toEqual([{ code: 'JP', applyBy: '2027-02-23', kind: 'apply-30:JP' }]);
-    expect(select('2027-02-09')[0].countries).toEqual([{ code: 'JP', applyBy: '2027-02-23', kind: 'apply-14:JP' }]);
+    expect(select('2027-01-24')[0].countries).toEqual([{ code: 'JP', applyBy: '2027-02-23', kind: 'apply-30:JP:2027-02-23' }]);
+    expect(select('2027-02-09')[0].countries).toEqual([{ code: 'JP', applyBy: '2027-02-23', kind: 'apply-14:JP:2027-02-23' }]);
   });
 
   it('is not due 29 or 15 days before', () => {
@@ -31,8 +31,17 @@ describe('selectReminders', () => {
   });
 
   it('skips a reminder already sent', () => {
-    const sent = new Set([sentKey('t1', 'apply-30:JP')]);
+    const sent = new Set([sentKey('t1', 'apply-30:JP:2027-02-23')]);
     expect(select('2027-01-24', { sent })).toEqual([]);
+  });
+
+  it('sends again for a new deadline after the trip dates move', () => {
+    // A 30-day reminder went out for the old 2027-02-23 deadline; the trip now departs 2027-03-22 (deadline 2027-03-02).
+    const sent = new Set([sentKey('t1', 'apply-30:JP:2027-02-23')]);
+    const moved = [trip({ depart: '2027-03-22' })];
+    expect(select('2027-01-31', { sent, trips: moved })[0].countries).toEqual([
+      { code: 'JP', applyBy: '2027-03-02', kind: 'apply-30:JP:2027-03-02' },
+    ]);
   });
 
   it('skips a trip that is over', () => {
@@ -73,7 +82,7 @@ describe('selectReminders', () => {
   });
 
   it('formats the kind', () => {
-    expect(reminderKind(30, 'JP')).toBe('apply-30:JP');
+    expect(reminderKind(30, 'JP', '2027-02-23')).toBe('apply-30:JP:2027-02-23');
   });
 });
 
