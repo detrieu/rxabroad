@@ -16,6 +16,24 @@ Leave the list: https://example.com/updates/leave?t=CCC.DDD",
 }
 `;
 
+exports[`ruleChangeEmail > matches the snapshot 1`] = `
+{
+  "html": "<p>Japan: a rule for a medicine on your trip changed on Jan 10, 2027.</p>
+<p>Open your trip to see the current answer:</p>
+<p><a href="https://example.com/my-meds">https://example.com/my-meds</a></p>
+<p>To stop these emails:</p>
+<p><a href="https://example.com/trip-emails/off?t=AAA.BBB">https://example.com/trip-emails/off?t=AAA.BBB</a></p>",
+  "subject": "A rule changed for your trip to Japan",
+  "text": "Japan: a rule for a medicine on your trip changed on Jan 10, 2027.
+
+Open your trip to see the current answer:
+https://example.com/my-meds
+
+To stop these emails:
+https://example.com/trip-emails/off?t=AAA.BBB",
+}
+`;
+
 exports[`tripReminderEmail > matches the snapshot 1`] = `
 {
   "html": "<p>Your trip departs on Mar 15, 2027.</p>

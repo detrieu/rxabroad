@@ -53,3 +53,30 @@ ${links.stopUrl}`;
   ].join('\n');
   return { subject, text, html };
 }
+
+/** The rule-change alert. Names countries and dates only: never a medicine, a status, the rule or the trip's name. */
+export function ruleChangeEmail(
+  alert: { countries: { code: string; changedOn: string }[] },
+  links: { myMedsUrl: string; stopUrl: string },
+): { subject: string; text: string; html: string } {
+  const name = (code: string) => getCountry(code)?.name ?? code;
+  const first = name(alert.countries[0].code);
+  const n = alert.countries.length;
+  const subject = `A rule changed for your trip to ${first}${n > 1 ? ` and ${n - 1} more` : ''}`;
+  const lines = alert.countries.map((c) => `${name(c.code)}: a rule for a medicine on your trip changed on ${formatDate(c.changedOn)}.`);
+  const text = `${lines.join('\n')}
+
+Open your trip to see the current answer:
+${links.myMedsUrl}
+
+To stop these emails:
+${links.stopUrl}`;
+  const html = [
+    ...lines.map((l) => `<p>${escapeHtml(l)}</p>`),
+    `<p>Open your trip to see the current answer:</p>`,
+    `<p>${link(links.myMedsUrl)}</p>`,
+    `<p>To stop these emails:</p>`,
+    `<p>${link(links.stopUrl)}</p>`,
+  ].join('\n');
+  return { subject, text, html };
+}
