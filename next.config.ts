@@ -42,6 +42,15 @@ const nextConfig: NextConfig = {
           { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=()' },
         ],
       },
+      // Share images render on first request and change only with a deploy (each deploy starts a fresh CDN cache).
+      // Next sends them with max-age=0, so without this the CDN would send every request back to the function.
+      {
+        source: '/drug/:id/:slug/opengraph-image',
+        headers: [
+          { key: 'Vercel-CDN-Cache-Control', value: 'max-age=31536000' },
+          { key: 'Cache-Control', value: 'public, max-age=86400' },
+        ],
+      },
       // The service worker must never be served stale, or a fix to it could take days to reach people.
       {
         source: '/sw.js',
