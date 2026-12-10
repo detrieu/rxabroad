@@ -23,7 +23,7 @@ interface TripsPanelProps {
 export function TripsPanel({ meds, dests, setMeds, setDests }: TripsPanelProps) {
   const {
     isPending, userId, trips, consented, agree, setAgree, active, activeId, name, setName, saveState,
-    open, startNew, saveAsNew, remove, withdraw,
+    open, startNew, saveAsNew, remove, withdraw, tripEmails, tripEmailsPending, setTripEmails,
   } = useTrips(meds, dests, setMeds, setDests);
 
   const heading = (
@@ -79,7 +79,7 @@ export function TripsPanel({ meds, dests, setMeds, setDests }: TripsPanelProps) 
             <label className="mt-3 flex items-start gap-2.5 text-sm leading-snug">
               <Checkbox checked={agree} onCheckedChange={(v) => setAgree(v === true)} className="mt-0.5" />
               <span>
-                I agree that Rx Abroad stores the medicines in my trips with my account, to show them to me. I can
+                I agree that Rx Abroad stores the medicines in my trips with my account, to show them to me and, if I turn on trip emails, to work out permit deadlines. I can
                 delete them at any time. <Link href="/privacy#health" className="text-primary underline underline-offset-4">Privacy</Link>
               </span>
             </label>
@@ -120,6 +120,18 @@ export function TripsPanel({ meds, dests, setMeds, setDests }: TripsPanelProps) 
               </li>
             ))}
           </ul>
+        </div>
+      )}
+
+      {consented && trips && trips.length > 0 && (
+        <div className="mt-4">
+          <label className="flex items-start gap-2.5 text-sm leading-snug">
+            <Checkbox checked={tripEmails} disabled={tripEmailsPending} onCheckedChange={(v) => setTripEmails(v === true)} className="mt-0.5" />
+            <span>Email me before permit deadlines on my saved trips. Rx Abroad uses the medicines in my trips to work out the deadlines.</span>
+          </label>
+          <p className="text-muted-foreground mt-1 text-xs">
+            Sent to the email on your account. Emails name the country and date, never your medicines.
+          </p>
         </div>
       )}
 

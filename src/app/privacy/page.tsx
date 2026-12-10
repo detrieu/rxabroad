@@ -48,10 +48,16 @@ export default function PrivacyPage() {
             6(1)(b)).
           </li>
           <li id="health">
-            <strong>Saved trips</strong> (optional). Each trip&apos;s name, destinations and medicine list. A medicine
+            <strong>Saved trips</strong> (optional). Each trip&apos;s name, destinations, medicine list, and its departure date and trip length if you add them. A medicine
             list is health data, so we store it only after you tick the consent box, and use it only to show your trips
-            back to you. Basis: providing the service (art. 6(1)(b)) and your explicit consent (art. 9(2)(a)). You can
+            back to you and, if you turn on trip emails, to work out permit deadlines for them. Basis: providing the service (art. 6(1)(b)) and your explicit consent (art. 9(2)(a)). You can
             withdraw consent at any time on the My Meds page, which deletes all your trips.
+          </li>
+          <li id="trip-emails">
+            <strong>Trip emails</strong> (optional). If you turn them on, we email the address on your account before
+            permit deadlines on your saved trips. To find the deadlines, we check the medicines in each trip against each
+            destination&apos;s rules. The emails name countries and dates, never your medicines. Basis: your
+            consent (art. 6(1)(a)). You can turn them off on My Meds or from the link in every email.
           </li>
           <li>
             <strong>Reports.</strong> When you use Report a problem, we keep the medicine, the country and your message,
@@ -162,7 +168,7 @@ export default function PrivacyPage() {
           <li><strong>Identifiers</strong>, like your email address: from you or Google, to run your account and the updates list.</li>
           <li>
             <strong>Sensitive personal information</strong>, namely the medicines in your saved trips: from you, only to
-            show your trips back to you. We don&apos;t use it to infer anything about you.
+            show your trips back to you and, if you turn on trip emails, to work out permit deadlines. We don&apos;t use it to infer anything about you.
           </li>
           <li><strong>Internet activity</strong>, like server logs: to keep the site working and secure.</li>
         </ul>

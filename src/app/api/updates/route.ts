@@ -1,10 +1,10 @@
 import { after } from 'next/server';
 import { sql } from '@/lib/db';
+import { reserveEmailSlot } from '@/lib/email/cap';
 import { sendEmail } from '@/lib/email/send';
 import { subscriberLinks, unsubscribeHeaders } from '@/lib/email/links';
 import { confirmEmail } from '@/lib/email/templates';
 import {
-  EMAIL_DAILY_CAP,
   normaliseEmail,
   UNCONFIRMED_RETENTION_DAYS,
   UPDATES_CONSENT_VERSION,
@@ -24,15 +24,12 @@ const scrub = (err: unknown, email: string) => (err instanceof Error ? err.messa
 
 async function sendConfirmation(id: string, email: string) {
   try {
-    const [{ n }] = (await sql`select count(*)::int as n from public.update_subscribers
-      where confirm_sent_on = current_date`) as { n: number }[];
-    if (n >= EMAIL_DAILY_CAP) return;
-
     const links = subscriberLinks(id);
     if (!links) {
       console.error('email not sent: no token secret');
       return;
     }
+    if (!(await reserveEmailSlot())) return;
     const { sent } = await sendEmail({ to: email, ...confirmEmail(links), headers: unsubscribeHeaders(links.oneClickUrl) });
     if (sent) await sql`update public.update_subscribers set confirm_sent_on = current_date where id = ${id}`;
   } catch (err) {
