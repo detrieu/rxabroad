@@ -135,6 +135,12 @@ registries: `rxnav.nlm.nih.gov`, `api.fda.gov`, `health-products.canada.ca`, `da
 `base-donnees-publique.medicaments.gouv.fr`, `isd.digital.nhs.uk`, `mhraproducts4853.search.windows.net`, `www.mhlw.go.jp`, `portal.bfarm.de`, `auth.bfarm.de`, `registros.cofepris.gob.mx`, `api.aifa.gov.it`, `cima.aemps.es`, `titck.gov.tr`, `www.titck.gov.tr`, `dichvucong.dav.gov.vn`, `api.eris.efda.gov.et`, `www.efda.gov.et`, `extranet.infarmed.pt`, `www.ammps.gov.ma`, `www.geneesmiddeleninformatiebank.nl`, `www.hpra.ie`, `nedrug.mfds.go.kr`, `shafafiyaportal.doh.gov.ae`, `r4.ontoserver.csiro.au` and `api.prod.legislation.gov.au`, plus the default package
 list. If a run reports HTTP 403 from a registry, check that list first.
 
+**Going live.** `node scripts/go-live-check.mjs <CC>` checks a hidden country, with no network. Every country needs
+ruled carry rules (a source and a date on the Rx default, the OTC default and, if any entry is CONTROLLED, the controlled
+rule). An entry-rules country also needs every medicine ruled with a source and a reviewed date. A full country needs its
+banned and controlled entries sourced and 90% of its medicines ruled with a source. Exit 0 means ready. Going live is a
+manual step: set `hidden: false` in `src/data/countries.ts`.
+
 **Live lookup.** `GET /api/rxnorm/resolve?q=<name>` (`src/app/api/rxnorm/resolve/route.ts`, logic in
 `src/lib/rxnorm.ts`) resolves a US medicine name to its ingredients and maps them to formulary drugs through
 each drug's `rxcui`. RxNorm allows browser calls and needs no key, so this route isn't hiding a secret: it
@@ -154,6 +160,7 @@ local match. The route is excluded from the Clerk matcher in `src/proxy.ts`, so 
 | `src/lib/auth.ts`, `src/lib/db.ts`, `db/migrations/` | Clerk user helper, Neon database client, schema |
 | `src/lib/rxnorm.ts`, `src/app/api/rxnorm/resolve/` | US name lookup through RxNorm |
 | `scripts/verify/` | Registry verifiers: `run.mjs`, shared `lib.mjs`, one adapter per country |
+| `scripts/go-live-check.mjs` | Read-only check that a hidden country is ready to show |
 | `scripts/confidence-report.mjs` | Rebuilds `research/confidence-by-country.md` |
 | `research/verification/` | Evidence and mismatches from the last verifier run, per country |
 | `scripts/extract-data.mjs` | One-time import from the original single-file prototype |

@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
-  COUNTRIES, DRUGS, bannerNote, entryFor, entryForCountry, getCountryBySlug, getDrug, hasName, isInProgress,
+  COUNTRIES, bannerNote, entryFor, entryForCountry, getCountryBySlug, getDrug, hasName, isInProgress,
 } from '@/data';
 import { STATUS_DESCRIPTION } from '@/data/status';
 import { CAUTION_TEXT, carryRuleFor, hasCarryAnswer } from '@/data/carry-rules';
@@ -11,6 +11,7 @@ import { drugInCountryMeta, ruleCheckedLine } from '@/lib/carry-page';
 import { REVIEWED, TIPS, evidenceFor, whatWasChecked } from '@/lib/evidence';
 import { isIndexable } from '@/lib/indexing';
 import { drugInCountryJsonLd } from '@/lib/json-ld';
+import { drugCountryStaticParams } from '@/lib/static-params';
 import { cn } from '@/lib/utils';
 import { AddMedButton } from '@/components/AddMedButton';
 import { BRINGING_ANCHOR, hasBringingGuide } from '@/components/BringingGuide';
@@ -30,7 +31,7 @@ import { formatDate } from '@/lib/dates';
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return DRUGS.flatMap((d) => COUNTRIES.map((c) => ({ id: d.id, slug: c.slug })));
+  return drugCountryStaticParams();
 }
 
 async function load(params: PageProps<'/drug/[id]/[slug]'>['params']) {

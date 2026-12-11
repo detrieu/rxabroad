@@ -12,13 +12,19 @@
 //   --force       replace the sheet even when it holds the pharmacist's marks. Without it, a sheet with a
 //                 decision, brand, status, note or reviewed cell filled in (or one that can't be read) is never replaced.
 //
-// This calls the registry, so only a person runs it, never an agent. Only countries whose adapter has
-// discover() work: ES and IT so far.
+// Two modes:
+//   registry      the country has a registry adapter with discover() (ES and IT so far). This calls the registry,
+//                 so only a person runs it, never an agent.
+//   entry-rules   the country is `kind: 'entry-rules'` in src/data/countries.ts. It makes no outside call, so an
+//                 agent may run it. Default scope is a missing or UNCONFIRMED entry (low confidence doesn't count).
+//                 Rows have no registry columns, and `brand` is prefilled as "Not known", which shows as "Local brand
+//                 not checked yet". That prefilled value is not a mark. The pharmacist fills `status` from the
+//                 national law, plus `source_url` (the law or official page) and `reviewed`.
 //
 // Writes research/proposals/<CC>.csv, replacing a sheet with no marks on it. The output is deterministic:
 // same registry answers and same day give the same bytes.
 //
-// Columns (the pharmacist fills the last five; everything before is filled in by this script):
+// Columns (the pharmacist fills the last five, and source_url in entry-rules sheets; everything else is filled in by this script):
 //   drugId, generic         the medicine
 //   current_brand/_status/_confidence   what drugs.json says now; apply-proposals refuses the row if it has changed since
 //   candidate_brands        names the registry lists most for this ingredient, for context
@@ -40,6 +46,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ADAPTERS, ROOT, createClient, loadAdapter, loadDrugs } from './verify/lib.mjs';
+import { loadTs } from './load-ts.mjs';
 import { hasDiscover, markedRows, proposeRows, toCsv } from './proposals/lib.mjs';
 
 const args = process.argv.slice(2);
@@ -50,15 +57,22 @@ const all = args.includes('--all');
 const candidates = args.includes('--candidates');
 const force = args.includes('--force');
 
-if (!ADAPTERS[code]) {
-  console.error(`Usage: node scripts/propose.mjs <${Object.keys(ADAPTERS).join('|')}> [drugId] [--candidates] [--all] [--force]`);
-  process.exit(1);
-}
+const { COUNTRIES } = await loadTs('src/data/countries.ts');
+const country = COUNTRIES.find((c) => c.code === code);
+const entryRules = country?.kind === 'entry-rules';
 
-const adapter = await loadAdapter(code);
-if (!hasDiscover(adapter)) {
-  console.error(`${code}: the ${adapter.registry.name} adapter has no discover() yet, so there is nothing to propose. Only ES and IT have one.`);
-  process.exit(2);
+let adapter = null;
+if (!entryRules) {
+  if (!ADAPTERS[code]) {
+    const codes = [...Object.keys(ADAPTERS), ...COUNTRIES.filter((c) => c.kind === 'entry-rules').map((c) => c.code)];
+    console.error(`Usage: node scripts/propose.mjs <${codes.join('|')}> [drugId] [--candidates] [--all] [--force]`);
+    process.exit(1);
+  }
+  adapter = await loadAdapter(code);
+  if (!hasDiscover(adapter)) {
+    console.error(`${code}: the ${adapter.registry.name} adapter has no discover() yet, so there is nothing to propose. Only ES and IT have one.`);
+    process.exit(2);
+  }
 }
 
 const drugs = loadDrugs();
@@ -72,7 +86,7 @@ const sheet = path.join(dir, `${code}.csv`);
 if (!force && fs.existsSync(sheet)) {
   let marked;
   try {
-    marked = markedRows(fs.readFileSync(sheet, 'utf8'));
+    marked = markedRows(fs.readFileSync(sheet, 'utf8'), { entryRules });
   } catch {
     marked = 'some'; // unreadable: treated as marked
   }
@@ -82,9 +96,9 @@ if (!force && fs.existsSync(sheet)) {
   }
 }
 
-await adapter.open({ createClient });
+if (!entryRules) await adapter.open({ createClient });
 const today = new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD, local time
-const { rows, notes, outOfScope } = await proposeRows({ adapter, drugs, code, drugId, all, candidates, today });
+const { rows, notes, outOfScope } = await proposeRows({ adapter, drugs, code, drugId, all, candidates, today, entryRules });
 if (outOfScope) {
   console.error(`${drugId} is out of scope for ${code}: pass --all, or --candidates for a hidden drug.`);
   process.exit(1);

@@ -1,7 +1,8 @@
 export type CountryCode =
   | 'US' | 'GB' | 'CA' | 'DE' | 'FR' | 'MX' | 'IN'
   | 'ET' | 'JP' | 'VN' | 'SG' | 'MA' | 'PT' | 'TR' | 'IT' | 'ES'
-  | 'NL' | 'IE' | 'AU' | 'KR' | 'AE';
+  | 'NL' | 'IE' | 'AU' | 'KR' | 'AE'
+  | 'ID' | 'GR';
 
 export type Status =
   | 'OTC' | 'RX' | 'MIXED' | 'PHARMACY'

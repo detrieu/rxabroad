@@ -8,9 +8,10 @@ import { cn } from '@/lib/utils';
 /**
  * Each destination's name for itself (endonym), in its main language and script. Where it's spelled the same
  * as the English name already on the ring (United States, United Kingdom, Canada, France, Portugal, Türkiye),
- * the stamp shows just the plane instead of repeating it.
+ * the stamp shows just the plane instead of repeating it. A country with no entry here (no sourced endonym yet)
+ * also shows just the plane.
  */
-const ENDONYM: Record<CountryCode, { text: string; lang: string }> = {
+const ENDONYM: Partial<Record<CountryCode, { text: string; lang: string }>> = {
   US: { text: 'United States', lang: 'en' },
   GB: { text: 'United Kingdom', lang: 'en' },
   CA: { text: 'Canada', lang: 'en' },
@@ -41,7 +42,7 @@ const ENDONYM: Record<CountryCode, { text: string; lang: string }> = {
 export function PassportStamp({ country, leg, legs, className }: { country: Country; leg?: number; legs?: number; className?: string }) {
   const id = useId().replace(/:/g, '');
   const endonym = ENDONYM[country.code];
-  const showEndonym = endonym.text.toLocaleLowerCase() !== country.name.toLocaleLowerCase();
+  const showEndonym = !!endonym && endonym.text.toLocaleLowerCase() !== country.name.toLocaleLowerCase();
   const bottom = legs && legs > 1 && leg ? `Arrival · Leg ${leg}` : '★ Arrival ★';
 
   return (
@@ -70,7 +71,7 @@ export function PassportStamp({ country, leg, legs, className }: { country: Coun
       </svg>
       <div className="absolute inset-[24%] flex flex-col items-center justify-center gap-0.5 text-center">
         <PlaneIcon className={cn('-rotate-45', showEndonym ? 'size-4' : 'size-7')} strokeWidth={2.25} />
-        {showEndonym && (
+        {showEndonym && endonym && (
           <span lang={endonym.lang} className="font-heading text-[0.78rem] leading-[1.1] font-bold text-balance">
             {endonym.text}
           </span>

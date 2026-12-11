@@ -10,13 +10,17 @@ export const COLUMNS = [
   'decision', 'brand', 'status', 'note', 'reviewed',
 ];
 
+export const NOT_KNOWN = 'Not known';
+
 export const hasDiscover = (adapter) => typeof adapter?.discover === 'function';
 
-/** Default scope: entry missing, UNCONFIRMED or low confidence. `all` drops that filter. Hidden drugs only with `candidates`. */
-export function inScope(drug, code, { all = false, candidates = false } = {}) {
+/** Default scope: entry missing, UNCONFIRMED or low confidence (with `entryRules`: missing or UNCONFIRMED only).
+ *  `all` drops that filter. Hidden drugs only with `candidates`. */
+export function inScope(drug, code, { all = false, candidates = false, entryRules = false } = {}) {
   if (drug.hidden) return candidates;
   if (all) return true;
   const entry = drug.countries?.[code];
+  if (entryRules) return !entry || entry.status === 'UNCONFIRMED';
   return !entry || entry.status === 'UNCONFIRMED' || entry.confidence === 'low';
 }
 
@@ -44,16 +48,44 @@ export function buildRow({ drug, code, result, discovered }) {
   };
 }
 
-/** Runs discover for each drug in scope, sorted by drugId (plain < comparison, not localeCompare). */
-export async function proposeRows({ adapter, drugs, code, drugId, all, candidates, today }) {
+/** One sheet row for an entry-rules country: no registry, so the registry columns are blank and `brand` is prefilled
+ *  as NOT_KNOWN. The pharmacist fills status, source_url and reviewed. */
+export function buildEntryRulesRow({ drug, code, discovered }) {
+  const entry = drug.countries?.[code];
+  return {
+    drugId: drug.id,
+    generic: drug.generic,
+    current_brand: entry?.brand ?? '',
+    current_status: entry?.status ?? '',
+    current_confidence: entry?.confidence ?? '',
+    candidate_brands: '',
+    registry_status: '',
+    suggested_status: '',
+    local_name: '',
+    source_url: '',
+    discovered,
+    decision: '',
+    brand: NOT_KNOWN,
+    status: '',
+    note: '',
+    reviewed: '',
+  };
+}
+
+/** Runs discover for each drug in scope, sorted by drugId (plain < comparison, not localeCompare).
+ *  With `entryRules` it never touches `adapter` (which may be null) and builds blank-registry rows. */
+export async function proposeRows({ adapter, drugs, code, drugId, all, candidates, today, entryRules = false }) {
   const notes = [];
   const rows = [];
   let pool = [...drugs].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   if (drugId) {
     pool = pool.filter((d) => d.id === drugId);
-    if (pool.length && !inScope(pool[0], code, { all, candidates })) return { rows: [], notes, outOfScope: true };
+    if (pool.length && !inScope(pool[0], code, { all, candidates, entryRules })) return { rows: [], notes, outOfScope: true };
   } else {
-    pool = pool.filter((d) => inScope(d, code, { all, candidates }));
+    pool = pool.filter((d) => inScope(d, code, { all, candidates, entryRules }));
+  }
+  if (entryRules) {
+    return { rows: pool.map((drug) => buildEntryRulesRow({ drug, code, discovered: today })), notes, outOfScope: false };
   }
   // One drug at a time, so the client's throttle holds.
   for (const drug of pool) {
@@ -120,9 +152,14 @@ export function parseSheet(text) {
 
 const MARK_COLUMNS = ['decision', 'brand', 'status', 'note', 'reviewed'];
 
-/** How many data rows of a sheet carry the pharmacist's marks (a non-blank decision, brand, status, note or reviewed). Throws on an unreadable sheet. */
-export function markedRows(text) {
-  return parseSheet(text).filter((r) => MARK_COLUMNS.some((c) => r[c].trim() !== '')).length;
+/** How many data rows of a sheet carry the pharmacist's marks (a non-blank decision, brand, status, note or reviewed). Throws on an unreadable sheet.
+ *  With `entryRules`, a brand that is exactly NOT_KNOWN (the prefilled value) is not a mark. */
+export function markedRows(text, { entryRules = false } = {}) {
+  const isMark = (r, c) => {
+    const v = r[c].trim();
+    return entryRules && c === 'brand' && v === NOT_KNOWN ? false : v !== '';
+  };
+  return parseSheet(text).filter((r) => MARK_COLUMNS.some((c) => isMark(r, c))).length;
 }
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
