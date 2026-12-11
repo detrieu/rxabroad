@@ -1,8 +1,8 @@
 // Writes the pharmacist's decisions from a proposal sheet into src/data/drugs.json.
 //
-// Usage: node scripts/apply-proposals.mjs <CC> [--drugs <path>] [--write]
+// Usage: node scripts/apply-proposals.mjs <CC> [--drugs <path>] [--sheet <path>] [--write]
 //
-// Reads research/proposals/<CC>.csv (made by scripts/propose.mjs). Without --write this is a dry run:
+// Reads research/proposals/<CC>.csv (made by scripts/propose.mjs), or the file given with --sheet. Without --write this is a dry run:
 // it prints what would change and writes nothing.
 //
 // Decision rules, per row:
@@ -11,6 +11,8 @@
 //   approve          needs `brand`; status is `status`, else `suggested_status`
 //   edit             needs both `brand` and `status`
 //   anything else    refused
+//
+// `source_url` is the pharmacist's when the script left it empty (entry-rules sheets).
 //
 // Writes these fields of drugs[<drugId>].countries[<CC>]: brand, status, source (source_url),
 // note (the sheet's, else the current one), confidence (medium, or high if it was high), reviewed, and localName when the sheet has one.
@@ -30,19 +32,25 @@ import { applyProposals, formatReport, parseSheet } from './proposals/lib.mjs';
 
 const args = process.argv.slice(2);
 const write = args.includes('--write');
-const flagAt = args.indexOf('--drugs');
-const drugsArg = flagAt >= 0 ? args[flagAt + 1] : undefined;
-const positional = args.filter((a, i) => !a.startsWith('--') && (flagAt < 0 || i !== flagAt + 1));
+const valueOf = (flag) => {
+  const at = args.indexOf(flag);
+  return { at, value: at >= 0 ? args[at + 1] : undefined };
+};
+const { at: drugsAt, value: drugsArg } = valueOf('--drugs');
+const { at: sheetAt, value: sheetArg } = valueOf('--sheet');
+const skip = new Set([drugsAt, sheetAt].filter((i) => i >= 0).map((i) => i + 1));
+const positional = args.filter((a, i) => !a.startsWith('--') && !skip.has(i));
 const code = (positional[0] ?? '').toUpperCase();
-if (!/^[A-Z]{2}$/.test(code) || (flagAt >= 0 && !drugsArg)) {
-  console.error('Usage: node scripts/apply-proposals.mjs <CC> [--drugs <path>] [--write]');
+if (!/^[A-Z]{2}$/.test(code) || (drugsAt >= 0 && !drugsArg) || (sheetAt >= 0 && !sheetArg)) {
+  console.error('Usage: node scripts/apply-proposals.mjs <CC> [--drugs <path>] [--sheet <path>] [--write]');
   process.exit(1);
 }
 const drugsPath = drugsArg ? path.resolve(process.cwd(), drugsArg) : DRUGS_PATH;
 
-const sheetPath = path.join(ROOT, `research/proposals/${code}.csv`);
+const sheetPath = sheetArg ? path.resolve(process.cwd(), sheetArg) : path.join(ROOT, `research/proposals/${code}.csv`);
+const shownSheet = path.relative(ROOT, sheetPath);
 if (!fs.existsSync(sheetPath)) {
-  console.error(`No sheet at research/proposals/${code}.csv`);
+  console.error(`No sheet at ${shownSheet}`);
   process.exit(1);
 }
 

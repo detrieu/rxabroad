@@ -168,3 +168,21 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 | Controlled: bupropion | Semi-controlled here, which limits how pharmacies dispense it. It isn’t on the list of medicines travelers need approval for, so carry your prescription and bring no more than three months’ supply. |  |  |  |  | https://www.ede.gov.ae/en/w/issue-of-permit-to-import-medicines-for-personal-use |  |
 | Controlled: trazodone | Semi-controlled here, which limits how pharmacies dispense it. It isn’t on the list of medicines travelers need approval for, so carry your prescription and bring no more than three months’ supply. |  |  |  |  | https://www.ede.gov.ae/en/w/issue-of-permit-to-import-medicines-for-personal-use |  |
 | Controlled: dextromethorphan | Semi-controlled here, which limits how pharmacies dispense it. It isn’t on the list of medicines travelers need approval for, so carry your prescription and bring no more than three months’ supply. |  |  |  |  | https://www.ede.gov.ae/en/w/issue-of-permit-to-import-medicines-for-personal-use |  |
+
+## Not shown yet
+
+### Indonesia (ID)
+
+| Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
+|---|---|---|---|---|---|---|---|
+| Rx default |  |  |  |  |  |  |  |
+| OTC default |  |  |  |  |  |  |  |
+| Controlled |  |  |  |  |  |  |  |
+
+### Greece (GR)
+
+| Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
+|---|---|---|---|---|---|---|---|
+| Rx default |  |  |  |  |  |  |  |
+| OTC default |  |  |  |  |  |  |  |
+| Controlled |  |  |  |  |  |  |  |

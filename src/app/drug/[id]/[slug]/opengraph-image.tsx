@@ -5,6 +5,8 @@ import type { CountryCode, Drug } from '@/data/types';
 import { shareCard } from '@/lib/share-card';
 import { SITE_NAME } from '@/lib/site';
 import AE from 'country-flag-icons/string/3x2/AE';
+import GR from 'country-flag-icons/string/3x2/GR';
+import ID from 'country-flag-icons/string/3x2/ID';
 import AU from 'country-flag-icons/string/3x2/AU';
 import CA from 'country-flag-icons/string/3x2/CA';
 import DE from 'country-flag-icons/string/3x2/DE';
@@ -26,7 +28,7 @@ import TR from 'country-flag-icons/string/3x2/TR';
 import US from 'country-flag-icons/string/3x2/US';
 import VN from 'country-flag-icons/string/3x2/VN';
 
-const FLAG_SVG = { AE, AU, CA, DE, ES, ET, FR, GB, IE, IN, IT, JP, KR, MA, MX, NL, PT, SG, TR, US, VN } satisfies Record<CountryCode, string>;
+const FLAG_SVG = { AE, AU, CA, DE, ES, ET, FR, GB, GR, ID, IE, IN, IT, JP, KR, MA, MX, NL, PT, SG, TR, US, VN } satisfies Record<CountryCode, string>;
 
 const geist = await readFile(join(process.cwd(), 'src/assets/fonts/Geist-Regular.ttf'));
 const drugs = JSON.parse(await readFile(join(process.cwd(), 'src/data/drugs.json'), 'utf8')) as Drug[];

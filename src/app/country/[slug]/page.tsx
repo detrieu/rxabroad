@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { SearchIcon } from 'lucide-react';
-import { COUNTRIES, DRUGS, bannerNote, entryFor, hasName, getCountryBySlug, isEntryRules, isInProgress, type CountryCode, type Status } from '@/data';
+import { DRUGS, bannerNote, entryFor, hasName, getCountryBySlug, isEntryRules, isInProgress, type CountryCode, type Status } from '@/data';
 import { Button } from '@/components/ui/button';
 import { StatusPill } from '@/components/StatusPill';
 import { EntryBadges } from '@/components/ConfBadge';
@@ -16,12 +16,14 @@ import { CONTAINER } from '@/components/Masthead';
 import { PageHero } from '@/components/PageHero';
 import { JsonLd } from '@/components/JsonLd';
 import { countryJsonLd } from '@/lib/json-ld';
+import { countryIntro } from '@/lib/country-page';
+import { countryStaticParams } from '@/lib/static-params';
 import { PrintButton, SourcesToggle } from '@/components/Toolbar';
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return COUNTRIES.map((c) => ({ slug: c.slug }));
+  return countryStaticParams();
 }
 
 export async function generateMetadata({ params }: PageProps<'/country/[slug]'>): Promise<Metadata> {
@@ -81,8 +83,7 @@ export default async function CountryPage({ params }: PageProps<'/country/[slug]
           </span>
         }
       >
-        What {DRUGS.length} common medicines are sold as in {country.name}, and whether you can buy them over the
-        counter. Take extra care with anything controlled or banned if you&apos;re bringing your own.
+        {countryIntro(country, DRUGS.length)}
       </PageHero>
 
       <div className={CONTAINER}>
