@@ -14,7 +14,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DRUGS = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/drugs.json'), 'utf8'));
+const DRUGS = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/drugs.json'), 'utf8')).filter((d) => !d.hidden);
 const COUNTRY_NAMES = {
   US: 'United States', GB: 'United Kingdom', CA: 'Canada', DE: 'Germany', FR: 'France', MX: 'Mexico',
   IN: 'India', ET: 'Ethiopia', JP: 'Japan', VN: 'Vietnam', SG: 'Singapore', MA: 'Morocco', PT: 'Portugal', TR: 'Türkiye',

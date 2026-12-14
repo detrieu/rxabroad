@@ -7,7 +7,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { STATUS } from '@/data/status';
 import { loadDrugs, saveDrugs, serializeDrugs } from '../verify/lib.mjs';
 import {
-  COLUMNS, NOT_KNOWN, STATUSES, applyProposals, buildEntryRulesRow, buildRow, formatReport, hasDiscover, inScope, markedRows, parseCsv, parseSheet, proposeRows, toCsv,
+  COLUMNS, NOT_KNOWN, STATUSES, applyProposals, buildBlankRow, buildEntryRulesRow, buildRow, formatReport, hasDiscover, inScope, markedRows, parseCsv, parseSheet, proposeRows, toCsv,
 } from './lib.mjs';
 
 const blank = Object.fromEntries(COLUMNS.map((c) => [c, '']));
@@ -373,6 +373,129 @@ describe('entry-rules sheets', () => {
       expect(out).toMatch(/source \(none\) → "https:\/\//);
       expect(out).toContain(`skipped   ${d2.id}: rejected`);
       expect(out).toContain('(dry run');
+      expect(fs.readFileSync(tmpDrugs).equals(bytes)).toBe(true);
+      expect(sha(real)).toBe(before);
+    } finally {
+      fs.rmSync(dir, { recursive: true });
+    }
+  });
+});
+
+describe('new hidden medicines (newOnly and blank)', () => {
+  const hid = (id, countries = {}) => drug(id, countries, { hidden: true });
+  const drugs = [hid('zinc'), drug('shown', {}), hid('alpha', { ES: entry({ status: 'RX', confidence: 'high' }) })];
+
+  it('inScope newOnly takes hidden drugs only, with all and entryRules too', () => {
+    for (const extra of [{}, { all: true }, { entryRules: true }, { candidates: true }]) {
+      expect(inScope(hid('a'), 'ES', { newOnly: true, ...extra })).toBe(true);
+      expect(inScope(drug('a', {}), 'ES', { newOnly: true, ...extra })).toBe(false);
+    }
+    expect(inScope(hid('a', { ES: entry({ status: 'RX', confidence: 'high' }) }), 'ES', { newOnly: true })).toBe(true);
+  });
+
+  it('buildBlankRow has every column, and brand and the registry and pharmacist columns are empty', () => {
+    const r = buildBlankRow({ drug: hid('a', { ES: entry({ brand: 'Cur', status: 'RX', confidence: 'medium' }) }), code: 'ES', discovered: '2026-12-10' });
+    expect(Object.keys(r)).toEqual(COLUMNS);
+    for (const c of ['candidate_brands', 'registry_status', 'suggested_status', 'local_name', 'source_url', 'decision', 'brand', 'status', 'note', 'reviewed']) expect(r[c]).toBe('');
+    expect(r).toMatchObject({ drugId: 'a', current_brand: 'Cur', current_status: 'RX', current_confidence: 'medium', discovered: '2026-12-10' });
+  });
+
+  it('proposeRows with blank never touches the adapter, sorts, and is byte-identical', async () => {
+    const discover = vi.fn();
+    const open = vi.fn();
+    const run = (adapter) => proposeRows({ adapter, drugs, code: 'JP', today: '2026-12-10', newOnly: true, blank: true });
+    const a = await run(null);
+    const b = await run({ discover, open });
+    expect(discover).not.toHaveBeenCalled();
+    expect(open).not.toHaveBeenCalled();
+    expect(a.rows.map((r) => r.drugId)).toEqual(['alpha', 'zinc']);
+    expect(a.rows.every((r) => r.brand === '')).toBe(true);
+    expect(toCsv(a.rows)).toBe(toCsv(b.rows));
+  });
+  it('with entryRules and blank, entryRules wins', async () => {
+    const run = (blank) => proposeRows({ adapter: null, drugs, code: 'ID', today: 't', newOnly: true, entryRules: true, blank });
+    expect(toCsv((await run(true)).rows)).toBe(toCsv((await run(false)).rows));
+  });
+  it('blank without newOnly keeps the full-country scope', async () => {
+    const out = await proposeRows({ adapter: null, drugs, code: 'JP', today: 't', blank: true });
+    expect(out.rows.map((r) => r.drugId)).toEqual(['shown']);
+  });
+  it('a shown drugId is out of scope with newOnly', async () => {
+    expect(await proposeRows({ adapter: null, drugs, code: 'JP', drugId: 'shown', today: 't', newOnly: true, blank: true })).toMatchObject({ rows: [], outOfScope: true });
+  });
+});
+
+describe('markedRows and source_url', () => {
+  const blankRow = (id, over = {}) => ({ ...buildBlankRow({ drug: drug(id, {}), code: 'JP', discovered: 'd' }), ...over });
+  const erRow = (id, over = {}) => ({ ...buildEntryRulesRow({ drug: drug(id, {}), code: 'ID', discovered: 'd' }), ...over });
+  it('counts a source_url alone in a blank sheet', () => {
+    expect(markedRows(toCsv([blankRow('a'), blankRow('b', { source_url: 'https://x.example' })]))).toBe(1);
+    expect(markedRows(toCsv([blankRow('a'), blankRow('b', { source_url: '   ' })]))).toBe(0);
+  });
+  it('counts a source_url alone in an entry-rules sheet', () => {
+    expect(markedRows(toCsv([erRow('a'), erRow('b', { source_url: 'https://x.example' })]), { entryRules: true })).toBe(1);
+  });
+  it('does not count source_url in a registry sheet, even beside a row that found nothing', () => {
+    const found = { registry_status: 'RX', candidate_brands: 'Brand', source_url: 'https://reg.example' };
+    expect(markedRows(toCsv([blankRow('a', found), blankRow('b', { source_url: 'https://reg.example' })]))).toBe(0);
+    expect(markedRows(toCsv([blankRow('a', found), blankRow('b')]))).toBe(0);
+  });
+  it('counts a decision in a registry sheet', () => {
+    const found = { registry_status: 'RX', candidate_brands: 'Brand', source_url: 'https://reg.example' };
+    expect(markedRows(toCsv([blankRow('a', { ...found, decision: 'approve' }), blankRow('b', found)]))).toBe(1);
+  });
+  it('counts a source_url when every registry cell is empty', () => {
+    expect(markedRows(toCsv([blankRow('a', { source_url: 'https://x.example' })]))).toBe(1);
+  });
+});
+
+describe('applyProposals source for BANNED and CONTROLLED', () => {
+  const base = () => [drug('a', {}, { hidden: true }), drug('b', {}, { hidden: true })];
+  const filled = (id, over) => ({ ...buildBlankRow({ drug: drug(id, {}), code: 'JP', discovered: 'd' }), decision: 'approve', brand: 'X', status: 'RX', source_url: '', reviewed: '2026-12-10', ...over });
+  const run = (rows) => applyProposals({ rows, drugs: base(), code: 'JP' }).report;
+  it('refuses BANNED and CONTROLLED with no source on approve and edit', () => {
+    for (const status of ['BANNED', 'CONTROLLED']) {
+      for (const decision of ['approve', 'edit']) {
+        const rep = run([filled('a', { decision, status })]);
+        expect(rep.applied).toHaveLength(0);
+        expect(rep.refused[0].reason).toBe(`${status} needs a source: fill in the source_url column`);
+      }
+    }
+  });
+  it('refuses a status taken from suggested_status, and a whitespace-only source', () => {
+    expect(run([filled('a', { status: '', suggested_status: 'CONTROLLED' })]).refused[0].reason).toContain('CONTROLLED needs a source');
+    expect(run([filled('a', { status: 'BANNED', source_url: '  ' })]).refused[0].reason).toContain('BANNED needs a source');
+  });
+  it('still applies RX and UNCONFIRMED with no source, and runs later rows', () => {
+    const rep = run([filled('a', { status: 'CONTROLLED' }), filled('b', { status: 'RX' })]);
+    expect(rep.refused).toHaveLength(1);
+    expect(rep.applied.map((x) => x.drugId)).toEqual(['b']);
+    expect(run([filled('a', { status: 'UNCONFIRMED' })]).applied).toHaveLength(1);
+  });
+  it('applies BANNED with a source', () => {
+    expect(run([filled('a', { status: 'BANNED', source_url: 'https://law.example' })]).applied).toHaveLength(1);
+  });
+
+  it('CLI dry run on a full country with made-up hidden drugs', () => {
+    const root = process.cwd();
+    const sha = (f) => crypto.createHash('sha1').update(fs.readFileSync(f)).digest('hex');
+    const real = path.join(root, 'src/data/drugs.json');
+    const before = sha(real);
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'blank-'));
+    try {
+      const tmpDrugs = path.join(dir, 'drugs.json');
+      const fake = [drug('testol', {}, { hidden: true }), drug('testtwo', {}, { hidden: true })];
+      fs.writeFileSync(tmpDrugs, serializeDrugs(fake));
+      const bytes = fs.readFileSync(tmpDrugs);
+      const rows = [
+        { ...buildBlankRow({ drug: fake[0], code: 'JP', discovered: 'd' }), decision: 'approve', brand: 'Testol', status: 'CONTROLLED', source_url: 'https://law.example', reviewed: '2026-12-10' },
+        { ...buildBlankRow({ drug: fake[1], code: 'JP', discovered: 'd' }), decision: 'approve', brand: 'Testtwo', status: 'CONTROLLED', reviewed: '2026-12-10' },
+      ];
+      const tmpSheet = path.join(dir, 'JP.csv');
+      fs.writeFileSync(tmpSheet, toCsv(rows));
+      const out = execFileSync(process.execPath, ['scripts/apply-proposals.mjs', 'JP', '--drugs', tmpDrugs, '--sheet', tmpSheet], { cwd: root, encoding: 'utf8' });
+      expect(out).toContain('would apply testol:');
+      expect(out).toContain('refused   testtwo: CONTROLLED needs a source');
       expect(fs.readFileSync(tmpDrugs).equals(bytes)).toBe(true);
       expect(sha(real)).toBe(before);
     } finally {

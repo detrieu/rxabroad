@@ -141,6 +141,13 @@ rule). An entry-rules country also needs every medicine ruled with a source and 
 banned and controlled entries sourced and 90% of its medicines ruled with a source. Exit 0 means ready. Going live is a
 manual step: set `hidden: false` in `src/data/countries.ts`.
 
+`node scripts/go-live-check.mjs --drug <id>` does the same for a hidden medicine, against the shown countries only. It
+needs an entry in every shown country, every banned and controlled entry sourced, and 90% of the countries ruled with a
+source. A `NOTE` line lists countries where the entry is controlled but there is no carry rule for the medicine. It
+never fails the check. Exit 0 means ready, 1 means a criterion fails, 2 means an unknown id. Going live is a manual step:
+remove `hidden` from the medicine in `src/data/drugs.json`, and take its id and the count out of
+`src/lib/hidden-drugs.test.ts`.
+
 **Live lookup.** `GET /api/rxnorm/resolve?q=<name>` (`src/app/api/rxnorm/resolve/route.ts`, logic in
 `src/lib/rxnorm.ts`) resolves a US medicine name to its ingredients and maps them to formulary drugs through
 each drug's `rxcui`. RxNorm allows browser calls and needs no key, so this route isn't hiding a secret: it
@@ -160,7 +167,7 @@ local match. The route is excluded from the Clerk matcher in `src/proxy.ts`, so 
 | `src/lib/auth.ts`, `src/lib/db.ts`, `db/migrations/` | Clerk user helper, Neon database client, schema |
 | `src/lib/rxnorm.ts`, `src/app/api/rxnorm/resolve/` | US name lookup through RxNorm |
 | `scripts/verify/` | Registry verifiers: `run.mjs`, shared `lib.mjs`, one adapter per country |
-| `scripts/go-live-check.mjs` | Read-only check that a hidden country is ready to show |
+| `scripts/go-live-check.mjs` | Read-only check that a hidden country or medicine is ready to show |
 | `scripts/confidence-report.mjs` | Rebuilds `research/confidence-by-country.md` |
 | `research/verification/` | Evidence and mismatches from the last verifier run, per country |
 | `scripts/extract-data.mjs` | One-time import from the original single-file prototype |
