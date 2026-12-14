@@ -1,0 +1,13 @@
+drugId,generic,current_brand,current_status,current_confidence,candidate_brands,registry_status,suggested_status,local_name,source_url,discovered,decision,brand,status,note,reviewed
+birth-control-pill,Ethinylestradiol / Levonorgestrel (birth control pill),,,,LESTRONETTE; LOETTE; MIRANOVA; EGOGYN; NAOMI; MYFREESIA,RX,RX,Etinilestradiolo / Levonorgestrel,https://medicinali.aifa.gov.it/,2026-12-14,,,,,
+cannabidiol,Cannabidiol (CBD),,,,EPIDYOLEX; SATIVEX,RX,,Cannabidiolo,https://medicinali.aifa.gov.it/,2026-12-14,,,,,
+clonazepam,Clonazepam,,,,RIVOTRIL; CLONAZEPAM,RX,,Clonazepam,https://medicinali.aifa.gov.it/,2026-12-14,,,,,
+codeine,Codeine,,,,CO; PARACETAMOLO; TACHIDOL; HEDERIX; CODAMOL; ZEUSEFF,RX,,Codeina,https://medicinali.aifa.gov.it/,2026-12-14,,,,,
+diazepam,Diazepam,,,,DIAZEPAM; VALPINAX; VATRAN; ANSIOLIN; VALIUM; NOAN,RX,,Diazepam,https://medicinali.aifa.gov.it/,2026-12-14,,,,,
+lisdexamfetamine,Lisdexamfetamine,,,,,,,Lisdexamfetamina,https://medicinali.aifa.gov.it/,2026-12-14,,,,,
+lorazepam,Lorazepam,,,,LORAZEPAM; TAVOR; LORANS; CONTROL; LORXAGEN,RX,,Lorazepam,https://medicinali.aifa.gov.it/,2026-12-14,,,,,
+modafinil,Modafinil,,,,PROVIGIL,RX,,Modafinil,https://medicinali.aifa.gov.it/,2026-12-14,,,,,
+pregabalin,Pregabalin,,,,PREGABALIN; LYRICA; ECUBALIN; GAVIRIA; KAPDOLEN; REGALBAX,RX,,Pregabalin,https://medicinali.aifa.gov.it/,2026-12-14,,,,,
+testosterone,Testosterone,,,,TESTOVIRON; SUSTANON; TESTOSTERONE; TESTOGEL; TOSTREX; TESTAVAN,RX,,Testosterone,https://medicinali.aifa.gov.it/,2026-12-14,,,,,
+tirzepatide,Tirzepatide,,,,MOUNJARO,RX,RX,Tirzepatide,https://medicinali.aifa.gov.it/,2026-12-14,,,,,
+zolpidem,Zolpidem,,,,STILNOX; ZOLPIDEM; ZOLPEDUAR; SONIREM; NOTTEM; ZOLPREM,RX,,Zolpidem,https://medicinali.aifa.gov.it/,2026-12-14,,,,,

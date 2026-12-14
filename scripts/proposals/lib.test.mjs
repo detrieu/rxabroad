@@ -72,6 +72,20 @@ describe('markedRows', () => {
 const drug = (id, countries, over = {}) => ({ id, generic: id[0].toUpperCase() + id.slice(1), usAlt: null, cls: 'C', atc: 'X01', countries, ...over });
 const entry = (over = {}) => ({ brand: 'Old', status: 'UNCONFIRMED', confidence: 'low', note: null, source: null, ...over });
 
+describe('buildRow suggested status', () => {
+  const build = (over) => buildRow({ drug: drug('a', {}), code: 'IT', discovered: '2026-12-14', result: { products: [], registryStatus: 'RX', ...over } });
+  it('follows the registry unless the adapter withholds it', () => {
+    expect(build({}).suggested_status).toBe('RX');
+    expect(build({ suggestedStatus: null })).toMatchObject({ registry_status: 'RX', suggested_status: '' });
+  });
+  it('makes an approve with no status fail when it is withheld', () => {
+    const r = { ...build({ suggestedStatus: null }), decision: 'approve', brand: 'X', reviewed: '2026-12-14' };
+    const out = applyProposals({ rows: [r], drugs: [drug('a', {})], code: 'IT' });
+    expect(out.report.applied).toEqual([]);
+    expect(out.report.refused[0].reason).toContain('is not a valid status');
+  });
+});
+
 describe('inScope', () => {
   it('takes a missing, UNCONFIRMED or low entry', () => {
     expect(inScope(drug('a', {}), 'ES')).toBe(true);

@@ -1,0 +1,13 @@
+drugId,generic,current_brand,current_status,current_confidence,candidate_brands,registry_status,suggested_status,local_name,source_url,discovered,decision,brand,status,note,reviewed
+birth-control-pill,Ethinylestradiol / Levonorgestrel (birth control pill),,,,LEVONORGESTREL; MICROGYNON; AILEVA; ANAOMI; LOETTE; KERIETTE,RX,RX,,https://cima.aemps.es/cima/publico/detalle.html?nregistro=78777,2026-12-14,,,,,
+cannabidiol,Cannabidiol (CBD),,,,EPIDYOLEX,RX,RX,cannabidiol,https://cima.aemps.es/cima/publico/detalle.html?nregistro=1191389001,2026-12-14,,,,,
+clonazepam,Clonazepam,,,,CLONAZEPAM; RIVOTRIL,CONTROLLED,CONTROLLED,clonazepam,https://cima.aemps.es/cima/publico/detalle.html?nregistro=79769,2026-12-14,,,,,
+codeine,Codeine,,,,CODEISAN; HISTAVERIN; TOSEINA,RX,RX,codeína,https://cima.aemps.es/cima/publico/detalle.html?nregistro=5255,2026-12-14,,,,,
+diazepam,Diazepam,,,,DIAZEPAM; DIAZEPAN; VALIUM; STESOLID,CONTROLLED,CONTROLLED,diazepam,https://cima.aemps.es/cima/publico/detalle.html?nregistro=80699,2026-12-14,,,,,
+lisdexamfetamine,Lisdexamfetamine,,,,ELVANSE,CONTROLLED,CONTROLLED,lisdexanfetamina,https://cima.aemps.es/cima/publico/detalle.html?nregistro=82336,2026-12-14,,,,,
+lorazepam,Lorazepam,,,,LORAZEPAM; ORFIDAL; PLACINORAL,CONTROLLED,CONTROLLED,lorazepam,https://cima.aemps.es/cima/publico/detalle.html?nregistro=68477,2026-12-14,,,,,
+modafinil,Modafinil,,,,MODAFINILO; MODIODAL,RX,RX,modafinilo,https://cima.aemps.es/cima/publico/detalle.html?nregistro=84141,2026-12-14,,,,,
+pregabalin,Pregabalin,,,,PREGABALINA; LYRICA; PREMAX; GATICA; ACIRYL; DALINGO,RX,RX,pregabalina,https://cima.aemps.es/cima/publico/detalle.html?nregistro=104279015,2026-12-14,,,,,
+testosterone,Testosterone,,,,TESTEX; REANDRON; ITNOGEN; TENEONE; TESTAVAN; TESTOGEL,RX,RX,testosterona,https://cima.aemps.es/cima/publico/detalle.html?nregistro=66470,2026-12-14,,,,,
+tirzepatide,Tirzepatide,,,,MOUNJARO,RX,RX,tirzepatida,https://cima.aemps.es/cima/publico/detalle.html?nregistro=1221685055,2026-12-14,,,,,
+zolpidem,Zolpidem,,,,ZOLPIDEM; DAGAN; DALPARAN; STILNOX,CONTROLLED,CONTROLLED,zolpidem,https://cima.aemps.es/cima/publico/detalle.html?nregistro=65400,2026-12-14,,,,,

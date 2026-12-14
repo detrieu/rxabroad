@@ -37,7 +37,8 @@ export function buildRow({ drug, code, result, discovered }) {
     current_confidence: entry?.confidence ?? '',
     candidate_brands: leadingNames(result.products.map((p) => p.name), 6).join('; '),
     registry_status: status,
-    suggested_status: status,
+    // An adapter sets suggestedStatus to null when the registry's class could hide a controlled medicine.
+    suggested_status: result.suggestedStatus === undefined ? status : (result.suggestedStatus ?? ''),
     local_name: result.localName ?? '',
     source_url: result.url ?? '',
     discovered,
