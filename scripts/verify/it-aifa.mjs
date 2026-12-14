@@ -37,7 +37,30 @@ export const IT_NAMES = {
   'antibiotic-ointment': 'Bacitracina', doxylamine: 'Doxilamina', levonorgestrel: 'Levonorgestrel', 'atovaquone-proguanil': 'Atovaquone',
   doxycycline: 'Doxiciclina', azithromycin: 'Azitromicina', ciprofloxacin: 'Ciprofloxacina', acetazolamide: 'Acetazolamide', scopolamine: 'Scopolamina',
   ondansetron: 'Ondansetron', epinephrine: 'Adrenalina',
+  codeine: 'Codeina', zolpidem: 'Zolpidem', diazepam: 'Diazepam', lorazepam: 'Lorazepam', clonazepam: 'Clonazepam', tirzepatide: 'Tirzepatide',
+  lisdexamfetamine: 'Lisdexamfetamina', 'birth-control-pill': 'Etinilestradiolo / Levonorgestrel', modafinil: 'Modafinil', pregabalin: 'Pregabalin',
+  testosterone: 'Testosterone', cannabidiol: 'Cannabidiolo',
 };
+
+// Matched by ATC code alone: either ingredient on its own also appears in other pills and in the emergency pill.
+const ATC_ONLY = new Set(['birth-control-pill']);
+// What to type in the free-text search where the name above isn't a single ingredient.
+const IT_SEARCH = { 'birth-control-pill': 'Etinilestradiolo' };
+
+// Only a narcotic prescription (RMR) shows as controlled in the supply class. Other controlled medicines, such as
+// benzodiazepines, look like any prescription medicine. For these ATC groups an RX class is not a suggestion.
+const MAYBE_CONTROLLED_ATC = [
+  'N02A', // opioids
+  'N02BF', // gabapentinoids
+  'N03AE', // clonazepam
+  'N03AX24', // cannabidiol
+  'N05BA', // benzodiazepines
+  'N05CD', 'N05CF', // sleep medicines: benzodiazepines and related
+  'N06BA', // stimulants and modafinil
+  'R05DA', // codeine and other opioid cough medicines
+  'G03B', // testosterone and other androgens
+];
+export const mayBeControlled = (drug) => MAYBE_CONTROLLED_ATC.some((a) => (drug.atc ?? '').startsWith(a));
 
 let client;
 
@@ -72,7 +95,7 @@ const summarise = (p) => ({ aic: p.id, product: p.name, form: p.form, ingredient
 /** Matches a product by ATC code or, when the drug has an Italian name, by ingredient. */
 function matcher(drug) {
   const it = IT_NAMES[drug.id];
-  const key = it ? norm(it) : null;
+  const key = it && !ATC_ONLY.has(drug.id) ? norm(it) : null;
   return (p) => (drug.atc && p.atc.some((a) => a.startsWith(drug.atc))) || (key && p.ingredients.some((i) => norm(i) === key || norm(i).startsWith(`${key} `)));
 }
 
@@ -101,15 +124,18 @@ export async function discover({ drug }) {
     return { searched: null, url: SITE, products: [], registryStatus: null, statusEvidence: null, note: 'No Italian name or ATC code to search' };
   }
   // AIFA only searches free text, so without an Italian name the English INN is searched and ATC decides.
-  const term = it ?? primaryIngredient(drug);
+  const term = IT_SEARCH[drug.id] ?? it ?? primaryIngredient(drug);
   const found = await marketedForms(drug, term);
   const classes = statusPool(drug, found, isSingle).flatMap((p) => p.classes);
+  const registryStatus = aggregateStatus(classes.map(legal));
+  const unsure = registryStatus === 'RX' && mayBeControlled(drug);
   return {
     searched: term,
     url: SITE,
     ...(it ? { localName: it } : {}),
     products: found.map((p) => ({ name: p.name, id: p.id, url: SITE, legalClass: [...new Set(p.classes)].join(', '), status: productStatus(p) })),
-    registryStatus: aggregateStatus(classes.map(legal)),
+    registryStatus,
+    ...(unsure ? { suggestedStatus: null, note: 'AIFA shows an ordinary prescription, which does not rule out a controlled medicine: no status suggested' } : {}),
     statusEvidence: evidence(classes),
   };
 }
@@ -117,7 +143,7 @@ export async function discover({ drug }) {
 export async function verify({ drug, parsed }) {
   const it = IT_NAMES[drug.id];
   const has = matcher(drug);
-  const found = it ? await marketedForms(drug, it) : [];
+  const found = it ? await marketedForms(drug, IT_SEARCH[drug.id] ?? it) : [];
 
   const brands = [];
   for (const name of parsed.names) {

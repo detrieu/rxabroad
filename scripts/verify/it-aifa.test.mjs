@@ -79,6 +79,44 @@ describe('it-aifa discover', () => {
     expect(fake.calls).toHaveLength(0);
   });
 
+  /** One marketed form per entry: [name, ATC, ingredients, supply class]. */
+  const forms = (...list) => ({ data: { last: true, content: list.map(([name, atc, ingredients, cls], i) => ({
+    id: String(i), medicinale: { denominazioneMedicinale: name }, codiceAtc: [atc], principiAttiviIt: ingredients,
+    confezioni: [{ aic: String(i), flagCommercio: 1, classiFornitura: [cls] }],
+  })) } });
+  const run = async (response, drug) => {
+    const fake = fakeClient(response);
+    await open({ createClient: fake.createClient });
+    return { r: await discover({ drug }), calls: fake.calls };
+  };
+
+  it('suggests no status when an ordinary prescription could hide a controlled medicine', async () => {
+    const { r } = await run(forms(['VALIUM', 'N05BA01', ['DIAZEPAM'], 'RR']), { id: 'diazepam', generic: 'Diazepam', atc: 'N05BA01' });
+    expect(r.registryStatus).toBe('RX');
+    expect(r.suggestedStatus).toBeNull();
+    expect(r.note).toContain('no status suggested');
+  });
+
+  it('keeps the suggestion for a narcotic prescription and for other medicines', async () => {
+    const narcotic = await run(forms(['X', 'N02AA05', ['OSSICODONE'], 'RMR']), { id: 'oxycodone', generic: 'Oxycodone', atc: 'N02AA05' });
+    expect(narcotic.r.registryStatus).toBe('CONTROLLED');
+    expect(narcotic.r).not.toHaveProperty('suggestedStatus');
+    const plain = await run(forms(['MOUNJARO', 'A10BX16', ['TIRZEPATIDE'], 'RR']), { id: 'tirzepatide', generic: 'Tirzepatide', atc: 'A10BX16' });
+    expect(plain.r.registryStatus).toBe('RX');
+    expect(plain.r).not.toHaveProperty('suggestedStatus');
+  });
+
+  it('matches the birth control pill by ATC code only', async () => {
+    const { r, calls } = await run(forms(
+      ['PILL', 'G03AA07', ['ETINILESTRADIOLO', 'LEVONORGESTREL'], 'RR'],
+      ['OTHER PILL', 'G03AA12', ['ETINILESTRADIOLO', 'DROSPIRENONE'], 'RR'],
+      ['EMERGENCY', 'G03AD01', ['LEVONORGESTREL'], 'SOP'],
+    ), { id: 'birth-control-pill', generic: 'Ethinylestradiol / Levonorgestrel (birth control pill)', atc: 'G03AA07' });
+    expect(calls).toEqual(['Etinilestradiolo']);
+    expect(r.products.map((p) => p.name)).toEqual(['PILL']);
+    expect(r.registryStatus).toBe('RX');
+  });
+
   it('leaves verify() reading the same forms', async () => {
     const fake = fakeClient();
     await open({ createClient: fake.createClient });

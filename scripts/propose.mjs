@@ -39,7 +39,8 @@
 //   current_brand/_status/_confidence   what drugs.json says now; apply-proposals refuses the row if it has changed since
 //   candidate_brands        names the registry lists most for this ingredient, for context
 //   registry_status         the legal class the registry shows
-//   suggested_status        starts as registry_status; used when `status` is left blank on an approve
+//   suggested_status        starts as registry_status; used when `status` is left blank on an approve. Blank when the
+//                           registry's class can't rule out a controlled medicine (Italy), so `status` must be filled in
 //   local_name              the ingredient's name in the country's language
 //   source_url              the registry page to cite as the entry's source
 //   discovered              the date this sheet was drafted

@@ -14,7 +14,7 @@ const CACHE_DIR = path.join(ROOT, 'node_modules/.cache/rxabroad-verify');
 const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 
 // Optional adapter export, used by scripts/propose.mjs to draft a new entry:
-//   discover({ drug, keys }) → { searched, url, localName?, products, registryStatus, statusEvidence, note? }
+//   discover({ drug, keys }) → { searched, url, localName?, products, registryStatus, suggestedStatus?, statusEvidence, note? }
 // It searches the registry for the drug without reading the current entry.
 //   searched        the term or ATC code searched, or null when there was nothing to search
 //   url             the page to cite as the entry's source (a product record, else the registry home)
@@ -22,6 +22,7 @@ const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 //   products        marketed products only: [{ name, id, url, legalClass, status }]
 //                   legalClass is the registry's own class text; status is one of the app's Status values
 //   registryStatus  aggregateStatus() over the products, so it can also be 'NO_RX' or null
+//   suggestedStatus (optional) null when that class can't rule out a controlled medicine, so no status is suggested
 //   statusEvidence  { source, products: { <class>: count } } or null
 //   note            why nothing was searched, when that happens
 // Only es-cima.mjs and it-aifa.mjs have it so far.
