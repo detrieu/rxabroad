@@ -188,8 +188,10 @@ describe('goLiveCheckDrug', () => {
       const list = [pt, jp];
       const noted = run(controlled(list), list, { JP: ruleOf({ byDrug: {} }) });
       expect(noted.notes).toEqual(['Controlled with no carry rule for this medicine: Portugal, Japan']);
-      const plain = run(controlled(list), list, { JP: ruleOf({ byDrug: {} }) });
-      expect(plain.pass).toBe(noted.pass);
+      const plain = run(controlled(list), list, { PT: ruleOf(), JP: ruleOf({ byDrug: { zolpidem: ruledRule } }) });
+      expect(plain.notes).toEqual([]);
+      expect(noted.pass).toBe(true);
+      expect(plain.pass).toBe(true);
     });
     it('notes a country with no rule', () => {
       expect(run(controlled([pt]), [pt], {}).notes).toEqual(['Controlled with no carry rule for this medicine: Portugal']);

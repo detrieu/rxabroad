@@ -13,8 +13,9 @@
 //
 //   --force       replace the sheet even when it holds the pharmacist's marks. Without it, a sheet with a
 //                 decision, brand, status, note or reviewed cell filled in (or one that can't be read) is never replaced.
+//                 In a blank or entry-rules sheet, a filled source_url protects it too.
 //
-// Two modes:
+// Three modes:
 //   registry      the country has a registry adapter with discover() (ES and IT so far). This calls the registry,
 //                 so only a person runs it, never an agent.
 //   entry-rules   the country is `kind: 'entry-rules'` in src/data/countries.ts. It makes no outside call, so an
@@ -33,7 +34,7 @@
 // Writes research/proposals/<CC>.csv, replacing a sheet with no marks on it. The output is deterministic:
 // same registry answers and same day give the same bytes.
 //
-// Columns (the pharmacist fills the last five, and source_url in entry-rules sheets; everything else is filled in by this script):
+// Columns (the pharmacist fills the last five, and source_url in blank and entry-rules sheets; everything else is filled in by this script):
 //   drugId, generic         the medicine
 //   current_brand/_status/_confidence   what drugs.json says now; apply-proposals refuses the row if it has changed since
 //   candidate_brands        names the registry lists most for this ingredient, for context

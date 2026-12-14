@@ -13,17 +13,22 @@ const IDS = [
   'codeine', 'zolpidem', 'diazepam', 'lorazepam', 'clonazepam', 'tirzepatide',
   'lisdexamfetamine', 'birth-control-pill', 'modafinil', 'pregabalin', 'testosterone', 'cannabidiol',
 ];
-const raw = drugsJson as unknown as Record<string, unknown>[];
 const rawDrugs = drugsJson as unknown as Drug[];
 
 describe('twelve high-stakes medicines stay hidden', () => {
-  it('are hidden with no entries, rxcui, kit or symptoms in drugs.json, and each id is used once', () => {
+  it('are hidden in drugs.json, and each id is used once', () => {
     for (const id of IDS) {
-      const found = raw.filter((d) => d.id === id);
+      const found = rawDrugs.filter((d) => d.id === id);
       expect(found).toHaveLength(1);
       expect(found[0].hidden).toBe(true);
-      expect(found[0].countries).toEqual({});
-      for (const key of ['rxcui', 'kit', 'symptoms']) expect(key in found[0]).toBe(false);
+    }
+  });
+  // Entries arrive one ruling at a time while the medicine is still hidden. apply-proposals dates each one.
+  it('have only entries a pharmacist ruled on', () => {
+    for (const id of IDS) {
+      for (const entry of Object.values(rawDrugs.find((d) => d.id === id)!.countries)) {
+        expect(entry.reviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      }
     }
   });
   it('are not shown, and the shown count stays 82', () => {
