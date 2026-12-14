@@ -1,18 +1,21 @@
 // Drafts a review sheet from a country's official medicines registry, for the pharmacist to mark
 // approve, edit or reject. scripts/apply-proposals.mjs then writes the approved rows to drugs.json.
 //
-// Usage: node scripts/propose.mjs <CC> [drugId] [--candidates] [--all] [--force]
+// Usage: node scripts/propose.mjs <CC> [drugId] [--candidates] [--all] [--new] [--blank] [--force]
 //
 // Scope:
 //   default       drugs whose entry for <CC> is missing, UNCONFIRMED or low confidence
 //   <drugId>      only that drug (it must be in scope, else the script stops)
 //   --all         every drug, whatever its entry says
 //   --candidates  also drugs marked `hidden` in drugs.json (new medicines not yet on the site)
+//   --new         only drugs marked `hidden`, whatever their entry for <CC> says (implies --candidates)
+//   --blank       an empty sheet for a full country: no registry call (see "blank" below)
 //
 //   --force       replace the sheet even when it holds the pharmacist's marks. Without it, a sheet with a
 //                 decision, brand, status, note or reviewed cell filled in (or one that can't be read) is never replaced.
+//                 In a blank or entry-rules sheet, a filled source_url protects it too.
 //
-// Two modes:
+// Three modes:
 //   registry      the country has a registry adapter with discover() (ES and IT so far). This calls the registry,
 //                 so only a person runs it, never an agent.
 //   entry-rules   the country is `kind: 'entry-rules'` in src/data/countries.ts. It makes no outside call, so an
@@ -20,11 +23,18 @@
 //                 Rows have no registry columns, and `brand` is prefilled as "Not known", which shows as "Local brand
 //                 not checked yet". That prefilled value is not a mark. The pharmacist fills `status` from the
 //                 national law, plus `source_url` (the law or official page) and `reviewed`.
+//   blank         `--blank` on any full country, including ES and IT. It makes no outside call, so an agent may run
+//                 it. Rows have no registry columns and an empty `brand`. The pharmacist fills `brand`, `status`,
+//                 `source_url` and `reviewed`. Use it with --new to draft the hidden medicines for a country.
+//                 In an entry-rules country --blank changes nothing.
+//
+// A filled `source_url` counts as a mark in a blank or entry-rules sheet, where the pharmacist fills it. In a
+// registry sheet this script fills it, so it is not a mark there.
 //
 // Writes research/proposals/<CC>.csv, replacing a sheet with no marks on it. The output is deterministic:
 // same registry answers and same day give the same bytes.
 //
-// Columns (the pharmacist fills the last five, and source_url in entry-rules sheets; everything else is filled in by this script):
+// Columns (the pharmacist fills the last five, and source_url in blank and entry-rules sheets; everything else is filled in by this script):
 //   drugId, generic         the medicine
 //   current_brand/_status/_confidence   what drugs.json says now; apply-proposals refuses the row if it has changed since
 //   candidate_brands        names the registry lists most for this ingredient, for context
@@ -54,7 +64,9 @@ const positional = args.filter((a) => !a.startsWith('--'));
 const code = (positional[0] ?? '').toUpperCase();
 const drugId = positional[1];
 const all = args.includes('--all');
-const candidates = args.includes('--candidates');
+const newOnly = args.includes('--new');
+const blank = args.includes('--blank');
+const candidates = args.includes('--candidates') || newOnly;
 const force = args.includes('--force');
 
 const { COUNTRIES } = await loadTs('src/data/countries.ts');
@@ -62,15 +74,17 @@ const country = COUNTRIES.find((c) => c.code === code);
 const entryRules = country?.kind === 'entry-rules';
 
 let adapter = null;
-if (!entryRules) {
+if (blank && country && !entryRules) {
+  // No registry call: skip the adapter checks.
+} else if (!entryRules) {
   if (!ADAPTERS[code]) {
     const codes = [...Object.keys(ADAPTERS), ...COUNTRIES.filter((c) => c.kind === 'entry-rules').map((c) => c.code)];
-    console.error(`Usage: node scripts/propose.mjs <${codes.join('|')}> [drugId] [--candidates] [--all] [--force]`);
+    console.error(`Usage: node scripts/propose.mjs <${codes.join('|')}> [drugId] [--candidates] [--all] [--new] [--blank] [--force]`);
     process.exit(1);
   }
   adapter = await loadAdapter(code);
   if (!hasDiscover(adapter)) {
-    console.error(`${code}: the ${adapter.registry.name} adapter has no discover() yet, so there is nothing to propose. Only ES and IT have one.`);
+    console.error(`${code}: the ${adapter.registry.name} adapter has no discover() yet, so there is nothing to propose. Only ES and IT have one. Pass --blank to draft an empty sheet instead.`);
     process.exit(2);
   }
 }
@@ -96,11 +110,15 @@ if (!force && fs.existsSync(sheet)) {
   }
 }
 
-if (!entryRules) await adapter.open({ createClient });
+if (adapter) await adapter.open({ createClient });
 const today = new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD, local time
-const { rows, notes, outOfScope } = await proposeRows({ adapter, drugs, code, drugId, all, candidates, today, entryRules });
+const { rows, notes, outOfScope } = await proposeRows({ adapter, drugs, code, drugId, all, candidates, today, entryRules, newOnly, blank });
 if (outOfScope) {
-  console.error(`${drugId} is out of scope for ${code}: pass --all, or --candidates for a hidden drug.`);
+  console.error(
+    newOnly
+      ? `${drugId} is not a hidden drug, so --new leaves it out.`
+      : `${drugId} is out of scope for ${code}: pass --all, or --candidates for a hidden drug.`,
+  );
   process.exit(1);
 }
 for (const n of notes) console.error(`  ${n.drugId}: ${n.note}`);

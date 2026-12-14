@@ -64,3 +64,61 @@ export function formatGoLive(country, result) {
   );
   return lines.join('\n');
 }
+
+// Countries whose general controlled rule only says the rule depends on the medicine (Japan). For these, the
+// country-wide rule is not a carry rule for a particular medicine: it needs its own entry in `byDrug`.
+// Other countries with `byDrug` (the UAE) have a complete general rule, so it counts for them.
+const RULE_DEPENDS_ON_MEDICINE = new Set(['JP']);
+
+/** drug: a raw drug; countries: the full COUNTRIES list (hidden ones are ignored); controlledRule: CONTROLLED_RULE.
+ *  Is a hidden medicine ready to show? Only shown countries count. */
+export function goLiveCheckDrug({ drug, countries, controlledRule }) {
+  const shown = countries.filter((c) => !c.hidden);
+  const n = shown.length;
+  const entryOf = (c) => drug.countries?.[c.code];
+
+  const withEntry = shown.filter((c) => entryOf(c)).length;
+  const restricted = shown.map(entryOf).filter((e) => e && (e.status === 'BANNED' || e.status === 'CONTROLLED'));
+  const sourced = restricted.filter(hasSource).length;
+  const ok = shown.filter((c) => {
+    const e = entryOf(c);
+    return e && e.status !== 'UNCONFIRMED' && hasSource(e);
+  }).length;
+
+  const criteria = [
+    {
+      id: 'entries', label: 'Entries', pass: n > 0 && withEntry === n,
+      detail: `${withEntry} of ${n} shown countries have an entry`,
+    },
+    {
+      id: 'restricted-sourced', label: 'Banned and controlled sourced', pass: sourced === restricted.length,
+      detail: `${sourced} of ${restricted.length} banned or controlled entries have a source`,
+    },
+    {
+      id: 'ruled-90', label: '90% ruled', pass: n > 0 && ok * 10 >= n * 9,
+      detail: `${ok} of ${n} shown countries ruled with a source`,
+    },
+  ];
+
+  const noRule = shown.filter((c) => {
+    if (entryOf(c)?.status !== 'CONTROLLED') return false;
+    const rule = controlledRule?.[c.code];
+    if (!rule) return true;
+    return RULE_DEPENDS_ON_MEDICINE.has(c.code) && !rule.byDrug?.[drug.id];
+  });
+  const notes = noRule.length ? [`Controlled with no carry rule for this medicine: ${noRule.map((c) => c.name).join(', ')}`] : [];
+  return { pass: criteria.every((c) => c.pass), criteria, notes };
+}
+
+export function formatGoLiveDrug(drug, result) {
+  const lines = [`Go-live check: ${drug.generic} (${drug.id})${drug.hidden ? ', hidden' : ''}`];
+  for (const c of result.criteria) lines.push(`  ${c.pass ? 'PASS' : 'FAIL'}  ${c.label}: ${c.detail}`);
+  for (const note of result.notes) lines.push(`  NOTE  ${note}`);
+  const failed = result.criteria.filter((c) => !c.pass).length;
+  lines.push(
+    result.pass
+      ? 'Ready to show: remove hidden from this medicine in src/data/drugs.json.'
+      : `Not ready: ${failed} of ${result.criteria.length} criteria fail.`,
+  );
+  return lines.join('\n');
+}

@@ -30072,5 +30072,113 @@
         }
       }
     }
+  },
+  {
+    "id": "codeine",
+    "generic": "Codeine",
+    "usAlt": null,
+    "cls": "Opioid (pain, cough)",
+    "atc": "R05DA04",
+    "hidden": true,
+    "countries": {}
+  },
+  {
+    "id": "zolpidem",
+    "generic": "Zolpidem",
+    "usAlt": "Ambien in the US",
+    "cls": "Sleep medicine",
+    "atc": "N05CF02",
+    "hidden": true,
+    "countries": {}
+  },
+  {
+    "id": "diazepam",
+    "generic": "Diazepam",
+    "usAlt": "Valium in the US",
+    "cls": "Benzodiazepine (anxiety)",
+    "atc": "N05BA01",
+    "hidden": true,
+    "countries": {}
+  },
+  {
+    "id": "lorazepam",
+    "generic": "Lorazepam",
+    "usAlt": "Ativan in the US",
+    "cls": "Benzodiazepine (anxiety)",
+    "atc": "N05BA06",
+    "hidden": true,
+    "countries": {}
+  },
+  {
+    "id": "clonazepam",
+    "generic": "Clonazepam",
+    "usAlt": "Klonopin in the US",
+    "cls": "Benzodiazepine (epilepsy, panic disorder)",
+    "atc": "N03AE01",
+    "hidden": true,
+    "countries": {}
+  },
+  {
+    "id": "tirzepatide",
+    "generic": "Tirzepatide",
+    "usAlt": "Mounjaro / Zepbound in the US",
+    "cls": "GIP and GLP-1 agonist (diabetes/weight)",
+    "atc": "A10BX16",
+    "hidden": true,
+    "countries": {}
+  },
+  {
+    "id": "lisdexamfetamine",
+    "generic": "Lisdexamfetamine",
+    "usAlt": "Vyvanse in the US",
+    "cls": "Stimulant (ADHD)",
+    "atc": "N06BA12",
+    "hidden": true,
+    "countries": {}
+  },
+  {
+    "id": "birth-control-pill",
+    "generic": "Ethinylestradiol / Levonorgestrel (birth control pill)",
+    "usAlt": null,
+    "cls": "Combined birth control pill",
+    "atc": "G03AA07",
+    "hidden": true,
+    "countries": {}
+  },
+  {
+    "id": "modafinil",
+    "generic": "Modafinil",
+    "usAlt": "Provigil in the US",
+    "cls": "Wakefulness medicine",
+    "atc": "N06BA07",
+    "hidden": true,
+    "countries": {}
+  },
+  {
+    "id": "pregabalin",
+    "generic": "Pregabalin",
+    "usAlt": "Lyrica in the US",
+    "cls": "Nerve pain / anticonvulsant",
+    "atc": "N02BF02",
+    "hidden": true,
+    "countries": {}
+  },
+  {
+    "id": "testosterone",
+    "generic": "Testosterone",
+    "usAlt": null,
+    "cls": "Hormone (testosterone replacement)",
+    "atc": "G03BA03",
+    "hidden": true,
+    "countries": {}
+  },
+  {
+    "id": "cannabidiol",
+    "generic": "Cannabidiol (CBD)",
+    "usAlt": "Epidiolex in the US",
+    "cls": "Anticonvulsant",
+    "atc": "N03AX24",
+    "hidden": true,
+    "countries": {}
   }
 ]

@@ -1,0 +1,13 @@
+drugId,generic,current_brand,current_status,current_confidence,candidate_brands,registry_status,suggested_status,local_name,source_url,discovered,decision,brand,status,note,reviewed
+birth-control-pill,Ethinylestradiol / Levonorgestrel (birth control pill),,,,,,,,,2026-12-14,,,,,
+cannabidiol,Cannabidiol (CBD),,,,,,,,,2026-12-14,,,,,
+clonazepam,Clonazepam,,,,,,,,,2026-12-14,,,,,
+codeine,Codeine,,,,,,,,,2026-12-14,,,,,
+diazepam,Diazepam,,,,,,,,,2026-12-14,,,,,
+lisdexamfetamine,Lisdexamfetamine,,,,,,,,,2026-12-14,,,,,
+lorazepam,Lorazepam,,,,,,,,,2026-12-14,,,,,
+modafinil,Modafinil,,,,,,,,,2026-12-14,,,,,
+pregabalin,Pregabalin,,,,,,,,,2026-12-14,,,,,
+testosterone,Testosterone,,,,,,,,,2026-12-14,,,,,
+tirzepatide,Tirzepatide,,,,,,,,,2026-12-14,,,,,
+zolpidem,Zolpidem,,,,,,,,,2026-12-14,,,,,

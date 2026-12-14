@@ -15,8 +15,9 @@ export const NOT_KNOWN = 'Not known';
 export const hasDiscover = (adapter) => typeof adapter?.discover === 'function';
 
 /** Default scope: entry missing, UNCONFIRMED or low confidence (with `entryRules`: missing or UNCONFIRMED only).
- *  `all` drops that filter. Hidden drugs only with `candidates`. */
-export function inScope(drug, code, { all = false, candidates = false, entryRules = false } = {}) {
+ *  `all` drops that filter. Hidden drugs only with `candidates`. With `newOnly`: hidden drugs only, whatever their entry says. */
+export function inScope(drug, code, { all = false, candidates = false, entryRules = false, newOnly = false } = {}) {
+  if (newOnly) return Boolean(drug.hidden);
   if (drug.hidden) return candidates;
   if (all) return true;
   const entry = drug.countries?.[code];
@@ -72,20 +73,30 @@ export function buildEntryRulesRow({ drug, code, discovered }) {
   };
 }
 
+/** One sheet row with no registry data and no prefilled brand, for a full country with no registry call.
+ *  The pharmacist fills brand, status, source_url and reviewed. */
+export function buildBlankRow({ drug, code, discovered }) {
+  return { ...buildEntryRulesRow({ drug, code, discovered }), brand: '' };
+}
+
 /** Runs discover for each drug in scope, sorted by drugId (plain < comparison, not localeCompare).
- *  With `entryRules` it never touches `adapter` (which may be null) and builds blank-registry rows. */
-export async function proposeRows({ adapter, drugs, code, drugId, all, candidates, today, entryRules = false }) {
+ *  With `entryRules` or `blank` it never touches `adapter` (which may be null) and builds blank-registry rows.
+ *  `entryRules` wins over `blank`. `newOnly` limits the scope to hidden drugs. */
+export async function proposeRows({ adapter, drugs, code, drugId, all, candidates, today, entryRules = false, newOnly = false, blank = false }) {
   const notes = [];
   const rows = [];
   let pool = [...drugs].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   if (drugId) {
     pool = pool.filter((d) => d.id === drugId);
-    if (pool.length && !inScope(pool[0], code, { all, candidates, entryRules })) return { rows: [], notes, outOfScope: true };
+    if (pool.length && !inScope(pool[0], code, { all, candidates, entryRules, newOnly })) return { rows: [], notes, outOfScope: true };
   } else {
-    pool = pool.filter((d) => inScope(d, code, { all, candidates, entryRules }));
+    pool = pool.filter((d) => inScope(d, code, { all, candidates, entryRules, newOnly }));
   }
   if (entryRules) {
     return { rows: pool.map((drug) => buildEntryRulesRow({ drug, code, discovered: today })), notes, outOfScope: false };
+  }
+  if (blank) {
+    return { rows: pool.map((drug) => buildBlankRow({ drug, code, discovered: today })), notes, outOfScope: false };
   }
   // One drug at a time, so the client's throttle holds.
   for (const drug of pool) {
@@ -152,14 +163,20 @@ export function parseSheet(text) {
 
 const MARK_COLUMNS = ['decision', 'brand', 'status', 'note', 'reviewed'];
 
-/** How many data rows of a sheet carry the pharmacist's marks (a non-blank decision, brand, status, note or reviewed). Throws on an unreadable sheet.
+/** How many data rows of a sheet carry the pharmacist's marks. Throws on an unreadable sheet.
+ *  A mark is a non-blank decision, brand, status, note or reviewed, plus source_url unless the sheet is a registry sheet.
+ *  A registry sheet is one where any row has a registry_status or candidate_brands: there the script fills source_url
+ *  itself, so it is not a mark. In a blank or entry-rules sheet the pharmacist fills source_url, so it is.
  *  With `entryRules`, a brand that is exactly NOT_KNOWN (the prefilled value) is not a mark. */
 export function markedRows(text, { entryRules = false } = {}) {
+  const rows = parseSheet(text);
+  const registry = rows.some((r) => r.registry_status.trim() !== '' || r.candidate_brands.trim() !== '');
+  const columns = registry ? MARK_COLUMNS : [...MARK_COLUMNS, 'source_url'];
   const isMark = (r, c) => {
     const v = r[c].trim();
     return entryRules && c === 'brand' && v === NOT_KNOWN ? false : v !== '';
   };
-  return parseSheet(text).filter((r) => MARK_COLUMNS.some((c) => isMark(r, c))).length;
+  return rows.filter((r) => columns.some((c) => isMark(r, c))).length;
 }
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -200,6 +217,11 @@ export function applyProposals({ rows, drugs, code }) {
     const status = (decision === 'approve' ? r.status || r.suggested_status : r.status).toUpperCase();
     if (!STATUSES.includes(status)) {
       return refuse(`"${status}" is not a valid status (${STATUSES.join(', ')})`);
+    }
+
+    // Applying a blank source would also erase one the entry already has.
+    if ((status === 'BANNED' || status === 'CONTROLLED') && !r.source_url) {
+      return refuse(`${status} needs a source: fill in the source_url column`);
     }
 
     if (!r.reviewed) return refuse('reviewed date missing');

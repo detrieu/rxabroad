@@ -12,7 +12,9 @@
 //   edit             needs both `brand` and `status`
 //   anything else    refused
 //
-// `source_url` is the pharmacist's when the script left it empty (entry-rules sheets).
+// `source_url` is the pharmacist's when the script left it empty (entry-rules sheets and blank sheets from
+// `propose.mjs --blank`). A BANNED or CONTROLLED row with no `source_url` is refused, even when the entry already has
+// a source, because applying a blank one would erase it.
 //
 // Writes these fields of drugs[<drugId>].countries[<CC>]: brand, status, source (source_url),
 // note (the sheet's, else the current one), confidence (medium, or high if it was high), reviewed, and localName when the sheet has one.
@@ -20,8 +22,8 @@
 //
 // A row is refused (and the rest still run) when: the decision is not approve, edit or reject; the drug id is
 // unknown or appears twice; current_brand or current_status no longer match drugs.json (the sheet is stale);
-// brand or status is missing; the status is not one of the app's statuses (NO_RX is not one); or `reviewed`
-// is missing or not YYYY-MM-DD.
+// brand or status is missing; the status is not one of the app's statuses (NO_RX is not one); the status is BANNED or
+// CONTROLLED and `source_url` is blank; or `reviewed` is missing or not YYYY-MM-DD.
 //
 // Agents must not run this with --write against src/data/drugs.json. A data change needs the pharmacist's ruling.
 
