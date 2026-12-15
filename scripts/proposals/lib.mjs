@@ -182,14 +182,14 @@ export function markedRows(text, { entryRules = false } = {}) {
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
-/** Pure: never mutates `drugs` (structuredClone first). */
 /** Today's date on this computer, as YYYY-MM-DD. */
 export function localToday(now = new Date()) {
   const pad = (n) => String(n).padStart(2, '0');
   return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
 }
 
-/** A row marked approve or edit with `reviewed` left blank takes `today`, so the pharmacist needn't type the date. */
+/** Pure: never mutates `drugs` (structuredClone first).
+ *  A row marked approve or edit with `reviewed` left blank takes `today`, so the pharmacist needn't type the date. */
 export function applyProposals({ rows, drugs, code, today = localToday() }) {
   const next = structuredClone(drugs);
   const byId = new Map(next.map((d) => [d.id, d]));
