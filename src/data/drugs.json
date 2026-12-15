@@ -18331,7 +18331,7 @@
         }
       },
       "PT": {
-        "brand": "Sold generic, prescription-only",
+        "brand": "Sold generic",
         "status": "RX",
         "confidence": "medium",
         "note": null,
