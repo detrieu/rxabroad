@@ -242,9 +242,10 @@ describe('the pre-filled sheet', () => {
     }
   });
 
-  it('uses the pharmacist\'s 30 days for Italy', () => {
+  it('follows the pharmacist\'s ruling for Italy: the length of the stay, no day count', () => {
     const it = rows.find((r) => r.country === 'IT' && r.rule === 'rx');
-    expect(it.maxDays).toBe('30');
+    expect(it.maxDays).toBe('');
+    expect(it.text).toMatch(/your stay/);
   });
 
   it('leaves the conflicting UAE rule for the pharmacist', () => {
