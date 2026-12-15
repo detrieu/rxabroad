@@ -58,7 +58,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ADAPTERS, ROOT, createClient, loadAdapter, loadDrugs } from './verify/lib.mjs';
 import { loadTs } from './load-ts.mjs';
-import { hasDiscover, markedRows, proposeRows, toCsv } from './proposals/lib.mjs';
+import { hasDiscover, localToday, markedRows, proposeRows, toCsv } from './proposals/lib.mjs';
 
 const args = process.argv.slice(2);
 const positional = args.filter((a) => !a.startsWith('--'));
@@ -112,7 +112,7 @@ if (!force && fs.existsSync(sheet)) {
 }
 
 if (adapter) await adapter.open({ createClient });
-const today = new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD, local time
+const today = localToday();
 const { rows, notes, outOfScope } = await proposeRows({ adapter, drugs, code, drugId, all, candidates, today, entryRules, newOnly, blank });
 if (outOfScope) {
   console.error(

@@ -150,11 +150,11 @@ export function parseCsv(text) {
   return out;
 }
 
-/** parseCsv + header mapping to objects. Throws `Sheet is missing columns: a, b` when any COLUMNS entry is absent. */
-export function parseSheet(text) {
+/** parseCsv + header mapping to objects. Throws `Sheet is missing columns: a, b` when any entry of `columns` (default COLUMNS) is absent. */
+export function parseSheet(text, columns = COLUMNS) {
   const [header = [], ...body] = parseCsv(text);
   const names = header.map((h) => h.trim());
-  const missing = COLUMNS.filter((c) => !names.includes(c));
+  const missing = columns.filter((c) => !names.includes(c));
   if (missing.length) throw new Error(`Sheet is missing columns: ${missing.join(', ')}`);
   return body
     // A spreadsheet app may add empty lines or rows of empty cells.
@@ -181,6 +181,12 @@ export function markedRows(text, { entryRules = false } = {}) {
 }
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Today's date on this computer, as YYYY-MM-DD. */
+export function localToday(now = new Date()) {
+  const pad = (n) => String(n).padStart(2, '0');
+  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+}
 
 /** Pure: never mutates `drugs` (structuredClone first). */
 export function applyProposals({ rows, drugs, code }) {
