@@ -2689,8 +2689,8 @@
         "status": "BANNED",
         "confidence": "high",
         "note": "Banned since 2008. Mexico was the first North American country to prohibit pseudoephedrine outright.",
-        "source": "https://pubmed.ncbi.nlm.nih.gov/20707864/",
-        "reviewed": "2026-11-20"
+        "source": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5783573",
+        "reviewed": "2026-12-15"
       },
       "IN": {
         "brand": "Sold generic as \"Pseudoephedrine\"",
@@ -18332,10 +18332,11 @@
       },
       "PT": {
         "brand": "Sold generic, prescription-only",
-        "status": "CONTROLLED",
+        "status": "RX",
         "confidence": "medium",
         "note": null,
-        "source": null,
+        "source": "https://www.infarmed.pt/documents/15786/1070504/068-DL_15_93_VF.pdf",
+        "reviewed": "2026-12-15",
         "verified": {
           "registry": "Infomed medicines database (INFARMED, Portugal)",
           "id": "6698",

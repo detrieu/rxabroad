@@ -23,7 +23,8 @@
 // A row is refused (and the rest still run) when: the decision is not approve, edit or reject; the drug id is
 // unknown or appears twice; current_brand or current_status no longer match drugs.json (the sheet is stale);
 // brand or status is missing; the status is not one of the app's statuses (NO_RX is not one); the status is BANNED or
-// CONTROLLED and `source_url` is blank; or `reviewed` is missing or not YYYY-MM-DD.
+// CONTROLLED and `source_url` is blank; or `reviewed` is not YYYY-MM-DD. A blank `reviewed` on an approve or edit row
+// takes today's date.
 //
 // Agents must not run this with --write against src/data/drugs.json. A data change needs the pharmacist's ruling.
 

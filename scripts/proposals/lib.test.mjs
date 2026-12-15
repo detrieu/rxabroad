@@ -7,7 +7,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { STATUS } from '@/data/status';
 import { loadDrugs, saveDrugs, serializeDrugs } from '../verify/lib.mjs';
 import {
-  COLUMNS, NOT_KNOWN, STATUSES, applyProposals, buildBlankRow, buildEntryRulesRow, buildRow, formatReport, hasDiscover, inScope, markedRows, parseCsv, parseSheet, proposeRows, toCsv,
+  COLUMNS, NOT_KNOWN, STATUSES, applyProposals, buildBlankRow, buildEntryRulesRow, buildRow, formatReport, hasDiscover, inScope, localToday, markedRows, parseCsv, parseSheet, proposeRows, toCsv,
 } from './lib.mjs';
 
 const blank = Object.fromEntries(COLUMNS.map((c) => [c, '']));
@@ -226,9 +226,18 @@ describe('applyProposals', () => {
     expect(reasons(sheetRow('beta', { current_status: 'RX' }))).toMatch(/^sheet is stale/);
     expect(reasons(sheetRow('gamma', { current_brand: 'x' }))).toBe('sheet is stale: drugs.json now has brand "" and status ');
     expect(reasons(sheetRow('nope'))).toBe('unknown drug id "nope"');
-    expect(reasons(sheetRow('beta', { reviewed: '' }))).toBe('reviewed date missing');
     expect(reasons(sheetRow('beta', { reviewed: '08/12/2026' }))).toBe('reviewed must be YYYY-MM-DD');
     expect(reasons(sheetRow('beta', { decision: 'maybe' }))).toBe('decision must be approve, edit or reject, not "maybe"');
+  });
+  it('fills a blank reviewed date with today and keeps a typed one', () => {
+    const blank = applyProposals({ rows: [sheetRow('beta', { reviewed: '' })], drugs: base(), code: 'ES', today: '2026-12-15' });
+    expect(blank.report.refused).toEqual([]);
+    expect(blank.drugs.find((d) => d.id === 'beta').countries.ES.reviewed).toBe('2026-12-15');
+    const typed = applyProposals({ rows: [sheetRow('beta')], drugs: base(), code: 'ES', today: '2026-12-15' });
+    expect(typed.drugs.find((d) => d.id === 'beta').countries.ES.reviewed).toBe('2026-12-08');
+  });
+  it('gives today as a local YYYY-MM-DD date', () => {
+    expect(localToday(new Date(2026, 0, 5, 23, 30))).toBe('2026-01-05');
   });
   it('refuses a duplicate row and still applies later rows', () => {
     const { report } = apply([sheetRow('beta'), sheetRow('beta'), sheetRow('nope'), sheetRow('alpha')]);
