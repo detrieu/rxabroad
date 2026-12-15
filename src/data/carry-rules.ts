@@ -1,3 +1,4 @@
+import carryDefaultsJson from './carry-defaults.json';
 import type { CountryCode, CountryEntry, Drug, Status } from './types';
 
 // What a traveler bringing their own supply needs to know, shown on the travel card and the medicine pages.
@@ -40,6 +41,8 @@ export type DefaultRule = Rule & {
   checkedAt: string;
   /** Whether the allowance also covers medicines not registered in that country. */
   coversUnregistered?: boolean;
+  /** ISO date the pharmacist ruled on it. */
+  reviewed?: string;
 };
 export type CarryDefaults = Partial<Record<CountryCode, { rx?: DefaultRule; otc?: DefaultRule }>>;
 export type CarryKind = 'controlled' | 'default' | 'none';
@@ -172,7 +175,7 @@ export const CONTROLLED_RULE: Partial<Record<CountryCode, Rule & { byDrug?: Reco
 };
 
 // Values come from the pharmacist's rulings, each with a source and a date.
-export const CARRY_DEFAULTS: CarryDefaults = {};
+export const CARRY_DEFAULTS: CarryDefaults = carryDefaultsJson as CarryDefaults;
 
 function withoutByDrug(r: Rule & { byDrug?: Record<string, Rule> }): Rule {
   const copy = { ...r };
