@@ -215,14 +215,43 @@ describe('the pre-filled sheet', () => {
   const read = (f) => fs.readFileSync(path.join(process.cwd(), f), 'utf8');
   const csv = read('research/carry-proposals.csv');
   const rows = parseSheet(csv, CARRY_COLUMNS);
-  const brief = read('research/country-brief-MX-GB-IE-PT-NL-AU-KR.md');
+  const brief = [
+    'research/country-brief-MX-GB-IE-PT-NL-AU-KR.md',
+    'research/country-allowances-US-CA-JP.md',
+    'research/country-allowances-DE-FR-ES-IT.md',
+    'research/country-allowances-SG-VN-AE.md',
+    'research/country-allowances-TR-MA-ET.md',
+  ].map(read).join('\n');
+  const NEW = ['US', 'CA', 'JP', 'DE', 'FR', 'ES', 'IT', 'SG', 'VN', 'AE', 'TR', 'MA', 'ET'];
 
-  it('has the seven countries with rx, otc and controlled once each', () => {
-    expect(rows).toHaveLength(21);
-    expect([...new Set(rows.map((r) => r.country))]).toEqual(['MX', 'GB', 'IE', 'PT', 'NL', 'AU', 'KR']);
-    for (const cc of new Set(rows.map((r) => r.country))) {
-      expect(rows.filter((r) => r.country === cc).map((r) => r.rule)).toEqual(['rx', 'otc', 'controlled']);
+  it('has the seven new-rule countries with rx, otc and controlled once each', () => {
+    const seven = rows.filter((r) => !NEW.includes(r.country));
+    expect(seven).toHaveLength(21);
+    expect([...new Set(seven.map((r) => r.country))]).toEqual(['MX', 'GB', 'IE', 'PT', 'NL', 'AU', 'KR']);
+    for (const cc of new Set(seven.map((r) => r.country))) {
+      expect(seven.filter((r) => r.country === cc).map((r) => r.rule)).toEqual(['rx', 'otc', 'controlled']);
     }
+  });
+
+  it('has the 13 live countries with rx and otc once each, and no controlled row', () => {
+    const live = rows.filter((r) => NEW.includes(r.country));
+    expect(rows).toHaveLength(47);
+    expect([...new Set(live.map((r) => r.country))]).toEqual(NEW);
+    for (const cc of NEW) {
+      expect(live.filter((r) => r.country === cc).map((r) => r.rule)).toEqual(['rx', 'otc']);
+    }
+  });
+
+  it('uses the pharmacist\'s 30 days for Italy', () => {
+    const it = rows.find((r) => r.country === 'IT' && r.rule === 'rx');
+    expect(it.maxDays).toBe('30');
+  });
+
+  it('leaves the conflicting UAE rule for the pharmacist', () => {
+    const ae = rows.find((r) => r.country === 'AE' && r.rule === 'rx');
+    expect(ae.text).toBe('');
+    expect(ae.openPoints).toMatch(/6 months/);
+    expect(ae.openPoints).toMatch(/3 months/);
   });
 
   it('copies quotes and sources from the brief', () => {
@@ -263,7 +292,7 @@ describe('the pre-filled sheet', () => {
 
   it('applies nothing as committed', () => {
     const { report } = run(rows);
-    expect(report.skipped).toHaveLength(21);
+    expect(report.skipped).toHaveLength(47);
     expect(report.applied).toHaveLength(0);
     expect(report.refused).toHaveLength(0);
   });
