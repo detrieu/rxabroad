@@ -8,47 +8,49 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Visitors may bring up to a 90-day supply. Carry a prescription or doctor’s note in English, and keep the medicine in its original container. | limit | 90 |  | false | https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items | 2026-12-15 |
+| OTC default | Visitors may bring up to a 90-day supply for personal use. Keep the medicine in its original container. | limit | 90 |  | false | https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items | 2026-12-15 |
 | Controlled | Controlled here. Keep it in the original labeled pharmacy container and bring only what you need (generally no more than a 90-day supply). Arriving from abroad, declare it at customs and carry a prescription or doctor’s note in English. |  |  |  |  | https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items |  |
 
 ## United Kingdom (GB)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | You may bring a reasonable amount of medicine for your own use, or for someone in your household, without a licence. | limit |  |  | true | https://www.legislation.gov.uk/uksi/2012/1916/regulation/17 | 2026-12-16 |
+| OTC default | You may bring a reasonable amount of medicine for your own use, or for someone in your household, without a licence. | limit |  |  | true | https://www.legislation.gov.uk/uksi/2012/1916/regulation/17 | 2026-12-16 |
+| Controlled | Controlled here. You may bring up to a 3-month supply, prescribed to you in the country where you live. Carry it on you, with a letter from your prescriber. | limit | 90 |  |  | https://www.gov.uk/guidance/controlled-drugs-personal-licences | 2026-12-15 |
 
 ## Canada (CA)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Visitors may bring up to a 90-day supply or a single course of treatment, whichever is less. Keep the medicine in the package a pharmacy dispensed, in its original retail package, or with its original label. | limit | 90 |  | false | https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/importation-exportation/personal-use-health-products-guidance/document.html | 2026-12-15 |
+| OTC default | Visitors may bring a personal-use quantity of non-prescription medicines and natural health products: up to a 90-day supply or a single course of treatment, whichever is less. Keep the original label. | limit | 90 |  | false | https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/importation-exportation/personal-use-health-products-guidance/document.html | 2026-12-15 |
 | Controlled | Controlled here. Bring no more than a 90-day supply, in the labeled container your pharmacy dispensed it in, and declare it to customs on arrival. A doctor’s letter is optional. |  |  |  |  | https://www.canada.ca/en/health-canada/services/health-concerns/controlled-substances-precursor-chemicals/controlled-substances/compliance-monitoring/travelling-into-and-out-of-canada-with-prescription-medication-containing-controlled-substances.html |  |
 
 ## Germany (DE)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Medicines for your own use are allowed in the quantity of usual personal need, which German authorities take to be at most 3 months of each medicine at the recommended dose. | limit | 90 |  | true | https://www.bundesgesundheitsministerium.de/arzneimittel-aus-dem-ausland | 2026-12-15 |
+| OTC default | The same rule applies whether or not a medicine is prescription-only or pharmacy-only: at most 3 months of each medicine at the recommended dose. | limit | 90 |  | true | https://www.bundesgesundheitsministerium.de/arzneimittel-aus-dem-ausland | 2026-12-15 |
 | Controlled | Controlled here. Officially, you need a doctor’s certificate giving the dose, the active substance and the length of your trip, endorsed by your home health authority, for trips of up to 30 days. At the least, carry it in its original labeled container with your prescription. |  |  |  |  | https://www.bfarm.de/EN/Federal-Opium-Agency/Narcotic-drugs/Travelling-with-narcotic-drugs/_node.html |  |
 
 ## France (FR)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Bring up to 3 months of treatment, or the treatment length on your prescription. Show the prescription if the treatment is longer than 3 months. | limit | 90 |  | false | https://douane.gouv.fr/fiche/le-transport-de-medicaments-en-france-par-des-particuliers | 2026-12-15 |
+| OTC default | Bring up to 3 months of treatment. | limit | 90 |  | false | https://douane.gouv.fr/fiche/le-transport-de-medicaments-en-france-par-des-particuliers | 2026-12-15 |
 | Controlled | Controlled here. Officially, you must carry it yourself and be able to show the original prescription, with no more than the prescription covers (about four weeks if it gives no duration). At the least, carry it in its original labeled container with your prescription. |  |  |  |  | https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-medicaments |  |
 
 ## Mexico (MX)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Bring only what you need for your stay. Carry the prescription and your doctor’s contact details or licence number. | document |  |  | false | https://consulmex.sre.gob.mx/montreal/es/viaje-a-mexico/396-que-puedo-llevar-en-mi-viaje-a-mexico | 2026-12-16 |
+| OTC default | Bring only what you need for your stay. | limit |  |  | false | https://consulmex.sre.gob.mx/montreal/es/viaje-a-mexico/396-que-puedo-llevar-en-mi-viaje-a-mexico | 2026-12-16 |
+| Controlled | Controlled here. Show customs your prescription, or a permit from the health authority of the country you travel from. | document |  |  |  | https://www.salud.gob.mx/unidades/cdi/nom/compi/ris.html | 2026-12-15 |
 
 ## Ethiopia (ET)
 
@@ -61,8 +63,8 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Up to 1 month’s supply of medicines that are prescription-only in Japan, and of poisons and powerful drugs. For more, apply online for an import confirmation (輸入確認証) and receive it before you leave home. | limit | 30 |  | false | https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html | 2026-12-15 |
+| OTC default | Up to 2 months’ supply of other medicines and quasi-drugs. Topical medicines: up to 24 per item, standard size. | limit | 60 |  | false | https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html | 2026-12-15 |
 | Controlled | Controlled here. Japan’s rule depends on the medicine. Narcotics and stimulant raw materials need written permission before you travel (apply at least 14 days ahead); psychotropics are allowed up to a set quantity. Check which applies to yours. Bring no more than a one-month supply. |  |  |  |  | https://www.ncd.mhlw.go.jp/en/application2.html |  |
 | Controlled: oxycodone | Controlled here as a narcotic under Japanese law. You need written permission from a Regional Bureau of Health and Welfare before you travel: apply at least 14 days ahead with a doctor’s certificate. Without it you cannot bring it in, even with a prescription. Bring no more than a one-month supply. |  |  |  |  | https://www.ncd.mhlw.go.jp/en/application2.html |  |
 | Controlled: hydrocodone | Controlled here as a narcotic under Japanese law. You need written permission from a Regional Bureau of Health and Welfare before you travel: apply at least 14 days ahead with a doctor’s certificate. Without it you cannot bring it in, even with a prescription. Bring no more than a one-month supply. |  |  |  |  | https://www.ncd.mhlw.go.jp/en/application2.html |  |
@@ -75,7 +77,7 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
+| Rx default | No import permit is needed for up to 30 days of non-controlled medicine, by the dose on your prescription. Show a copy of the prescription at customs. | limit | 30 |  | false | https://vanphongso.medinet.gov.vn/danh-sach-thu-tuc-hanh-chinh/cap-phep-nhap-khau-thuoc-thuoc-hanh-ly-ca-nhan-cua-to-chuc-ca-nhan-nhap-canh-gu-tthcmobile4626-73711.aspx | 2026-12-15 |
 | OTC default |  |  |  |  |  |  |  |
 | Controlled | Controlled here. Without an import licence, bring no more than 7 days’ dose of a narcotic or 10 days’ dose of a psychotropic, as on your prescription, and carry the prescription. |  |  |  |  | https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-163-2025-nd-cp-45343.htm |  |
 
@@ -83,7 +85,7 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
+| Rx default | Bring up to 3 months’ supply. Carry a copy of the prescription or doctor’s letter, and keep each medicine in its original container, labelled by the dispensing pharmacy. | limit | 90 |  | false | https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-medications/ | 2026-12-15 |
 | OTC default |  |  |  |  |  |  |  |
 | Controlled | Controlled here. You need approval from Singapore’s Health Sciences Authority before you travel, and may bring at most a 3-month supply, in the original labeled container. No approval is needed if you stay inside the airport transit zone. |  |  |  |  | https://file.go.gov.sg/document-guide-for-bringing-in-personal-medications.pdf |  |
 
@@ -98,60 +100,65 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Bring only what you need for your own use, with your prescription. | document |  |  | false | https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Guia_viajantes.pdf | 2026-12-16 |
+| OTC default | Bring only what you need for your own use. | limit |  |  | false | https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Guia_viajantes.pdf | 2026-12-16 |
+| Controlled | Controlled here. You may bring up to 30 days of treatment for your own use, with a medical document showing you need it. | limit | 30 |  |  | https://files.dre.pt/1s/2023/03/04500/0000200010.pdf | 2026-12-15 |
 
 ## Türkiye (TR)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Bring a reasonable quantity for the length of your stay. Show customs a report from a health institution, a doctor’s report or a prescription. | document |  |  | false | https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri | 2026-12-15 |
+| OTC default | Bring a reasonable quantity for the length of your stay. Show customs a report from a health institution, a doctor’s report or a prescription. | document |  |  | false | https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri | 2026-12-15 |
 | Controlled | Controlled here, on a red or green prescription. Carry it in its original labeled packaging with your prescription or a doctor’s report giving the medicine and your dose, and bring only enough for your stay. Show them at customs if asked. |  |  |  |  | https://www.incb.org/documents/Travellers/files/TUR_ENG_2017.pdf |  |
 
 ## Italy (IT)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Bring a treatment of no more than 30 days. | limit | 30 |  | true | https://www.aifa.gov.it/sites/default/files/dl_24-04-2006_ndeg219.pdf | 2026-12-15 |
+| OTC default | Bring a treatment of no more than 30 days. | limit | 30 |  | true | https://www.aifa.gov.it/sites/default/files/dl_24-04-2006_ndeg219.pdf | 2026-12-15 |
 | Controlled | Controlled here. Officially, you need a certificate based on a valid prescription, endorsed by your home health authority and valid for up to 30 days. With only one package, a valid prescription is enough. At the least, carry it in its original labeled container with your prescription. |  |  |  |  | https://www.salute.gov.it/new/en/tema/medicinali-stupefacenti-e-precursori-di-droghe/travelling-internationally-medicines-containing/ |  |
 
 ## Spain (ES)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Bring no more than 3 months of treatment. Larger quantities are accepted only in exceptional cases, if justified. Customs may ask for a prescription or medical report. | limit | 90 |  | false | https://www.aemps.gob.es/industria-farmaceutica/comercio-exterior/medicamentos-destinados-al-tratamiento-de-los-viajeros/ | 2026-12-15 |
+| OTC default | Bring no more than 3 months of treatment. | limit | 90 |  | false | https://www.aemps.gob.es/industria-farmaceutica/comercio-exterior/medicamentos-destinados-al-tratamiento-de-los-viajeros/ | 2026-12-15 |
 | Controlled | Controlled here. Officially, you need a permit from the Spanish medicines agency (AEMPS) before you travel, covering up to three months of treatment. At the least, carry it in its original labeled container with your prescription. |  |  |  |  | https://www.aemps.gob.es/industria-farmaceutica/comercio-exterior/medicamentos-destinados-al-tratamiento-de-los-viajeros/ |  |
 
 ## Netherlands (NL)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | You may bring most medicines for your own use. Keep them in their original packaging. | allowed |  |  | false | https://www.douane.nl/onderwerpen/reizen-en-vakantie/dit-mag-u-niet-zomaar-meenemen/medicijnen/ | 2026-12-15 |
+| OTC default | You may bring most medicines for your own use. Keep them in their original packaging. | allowed |  |  | false | https://www.douane.nl/onderwerpen/reizen-en-vakantie/dit-mag-u-niet-zomaar-meenemen/medicijnen/ | 2026-12-15 |
+| Controlled | Controlled here under the Opium Act (Opiumwet). Carry it in your name, with a Schengen certificate or a medical certificate in English. A certificate from abroad often has to be legalised. | document |  |  |  | https://kennisbank.douane.nl/handboeken/hvgem/opiumwet/opiumwet-proces_fysiek_toezicht_en_werkzaamheden/ | 2026-12-16 |
 
 ## Ireland (IE)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Arriving from outside the Schengen area, you may bring up to a 3-month supply for your own use. Carry it in its original packaging, with your prescription or a doctor’s letter. | limit | 90 |  | false | https://www.gov.ie/en/service/5e814-travelling-into-ireland-from-schengen-countries-with-prescribed-narcotics-andor-psychotropic-substances | 2026-12-16 |
+| OTC default | Arriving from outside the Schengen area, you may carry a reasonable amount for your own use. | limit |  |  | false | https://www.revenue.ie/en/tax-professionals/tdm/investigations-prosecutions-enforcement/enforcement/medicinal-products-and-unauthorised-counterfeit-medical-preparations.pdf | 2026-12-16 |
+| Controlled | Controlled here. Arriving from a Schengen country, carry an Article 75 certificate for each Schedule 2 or 3 medicine. It covers up to 30 days. Arriving from elsewhere, bring up to 3 months with your prescription or a doctor’s letter. | limit |  |  |  | https://www.gov.ie/en/service/5e814-travelling-into-ireland-from-schengen-countries-with-prescribed-narcotics-andor-psychotropic-substances | 2026-12-16 |
 
 ## Australia (AU)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | You may bring up to a 3-month supply, at the maximum dose the manufacturer recommends. Carry the prescription or a letter from your doctor. | limit | 90 |  | true | https://www.legislation.gov.au/F1996B00406/2026-07-01/2026-07-01/text/original/pdf | 2026-12-15 |
+| OTC default | You may bring up to a 3-month supply, at the maximum dose the manufacturer recommends. | limit | 90 |  | true | https://www.legislation.gov.au/F1996B00406/2026-07-01/2026-07-01/text/original/pdf | 2026-12-15 |
+| Controlled | Controlled here. You may bring up to a 3-month supply of medicine prescribed for you. Carry the prescription or a doctor’s letter, keep the dispensing label on, and declare it on arrival. | limit | 90 |  |  | https://www.odc.gov.au/travellers/travelling-or-australia-medicines-and-medical-devices | 2026-12-16 |
 
 ## South Korea (KR)
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | You may bring up to 6 containers in total, or 3 months’ supply at the label dose if that is more than 6, of medicines approved by the regulator in the country where they were prescribed or bought. Single-ingredient pseudoephedrine, ephedrine and ergotamine products are checked even within this limit. | limit |  |  | true | https://www.e-health.go.kr/gh/heNws/selectBbsDtlViewInfo.do?menuId=200048&bbsId=U00186&bbsNo=422281 | 2026-12-16 |
+| OTC default | Medicines bought at a pharmacy have the same limit as prescription medicines: up to 6 containers in total, or 3 months’ supply at the label dose if that is more. Single-ingredient pseudoephedrine, ephedrine and ergotamine products are checked even within this limit. | limit |  |  | true | https://www.e-health.go.kr/gh/heNws/selectBbsDtlViewInfo.do?menuId=200048&bbsId=U00186&bbsNo=422281 | 2026-12-16 |
+| Controlled | Controlled here. You need approval from Korea’s Ministry of Food and Drug Safety (MFDS) before you bring it in, whatever your nationality. Processing takes 10 days, so apply before you leave. | permit |  |  |  | https://www.mfds.go.kr/brd/m_74/view.do?seq=43906 | 2026-12-16 |
 
 ## United Arab Emirates (AE)
 

@@ -65,7 +65,7 @@ describe('drugInCountryMeta', () => {
         `${ask}. Status: ${statusMeta(entry.status).label}.` +
         (entry.verified ? ` Checked against ${entry.verified.registry} on ${formatDate(entry.verified.checked)}.` : ''),
     };
-    const meta = drugInCountryMeta(drug, country, entry, carryRuleFor(drug, country.code, entry));
+    const meta = drugInCountryMeta(drug, country, entry, carryRuleFor(drug, country.code, entry, {}));
     expect(meta).toEqual(legacy);
     expect(meta.title).toBe('Amoxicillin in France: Clamoxyl');
   });

@@ -71,8 +71,10 @@ describe('carry-rule country defaults', () => {
   });
 
   it('never falls through to a default for CONTROLLED or BANNED', () => {
-    expect(run('GB', 'CONTROLLED')).toEqual({ rule: undefined, caution: 'CONTROLLED', kind: 'controlled' });
-    expect(run('GB', 'BANNED')).toEqual({ caution: 'BANNED', kind: 'controlled' });
+    // Morocco has defaults here and no controlled rule of its own.
+    const ma: CarryDefaults = { MA: { rx: RX_DEFAULT_UNREG, otc: OTC_DEFAULT } };
+    expect(run('MA', 'CONTROLLED', ma)).toEqual({ rule: undefined, caution: 'CONTROLLED', kind: 'controlled' });
+    expect(run('MA', 'BANNED', ma)).toEqual({ caution: 'BANNED', kind: 'controlled' });
     expect(run('JP', 'BANNED').rule).toBeUndefined();
     expect(run('JP', 'BANNED').caution).toBe('BANNED');
   });
@@ -93,8 +95,10 @@ describe('carry-rule country defaults', () => {
     expect(run('GB', 'RX').rule).toMatchObject({ verdict: 'limit', maxDays: 90, applyDaysBefore: 0, checkedAt: '2026-01-01', source: 'https://example.org/rx' });
   });
 
-  it('ships with no defaults set', () => {
-    expect(CARRY_DEFAULTS).toEqual({});
+  it('ships only defaults the pharmacist has reviewed', () => {
+    for (const [code, rules] of Object.entries(CARRY_DEFAULTS)) {
+      for (const [rule, r] of Object.entries(rules)) expect(r.reviewed, `${code} ${rule}`).toBeTruthy();
+    }
   });
 });
 
@@ -103,7 +107,7 @@ function legacyCarryRuleFor(drug: Drug, code: CountryCode, entry: CountryEntry) 
   const countryRule = CONTROLLED_RULE[code];
   const rule = countryRule?.byDrug?.[drug.id] ?? (entry.status === 'CONTROLLED' ? countryRule : undefined);
   const caution = entry.status === 'BANNED' || entry.status === 'CONTROLLED' ? entry.status : rule ? 'CONTROLLED' : undefined;
-  const own = rule && { text: rule.text, source: rule.source, permit: rule.permit, maxSupply: rule.maxSupply, documents: rule.documents, thresholdMg: rule.thresholdMg, thresholdNeeds: rule.thresholdNeeds };
+  const own = rule && { text: rule.text, source: rule.source, permit: rule.permit, maxSupply: rule.maxSupply, documents: rule.documents, thresholdMg: rule.thresholdMg, thresholdNeeds: rule.thresholdNeeds, verdict: rule.verdict, maxDays: rule.maxDays, checkedAt: rule.checkedAt };
   return { rule: own, caution };
 }
 
@@ -112,7 +116,7 @@ describe('carry-rule parity with the previous behaviour', () => {
     for (const drug of DRUGS) {
       for (const country of COUNTRIES) {
         const e = entryFor(drug, country.code);
-        const now = carryRuleFor(drug, country.code, e);
+        const now = carryRuleFor(drug, country.code, e, {});
         const before = legacyCarryRuleFor(drug, country.code, e);
         expect(now.rule).toEqual(before.rule);
         expect(now.caution).toBe(before.caution);

@@ -211,7 +211,7 @@ describe('CLI', () => {
   });
 });
 
-describe('the pre-filled sheet', () => {
+describe('the committed sheet', () => {
   const read = (f) => fs.readFileSync(path.join(process.cwd(), f), 'utf8');
   const csv = read('research/carry-proposals.csv');
   const rows = parseSheet(csv, CARRY_COLUMNS);
@@ -221,6 +221,7 @@ describe('the pre-filled sheet', () => {
     'research/country-allowances-DE-FR-ES-IT.md',
     'research/country-allowances-SG-VN-AE.md',
     'research/country-allowances-TR-MA-ET.md',
+    'research/carry-rulings-evidence.md',
   ].map(read).join('\n');
   const NEW = ['US', 'CA', 'JP', 'DE', 'FR', 'ES', 'IT', 'SG', 'VN', 'AE', 'TR', 'MA', 'ET'];
 
@@ -272,12 +273,12 @@ describe('the pre-filled sheet', () => {
     for (const r of rows) {
       const full = Boolean(r.source && r.quote && r.rating);
       expect(Boolean(r.text), `${r.country} ${r.rule}`).toBe(full);
-      expect(r.checkedAt, `${r.country} ${r.rule}`).toBe(r.source ? '2026-12-15' : '');
+      expect(r.checkedAt, `${r.country} ${r.rule}`).toMatch(r.source ? /^2026-12-1[56]$/ : /^$/);
     }
   });
 
-  it('leaves the pharmacist columns empty', () => {
-    for (const r of rows) {
+  it('leaves the pharmacist columns empty on rows without a ruling', () => {
+    for (const r of rows.filter((row) => !row.decision)) {
       for (const f of ['decision', 'reviewed', 'coversUnregistered', 'applyDaysBefore']) expect(r[f]).toBe('');
     }
   });
@@ -290,10 +291,11 @@ describe('the pre-filled sheet', () => {
     }
   });
 
-  it('applies nothing as committed', () => {
-    const { report } = run(rows);
-    expect(report.skipped).toHaveLength(47);
-    expect(report.applied).toHaveLength(0);
+  it('applies every ruled default and refuses none', () => {
+    const codes = [...new Set(rows.map((r) => r.country))];
+    const { report } = applyCarryProposals({ rows, defaults: {}, codes, today: TODAY });
+    const ruled = rows.filter((r) => r.rule !== 'controlled' && ['approve', 'edit'].includes(r.decision));
+    expect(report.applied).toHaveLength(ruled.length);
     expect(report.refused).toHaveLength(0);
   });
 });
