@@ -95,8 +95,10 @@ describe('carry-rule country defaults', () => {
     expect(run('GB', 'RX').rule).toMatchObject({ verdict: 'limit', maxDays: 90, applyDaysBefore: 0, checkedAt: '2026-01-01', source: 'https://example.org/rx' });
   });
 
-  it('ships with no defaults set', () => {
-    expect(CARRY_DEFAULTS).toEqual({});
+  it('ships only defaults the pharmacist has reviewed', () => {
+    for (const [code, rules] of Object.entries(CARRY_DEFAULTS)) {
+      for (const [rule, r] of Object.entries(rules)) expect(r.reviewed, `${code} ${rule}`).toBeTruthy();
+    }
   });
 });
 

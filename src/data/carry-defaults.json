@@ -1,1 +1,311 @@
-{}
+{
+  "AU": {
+    "rx": {
+      "text": "You may bring up to a 3-month supply, at the maximum dose the manufacturer recommends. Carry the prescription or a letter from your doctor.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": true,
+      "source": "https://www.legislation.gov.au/F1996B00406/2026-07-01/2026-07-01/text/original/pdf",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "You may bring up to a 3-month supply, at the maximum dose the manufacturer recommends.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": true,
+      "source": "https://www.legislation.gov.au/F1996B00406/2026-07-01/2026-07-01/text/original/pdf",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "CA": {
+    "rx": {
+      "text": "Visitors may bring up to a 90-day supply or a single course of treatment, whichever is less. Keep the medicine in the package a pharmacy dispensed, in its original retail package, or with its original label.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/importation-exportation/personal-use-health-products-guidance/document.html",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Visitors may bring a personal-use quantity of non-prescription medicines and natural health products: up to a 90-day supply or a single course of treatment, whichever is less. Keep the original label.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/importation-exportation/personal-use-health-products-guidance/document.html",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "DE": {
+    "rx": {
+      "text": "Medicines for your own use are allowed in the quantity of usual personal need, which German authorities take to be at most 3 months of each medicine at the recommended dose.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": true,
+      "source": "https://www.bundesgesundheitsministerium.de/arzneimittel-aus-dem-ausland",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "The same rule applies whether or not a medicine is prescription-only or pharmacy-only: at most 3 months of each medicine at the recommended dose.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": true,
+      "source": "https://www.bundesgesundheitsministerium.de/arzneimittel-aus-dem-ausland",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "ES": {
+    "rx": {
+      "text": "Bring no more than 3 months of treatment. Larger quantities are accepted only in exceptional cases, if justified. Customs may ask for a prescription or medical report.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://www.aemps.gob.es/industria-farmaceutica/comercio-exterior/medicamentos-destinados-al-tratamiento-de-los-viajeros/",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Bring no more than 3 months of treatment.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://www.aemps.gob.es/industria-farmaceutica/comercio-exterior/medicamentos-destinados-al-tratamiento-de-los-viajeros/",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "FR": {
+    "rx": {
+      "text": "Bring up to 3 months of treatment, or the treatment length on your prescription. Show the prescription if the treatment is longer than 3 months.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://douane.gouv.fr/fiche/le-transport-de-medicaments-en-france-par-des-particuliers",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Bring up to 3 months of treatment.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://douane.gouv.fr/fiche/le-transport-de-medicaments-en-france-par-des-particuliers",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "GB": {
+    "rx": {
+      "text": "You may bring a reasonable amount of medicine for your own use, or for someone in your household, without a licence.",
+      "verdict": "limit",
+      "coversUnregistered": true,
+      "source": "https://www.legislation.gov.uk/uksi/2012/1916/regulation/17",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "You may bring a reasonable amount of medicine for your own use, or for someone in your household, without a licence.",
+      "verdict": "limit",
+      "coversUnregistered": true,
+      "source": "https://www.legislation.gov.uk/uksi/2012/1916/regulation/17",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "IE": {
+    "rx": {
+      "text": "Arriving from outside the Schengen area, you may bring up to a 3-month supply for your own use. Carry it in its original packaging, with your prescription or a doctor’s letter.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://www.gov.ie/en/service/5e814-travelling-into-ireland-from-schengen-countries-with-prescribed-narcotics-andor-psychotropic-substances",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Arriving from outside the Schengen area, you may carry a reasonable amount for your own use.",
+      "verdict": "limit",
+      "coversUnregistered": false,
+      "source": "https://www.revenue.ie/en/tax-professionals/tdm/investigations-prosecutions-enforcement/enforcement/medicinal-products-and-unauthorised-counterfeit-medical-preparations.pdf",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "IT": {
+    "rx": {
+      "text": "Bring a treatment of no more than 30 days.",
+      "verdict": "limit",
+      "maxDays": 30,
+      "coversUnregistered": true,
+      "source": "https://www.aifa.gov.it/sites/default/files/dl_24-04-2006_ndeg219.pdf",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Bring a treatment of no more than 30 days.",
+      "verdict": "limit",
+      "maxDays": 30,
+      "coversUnregistered": true,
+      "source": "https://www.aifa.gov.it/sites/default/files/dl_24-04-2006_ndeg219.pdf",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "JP": {
+    "rx": {
+      "text": "Up to 1 month’s supply of medicines that are prescription-only in Japan, and of poisons and powerful drugs. For more, apply online for an import confirmation (輸入確認証) and receive it before you leave home.",
+      "verdict": "limit",
+      "maxDays": 30,
+      "coversUnregistered": false,
+      "source": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Up to 2 months’ supply of other medicines and quasi-drugs. Topical medicines: up to 24 per item, standard size.",
+      "verdict": "limit",
+      "maxDays": 60,
+      "coversUnregistered": false,
+      "source": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "KR": {
+    "rx": {
+      "text": "You may bring up to 6 containers in total, or 3 months’ supply at the label dose if that is more than 6, of medicines approved by the regulator in the country where they were prescribed or bought. Single-ingredient pseudoephedrine, ephedrine and ergotamine products are checked even within this limit.",
+      "verdict": "limit",
+      "coversUnregistered": true,
+      "source": "https://www.e-health.go.kr/gh/heNws/selectBbsDtlViewInfo.do?menuId=200048&bbsId=U00186&bbsNo=422281",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Medicines bought at a pharmacy have the same limit as prescription medicines: up to 6 containers in total, or 3 months’ supply at the label dose if that is more. Single-ingredient pseudoephedrine, ephedrine and ergotamine products are checked even within this limit.",
+      "verdict": "limit",
+      "coversUnregistered": true,
+      "source": "https://www.e-health.go.kr/gh/heNws/selectBbsDtlViewInfo.do?menuId=200048&bbsId=U00186&bbsNo=422281",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "MX": {
+    "rx": {
+      "text": "Bring only what you need for your stay. Carry the prescription and your doctor’s contact details or licence number.",
+      "verdict": "document",
+      "coversUnregistered": false,
+      "source": "https://consulmex.sre.gob.mx/montreal/es/viaje-a-mexico/396-que-puedo-llevar-en-mi-viaje-a-mexico",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Bring only what you need for your stay.",
+      "verdict": "limit",
+      "coversUnregistered": false,
+      "source": "https://consulmex.sre.gob.mx/montreal/es/viaje-a-mexico/396-que-puedo-llevar-en-mi-viaje-a-mexico",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "NL": {
+    "rx": {
+      "text": "You may bring most medicines for your own use. Keep them in their original packaging.",
+      "verdict": "allowed",
+      "coversUnregistered": false,
+      "source": "https://www.douane.nl/onderwerpen/reizen-en-vakantie/dit-mag-u-niet-zomaar-meenemen/medicijnen/",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "You may bring most medicines for your own use. Keep them in their original packaging.",
+      "verdict": "allowed",
+      "coversUnregistered": false,
+      "source": "https://www.douane.nl/onderwerpen/reizen-en-vakantie/dit-mag-u-niet-zomaar-meenemen/medicijnen/",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "PT": {
+    "rx": {
+      "text": "Bring only what you need for your own use, with your prescription.",
+      "verdict": "document",
+      "coversUnregistered": false,
+      "source": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Guia_viajantes.pdf",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Bring only what you need for your own use.",
+      "verdict": "limit",
+      "coversUnregistered": false,
+      "source": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Guia_viajantes.pdf",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "SG": {
+    "rx": {
+      "text": "Bring up to 3 months’ supply. Carry a copy of the prescription or doctor’s letter, and keep each medicine in its original container, labelled by the dispensing pharmacy.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-medications/",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "TR": {
+    "rx": {
+      "text": "Bring a reasonable quantity for the length of your stay. Show customs a report from a health institution, a doctor’s report or a prescription.",
+      "verdict": "document",
+      "coversUnregistered": false,
+      "source": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Bring a reasonable quantity for the length of your stay. Show customs a report from a health institution, a doctor’s report or a prescription.",
+      "verdict": "document",
+      "coversUnregistered": false,
+      "source": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-muafiyetleri",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "US": {
+    "rx": {
+      "text": "Visitors may bring up to a 90-day supply. Carry a prescription or doctor’s note in English, and keep the medicine in its original container.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Visitors may bring up to a 90-day supply for personal use. Keep the medicine in its original container.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "VN": {
+    "rx": {
+      "text": "No import permit is needed for up to 30 days of non-controlled medicine, by the dose on your prescription. Show a copy of the prescription at customs.",
+      "verdict": "limit",
+      "maxDays": 30,
+      "coversUnregistered": false,
+      "source": "https://vanphongso.medinet.gov.vn/danh-sach-thu-tuc-hanh-chinh/cap-phep-nhap-khau-thuoc-thuoc-hanh-ly-ca-nhan-cua-to-chuc-ca-nhan-nhap-canh-gu-tthcmobile4626-73711.aspx",
+      "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  }
+}
