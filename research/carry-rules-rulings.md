@@ -18,6 +18,7 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 |---|---|---|---|---|---|---|---|
 | Rx default |  |  |  |  |  |  |  |
 | OTC default |  |  |  |  |  |  |  |
+| Controlled | Controlled here. You may bring up to a 3-month supply, prescribed to you in the country where you live. Carry it on you, with a letter from your prescriber. | limit | 90 |  |  | https://www.gov.uk/guidance/controlled-drugs-personal-licences | 2026-12-15 |
 
 ## Canada (CA)
 
@@ -49,6 +50,7 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 |---|---|---|---|---|---|---|---|
 | Rx default |  |  |  |  |  |  |  |
 | OTC default |  |  |  |  |  |  |  |
+| Controlled | Controlled here. Show customs your prescription, or a permit from the health authority of the country you travel from. | document |  |  |  | https://www.salud.gob.mx/unidades/cdi/nom/compi/ris.html | 2026-12-15 |
 
 ## Ethiopia (ET)
 
@@ -100,6 +102,7 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 |---|---|---|---|---|---|---|---|
 | Rx default |  |  |  |  |  |  |  |
 | OTC default |  |  |  |  |  |  |  |
+| Controlled | Controlled here. You may bring up to 30 days of treatment for your own use, with a medical document showing you need it. | limit | 30 |  |  | https://files.dre.pt/1s/2023/03/04500/0000200010.pdf | 2026-12-15 |
 
 ## Türkiye (TR)
 
@@ -131,6 +134,7 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 |---|---|---|---|---|---|---|---|
 | Rx default |  |  |  |  |  |  |  |
 | OTC default |  |  |  |  |  |  |  |
+| Controlled | Controlled here under the Opium Act (Opiumwet). Carry it in your name, with a Schengen certificate or a medical certificate in English. A certificate from abroad often has to be legalised. | document |  |  |  | https://kennisbank.douane.nl/handboeken/hvgem/opiumwet/opiumwet-proces_fysiek_toezicht_en_werkzaamheden/ | 2026-12-16 |
 
 ## Ireland (IE)
 
@@ -138,6 +142,7 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 |---|---|---|---|---|---|---|---|
 | Rx default |  |  |  |  |  |  |  |
 | OTC default |  |  |  |  |  |  |  |
+| Controlled | Controlled here. Arriving from a Schengen country, carry an Article 75 certificate for each Schedule 2 or 3 medicine. It covers up to 30 days. Arriving from elsewhere, bring up to 3 months with your prescription or a doctor’s letter. | limit |  |  |  | https://www.gov.ie/en/service/5e814-travelling-into-ireland-from-schengen-countries-with-prescribed-narcotics-andor-psychotropic-substances | 2026-12-16 |
 
 ## Australia (AU)
 
@@ -145,6 +150,7 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 |---|---|---|---|---|---|---|---|
 | Rx default |  |  |  |  |  |  |  |
 | OTC default |  |  |  |  |  |  |  |
+| Controlled | Controlled here. You may bring up to a 3-month supply of medicine prescribed for you. Carry the prescription or a doctor’s letter, keep the dispensing label on, and declare it on arrival. | limit | 90 |  |  | https://www.odc.gov.au/travellers/travelling-or-australia-medicines-and-medical-devices | 2026-12-16 |
 
 ## South Korea (KR)
 
@@ -152,6 +158,7 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 |---|---|---|---|---|---|---|---|
 | Rx default |  |  |  |  |  |  |  |
 | OTC default |  |  |  |  |  |  |  |
+| Controlled | Controlled here. You need approval from Korea’s Ministry of Food and Drug Safety (MFDS) before you bring it in, whatever your nationality. Processing takes 10 days, so apply before you leave. | permit |  |  |  | https://www.mfds.go.kr/brd/m_74/view.do?seq=43906 | 2026-12-16 |
 
 ## United Arab Emirates (AE)
 
