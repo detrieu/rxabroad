@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { PlaneIcon, Trash2Icon } from 'lucide-react';
 import { bannerNote, entryFor, hasName, isInProgress, type Country, type CountryEntry, type Drug } from '@/data';
 import { CAUTION_TEXT, carryRuleFor } from '@/data/carry-rules';
+import { carryVerdict } from '@/lib/carry-verdict';
 import { evidenceFor } from '@/lib/evidence';
 import { formatDate } from '@/lib/dates';
 import { carryRowLines, daysLabel, type Trip } from '@/lib/trip-check';
@@ -16,6 +17,7 @@ import { StatusPill } from './StatusPill';
 import { PassportStamp } from './PassportStamp';
 import { PharmacistNote } from './PharmacistNote';
 import { ShowPharmacist } from './ShowPharmacist';
+import { VerdictBadge } from './VerdictBadge';
 
 interface TravelPassProps {
   country: Country | null;
@@ -126,6 +128,8 @@ export function Field({ label, children, className }: { label: string; children:
 function CarryRow({ drug, country, onRemove, trip }: { drug: Drug; country: Country; onRemove: (id: string) => void; trip: Trip }) {
   const entry = entryFor(drug, country.code);
   const { rule, caution, kind } = carryRuleFor(drug, country.code, entry);
+  const verdict = carryVerdict({ rule, caution, kind });
+  const badge = verdict && <VerdictBadge verdict={verdict} className="mt-2 block w-fit" />;
   return (
     <li className="travel-card__row border-t px-5 py-4 first:border-t-0">
       <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
@@ -145,28 +149,34 @@ function CarryRow({ drug, country, onRemove, trip }: { drug: Drug; country: Coun
       {entry.note && <p className="text-muted-foreground mt-1 text-[0.82rem] leading-relaxed">{entry.note}</p>}
       {entry.pharmacistNote && <PharmacistNote note={entry.pharmacistNote} className="mt-1" />}
       {caution && (
-        <CautionBox caution={caution} className="mt-2 py-2 text-[0.8rem] leading-snug">
-            {rule?.text ?? CAUTION_TEXT[caution]}
-            {rule?.source && (
-              <>
-                {' '}
-                <a href={rule.source} target="_blank" rel="noopener noreferrer" className="no-print underline underline-offset-2">
-                  Official rule
-                </a>
-              </>
-            )}
-            {rule && hasBringingGuide(country.code) && (
-              <>
-                {' · '}
-                <Link href={`/country/${country.slug}#${BRINGING_ANCHOR}`} className="no-print underline underline-offset-2">
-                  Details
-                </Link>
-              </>
-            )}
-        </CautionBox>
+        <>
+          {badge}
+          <CautionBox caution={caution} className="mt-2 py-2 text-[0.8rem] leading-snug">
+              {rule?.text ?? CAUTION_TEXT[caution]}
+              {rule?.source && (
+                <>
+                  {' '}
+                  <a href={rule.source} target="_blank" rel="noopener noreferrer" className="no-print underline underline-offset-2">
+                    Official rule
+                  </a>
+                </>
+              )}
+              {rule && hasBringingGuide(country.code) && (
+                <>
+                  {' · '}
+                  <Link href={`/country/${country.slug}#${BRINGING_ANCHOR}`} className="no-print underline underline-offset-2">
+                    Details
+                  </Link>
+                </>
+              )}
+          </CautionBox>
+        </>
       )}
       {!caution && kind === 'default' && rule && (
-        <CautionBox caution="DEFAULT" className="mt-2 py-2 text-[0.8rem] leading-snug">{rule.text}</CautionBox>
+        <>
+          {badge}
+          <CautionBox caution="DEFAULT" className="mt-2 py-2 text-[0.8rem] leading-snug">{rule.text}</CautionBox>
+        </>
       )}
       {carryRowLines({ rule, caution, kind }, trip).map((line) => (
         <p key={line.kind} className="mt-2 text-[0.8rem] font-semibold leading-snug">

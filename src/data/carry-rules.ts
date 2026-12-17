@@ -9,6 +9,8 @@ export const CAUTION_TEXT: Partial<Record<Status, string>> = {
   CONTROLLED: 'Controlled here. Carry your prescription and a doctor’s letter, in original packaging. Some countries require advance permission.',
 };
 
+export type Verdict = 'allowed' | 'limit' | 'document' | 'permit' | 'banned';
+
 // Country-specific advice for travelers carrying controlled medicines, replacing the generic caution.
 // `source` is set where the text restates a rule the country publishes. `byDrug` covers countries whose
 // rule differs by medicine (Japan treats narcotics, psychotropics and stimulants differently).
@@ -27,7 +29,7 @@ export type Rule = {
   thresholdNeeds?: 'permit' | 'certificate';
   /** A concentration threshold in percent. Type-only for now: nothing reads it. */
   thresholdPct?: number;
-  verdict?: 'allowed' | 'limit' | 'document' | 'permit' | 'banned';
+  verdict?: Verdict;
   /** The longest supply you can bring, in days. */
   maxDays?: number;
   /** How many days before departure to apply for a permit. */

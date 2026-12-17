@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { ChevronDownIcon } from 'lucide-react';
 import { entryFor, hasName, isSafeSource, statusMeta, type Country, type CountryCode, type CountryEntry, type Drug } from '@/data';
 import { carryRuleFor } from '@/data/carry-rules';
+import { carryLead } from '@/lib/carry-page';
 import { hasThreshold } from '@/lib/threshold';
 import { cn } from '@/lib/utils';
 import { Flag } from './Flag';
@@ -12,6 +13,7 @@ import { AddMedButton } from './AddMedButton';
 import { PharmacistNote } from './PharmacistNote';
 import { ReportProblem } from './ReportProblem';
 import { ThresholdCalculator } from './ThresholdCalculator';
+import { VerdictBadge } from './VerdictBadge';
 
 type CountryHits = Partial<Record<CountryCode, true>>;
 
@@ -123,10 +125,10 @@ interface DrugTableProps {
   countries: readonly Country[];
   query?: string;
   countryHits?: CountryHits;
-  showThreshold?: boolean;
+  showCarry?: boolean;
 }
 
-export function DrugTable({ drug, countries, query, countryHits = {}, showThreshold = false }: DrugTableProps) {
+export function DrugTable({ drug, countries, query, countryHits = {}, showCarry = false }: DrugTableProps) {
   if (countries.length === 0) {
     return <p className="text-muted-foreground px-5 py-6 text-sm italic">No destinations match the current search and filters.</p>;
   }
@@ -138,17 +140,19 @@ export function DrugTable({ drug, countries, query, countryHits = {}, showThresh
         <span role="columnheader">Status</span>
       </div>
       {countries.map((co) => (
-        <CountryRow key={co.code} drug={drug} country={co} query={query} isMatch={!!countryHits[co.code]} showThreshold={showThreshold} />
+        <CountryRow key={co.code} drug={drug} country={co} query={query} isMatch={!!countryHits[co.code]} showCarry={showCarry} />
       ))}
     </div>
   );
 }
 
 function CountryRow({
-  drug, country, query, isMatch, showThreshold,
-}: { drug: Drug; country: Country; query?: string; isMatch: boolean; showThreshold: boolean }) {
+  drug, country, query, isMatch, showCarry,
+}: { drug: Drug; country: Country; query?: string; isMatch: boolean; showCarry: boolean }) {
   const entry = entryFor(drug, country.code);
-  const rule = showThreshold ? carryRuleFor(drug, country.code, entry).rule : undefined;
+  const carry = showCarry ? carryRuleFor(drug, country.code, entry) : null;
+  const rule = carry?.rule;
+  const lead = carry && carryLead(carry);
   return (
     <div
       role="row"
@@ -176,6 +180,12 @@ function CountryRow({
       </span>
       {entry.note && <p className="text-muted-foreground col-span-full text-[0.82rem] leading-relaxed">{entry.note}</p>}
       {entry.pharmacistNote && <PharmacistNote note={entry.pharmacistNote} className="col-span-full" />}
+      {lead && (lead.verdict || lead.dayLimit) && (
+        <div className="col-span-full flex flex-wrap items-center gap-x-3 gap-y-1">
+          {lead.verdict && <VerdictBadge verdict={lead.verdict} />}
+          {lead.dayLimit && <p className="text-[0.82rem] font-semibold leading-snug">{lead.dayLimit}</p>}
+        </div>
+      )}
       {rule && hasThreshold(rule.thresholdMg) && <ThresholdCalculator thresholdMg={rule.thresholdMg} needs={rule.thresholdNeeds} className="col-span-full" />}
       <div className="col-span-full flex flex-wrap items-center gap-x-4 gap-y-1">
         <SourceLink source={entry.source ?? entry.verified?.url ?? null} />

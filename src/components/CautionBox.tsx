@@ -8,6 +8,9 @@ const STYLE = {
   DEFAULT: { icon: InfoIcon, ink: 'text-foreground bg-muted border-border' },
 };
 
+export type CautionTone = keyof typeof STYLE;
+export const cautionInk = (tone: CautionTone) => STYLE[tone].ink;
+
 /** The banned or controlled warning on the travel card and the drug page, or the neutral box for a country default. Each passes its own size and links. */
 export function CautionBox({ caution, className, children }: { caution: keyof typeof STYLE; className?: string; children: ReactNode }) {
   const { icon: Icon, ink } = STYLE[caution];

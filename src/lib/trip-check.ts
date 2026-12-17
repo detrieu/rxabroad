@@ -27,19 +27,24 @@ export function tripCheck(rule: Rule | undefined, kind: CarryKind, trip: Trip): 
   return out;
 }
 
-export type CarryRowLine = { kind: 'applyBy' | 'overMax'; text: string };
+export type CarryRowLine = { kind: 'applyBy' | 'dayLimit'; text: string };
 
 /** Extra lines under a card row. A row with no carry rule gets none, until the country allowances are ruled. */
 export function carryRowLines(result: CarryRuleResult, trip: Trip): CarryRowLine[] {
   const check = tripCheck(result.rule, result.kind, trip);
   const lines: CarryRowLine[] = [];
   if (check.applyBy) lines.push({ kind: 'applyBy', text: `Apply by ${formatDate(check.applyBy)}` });
-  if (check.overMax) {
-    lines.push({ kind: 'overMax', text: `Your trip is longer than the ${check.overMax.maxDays} days this rule allows.` });
-  }
+  const maxDays = result.kind === 'none' ? undefined : result.rule?.maxDays;
+  if (maxDays !== undefined) lines.push({ kind: 'dayLimit', text: dayLimitText(maxDays, trip.days) });
   return lines;
 }
 
 export function daysLabel(days: number): string {
   return days === 1 ? '1 day' : `${days} days`;
+}
+
+/** The day limit, followed by the trip length when the trip is over it. */
+export function dayLimitText(maxDays: number, tripDays: number | null): string {
+  const limit = `Allowed up to ${daysLabel(maxDays)}.`;
+  return tripDays !== null && overMaxDays(tripDays, maxDays) ? `${limit} Your trip is ${daysLabel(tripDays)}.` : limit;
 }
