@@ -15,7 +15,7 @@ export const SG_GUIDE: CountryGuide = {
     {
       title: 'Other prescription medicines',
       body: 'Bring up to 3 months’ supply. Carry a copy of the prescription or doctor’s letter, and keep each medicine in its original container, labelled by the dispensing pharmacy.',
-      link: { label: 'HSA: document guide for bringing in personal medications', href: HSA_PAGE },
+      link: { label: 'HSA: personal medications', href: HSA_PAGE },
     },
   ],
 };
