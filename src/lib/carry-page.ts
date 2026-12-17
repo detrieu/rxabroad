@@ -1,7 +1,9 @@
 import { hasName, statusMeta } from '@/data';
 import { CAUTION_TEXT, hasCarryAnswer, type CarryRuleResult, type Rule } from '@/data/carry-rules';
 import type { Country, CountryEntry, Drug } from '@/data/types';
+import { carryVerdict, type CarryVerdict } from '@/lib/carry-verdict';
 import { formatDate } from '@/lib/dates';
+import { dayLimitText } from '@/lib/trip-check';
 
 export const MAX_DESCRIPTION = 160;
 
@@ -41,6 +43,12 @@ export function carryDescription(text: string, name: string | null): string {
 /** "Checked <date>" when the rule has a check date, else null. */
 export function ruleCheckedLine(rule?: Pick<Rule, 'checkedAt'>): string | null {
   return rule?.checkedAt ? `Checked ${formatDate(rule.checkedAt)}` : null;
+}
+
+/** The verdict and day limit shown with the carry answer on the medicine pages, where there is no trip to compare. */
+export function carryLead(carry: CarryRuleResult): { verdict: CarryVerdict | null; dayLimit: string | null } {
+  const maxDays = carry.kind === 'none' ? undefined : carry.rule?.maxDays;
+  return { verdict: carryVerdict(carry), dayLimit: maxDays === undefined ? null : dayLimitText(maxDays, null) };
 }
 
 export function drugInCountryMeta(drug: Drug, country: Country, entry: CountryEntry, carry: CarryRuleResult): { title: string; description: string } {

@@ -88,7 +88,7 @@ export default async function DrugPage({ params }: PageProps<'/drug/[id]'>) {
           <div className="text-muted-foreground border-b px-5 py-3 font-mono text-[0.65rem] tracking-[0.2em] uppercase">
             {COUNTRIES.length} destinations
           </div>
-          <DrugTable drug={drug} countries={countries} showThreshold />
+          <DrugTable drug={drug} countries={countries} showCarry />
         </div>
       </div>
     </main>

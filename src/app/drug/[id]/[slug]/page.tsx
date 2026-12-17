@@ -7,7 +7,7 @@ import {
 } from '@/data';
 import { STATUS_DESCRIPTION } from '@/data/status';
 import { CAUTION_TEXT, carryRuleFor, hasCarryAnswer } from '@/data/carry-rules';
-import { drugInCountryMeta, ruleCheckedLine } from '@/lib/carry-page';
+import { carryLead, drugInCountryMeta, ruleCheckedLine } from '@/lib/carry-page';
 import { REVIEWED, TIPS, evidenceFor, whatWasChecked } from '@/lib/evidence';
 import { isIndexable } from '@/lib/indexing';
 import { drugInCountryJsonLd } from '@/lib/json-ld';
@@ -26,6 +26,7 @@ import { PageHero } from '@/components/PageHero';
 import { PharmacistNote } from '@/components/PharmacistNote';
 import { ReportProblem } from '@/components/ReportProblem';
 import { StatusPill } from '@/components/StatusPill';
+import { VerdictBadge } from '@/components/VerdictBadge';
 import { formatDate } from '@/lib/dates';
 
 export const dynamicParams = false;
@@ -74,6 +75,7 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
   const carry = carryRuleFor(drug, country.code, entry);
   const { rule, caution } = carry;
   const questionFirst = hasCarryAnswer(carry);
+  const lead = carryLead(carry);
   const checkedLine = ruleCheckedLine(rule);
   const evidence = evidenceFor(entry);
   const tip = TIPS[entry.confidence];
@@ -114,6 +116,12 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
         {questionFirst && (
           <section aria-labelledby="rule-heading" className={SECTION}>
             <h2 id="rule-heading" className={SECTION_LABEL}>The rule</h2>
+            {(lead.verdict || lead.dayLimit) && (
+              <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1">
+                {lead.verdict && <VerdictBadge verdict={lead.verdict} />}
+                {lead.dayLimit && <p className="text-[0.9rem] font-semibold">{lead.dayLimit}</p>}
+              </div>
+            )}
             {rule && (rule.permit !== undefined || rule.maxSupply || rule.documents) && (
               <dl className="mb-4 grid gap-x-6 gap-y-3 sm:grid-cols-3">
                 {rule.permit !== undefined && <QuickFact label="Permit before you travel">{typeof rule.permit === 'string' ? rule.permit : rule.permit ? 'Yes' : 'No'}</QuickFact>}

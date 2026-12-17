@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { entryFor, entryForCountry, getCountryBySlug, getDrug, statusMeta, type Country, type Drug } from '@/data';
 import { carryRuleFor } from '@/data/carry-rules';
-import { askName, carryDescription, drugInCountryMeta, firstSentence, ruleCheckedLine, truncateAtWord } from './carry-page';
+import { askName, carryDescription, carryLead, drugInCountryMeta, firstSentence, ruleCheckedLine, truncateAtWord } from './carry-page';
 import { formatDate } from './dates';
 
 describe('firstSentence', () => {
@@ -46,6 +46,20 @@ describe('ruleCheckedLine', () => {
     expect(ruleCheckedLine({ checkedAt: '2026-11-20' })).toBe('Checked Nov 20, 2026');
     expect(ruleCheckedLine(undefined)).toBeNull();
     expect(ruleCheckedLine({})).toBeNull();
+  });
+});
+
+describe('carryLead', () => {
+  it('gives France’s amoxicillin verdict and day limit', () => {
+    const drug = getDrug('amoxicillin')!;
+    const entry = entryFor(drug, 'FR');
+    expect(entry.status).toBe('RX');
+    const lead = carryLead(carryRuleFor(drug, 'FR', entry));
+    expect(lead.verdict).toMatchObject({ verdict: 'limit', tone: 'DEFAULT' });
+    expect(lead.dayLimit).toBe('Limit: 90 days.');
+  });
+  it('is empty where there is no carry answer', () => {
+    expect(carryLead({ kind: 'none' })).toEqual({ verdict: null, dayLimit: null });
   });
 });
 
