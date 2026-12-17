@@ -12,25 +12,208 @@ when the data was researched; the tiers show how much evidence actually backs th
 
 | # | Country | Score | High | Med | Low | T1 | T2 | T3 | No source | High w/o source | Verified | Controlled/banned | …with weak/no source |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | ES Spain | 99 | 80 | 2 | 0 | 80 | 0 | 1 | 1 | 0 | 81 | 5 | 1 |
-| 2 | FR France | 99 | 80 | 2 | 0 | 78 | 1 | 1 | 2 | 1 | 80 | 4 | 0 |
-| 3 | SG Singapore | 99 | 80 | 2 | 0 | 72 | 1 | 3 | 6 | 5 | 74 | 5 | 2 |
-| 4 | US United States | 98 | 79 | 3 | 0 | 81 | 0 | 0 | 1 | 0 | 81 | 6 | 0 |
-| 5 | MX Mexico | 98 | 78 | 4 | 0 | 71 | 1 | 6 | 4 | 1 | 75 | 7 | 1 |
-| 6 | DE Germany | 97 | 77 | 5 | 0 | 70 | 8 | 3 | 1 | 0 | 79 | 3 | 0 |
-| 7 | IT Italy | 97 | 77 | 5 | 0 | 77 | 0 | 2 | 3 | 0 | 79 | 6 | 2 |
-| 8 | JP Japan | 97 | 77 | 5 | 0 | 44 | 8 | 12 | 18 | 18 | 53 | 5 | 1 |
-| 9 | CA Canada | 96 | 76 | 6 | 0 | 79 | 0 | 0 | 3 | 2 | 79 | 6 | 0 |
-| 10 | PT Portugal | 95 | 74 | 8 | 0 | 77 | 2 | 2 | 1 | 0 | 81 | 5 | 0 |
-| 11 | GB United Kingdom | 95 | 74 | 8 | 0 | 64 | 8 | 6 | 4 | 4 | 78 | 6 | 2 |
-| 12 | ET Ethiopia | 94 | 72 | 10 | 0 | 76 | 0 | 5 | 1 | 0 | 81 | 6 | 5 |
-| 13 | VN Vietnam | 76 | 42 | 40 | 0 | 0 | 0 | 82 | 0 | 0 | 82 | 6 | 6 |
-| 14 | MA Morocco | 61 | 18 | 64 | 0 | 0 | 0 | 79 | 3 | 1 | 79 | 2 | 2 |
-| 15 | TR Türkiye | 59 | 14 | 68 | 0 | 0 | 0 | 82 | 0 | 0 | 82 | 6 | 6 |
-| 16 | IN India | 55 | 18 | 54 | 10 | 0 | 1 | 14 | 67 | 7 | 0 | 7 | 6 |
-| | **All** | 88 | 1016 | 286 | 10 | 869 | 30 | 298 | 115 | 39 | 1164 | 85 | 34 |
+| 1 | AE United Arab Emirates | 99 | 81 | 1 | 0 | 81 | 0 | 0 | 1 | 0 | 81 | 14 | 0 |
+| 2 | FR France | 99 | 80 | 2 | 0 | 78 | 2 | 1 | 1 | 1 | 80 | 4 | 0 |
+| 3 | ES Spain | 99 | 80 | 2 | 0 | 80 | 0 | 1 | 1 | 0 | 81 | 5 | 1 |
+| 4 | SG Singapore | 99 | 80 | 2 | 0 | 72 | 1 | 3 | 6 | 5 | 74 | 5 | 2 |
+| 5 | US United States | 98 | 79 | 3 | 0 | 81 | 0 | 1 | 0 | 0 | 81 | 6 | 0 |
+| 6 | IE Ireland | 98 | 78 | 4 | 0 | 80 | 0 | 0 | 2 | 0 | 80 | 4 | 0 |
+| 7 | MX Mexico | 98 | 78 | 4 | 0 | 71 | 1 | 6 | 4 | 1 | 75 | 7 | 1 |
+| 8 | JP Japan | 98 | 79 | 3 | 0 | 40 | 8 | 27 | 7 | 7 | 50 | 5 | 2 |
+| 9 | KR South Korea | 97 | 79 | 1 | 2 | 80 | 0 | 0 | 2 | 0 | 80 | 5 | 0 |
+| 10 | DE Germany | 97 | 77 | 5 | 0 | 70 | 8 | 3 | 1 | 0 | 79 | 3 | 0 |
+| 11 | IT Italy | 97 | 77 | 5 | 0 | 77 | 0 | 3 | 2 | 0 | 79 | 6 | 2 |
+| 12 | CA Canada | 96 | 76 | 6 | 0 | 79 | 0 | 1 | 2 | 2 | 79 | 6 | 0 |
+| 13 | PT Portugal | 95 | 74 | 8 | 0 | 77 | 2 | 2 | 1 | 0 | 81 | 4 | 0 |
+| 14 | GB United Kingdom | 95 | 74 | 8 | 0 | 64 | 8 | 6 | 4 | 4 | 78 | 6 | 2 |
+| 15 | NL Netherlands | 94 | 73 | 8 | 1 | 80 | 0 | 0 | 2 | 0 | 80 | 4 | 0 |
+| 16 | ET Ethiopia | 94 | 72 | 10 | 0 | 76 | 0 | 5 | 1 | 0 | 81 | 6 | 5 |
+| 17 | AU Australia | 88 | 62 | 20 | 0 | 82 | 0 | 0 | 0 | 0 | 82 | 4 | 0 |
+| 18 | VN Vietnam | 76 | 42 | 40 | 0 | 75 | 0 | 7 | 0 | 0 | 82 | 6 | 2 |
+| 19 | MA Morocco | 61 | 18 | 64 | 0 | 74 | 0 | 5 | 3 | 1 | 79 | 2 | 2 |
+| 20 | TR Türkiye | 59 | 14 | 68 | 0 | 74 | 0 | 8 | 0 | 0 | 82 | 6 | 2 |
+| 21 | IN India | 55 | 18 | 54 | 10 | 0 | 1 | 14 | 67 | 7 | 0 | 7 | 6 |
+| | **All** | 90 | 1391 | 318 | 13 | 1491 | 31 | 93 | 107 | 28 | 1564 | 115 | 27 |
 
-## 1. Spain (ES) — score 99
+## 1. United Arab Emirates (AE) — score 99
+
+81 high · 1 medium · 0 low · sources: 81 official, 0 professional, 0 secondary, 1 none · 81 registry-verified
+
+| Confidence | Medicine | Sold as | Status | Source |
+|---|---|---|---|---|
+| high ✓ | Acetazolamide | Diamox | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Acetylsalicylic acid (Aspirin) | Sold generic | MIXED | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Alprazolam | Xanax | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Amlodipine | Norvasc (mostly sold generic) | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Amoxicillin | Amoxil (mostly sold generic) | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Amphetamine / Dextroamphetamine | Vyvanse / Elvanse (lisdexamfetamine) | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Apixaban | Eliquis | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Atorvastatin | Lipitor | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Atovaquone / Proguanil | Malarone | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Azithromycin | Zithromax | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Sold generic | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Bisacodyl | Dulcolax | MIXED | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Bismuth subsalicylate | Not sold here | UNAVAILABLE | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Bupropion | Wellbutrin | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Calcium carbonate (antacid) | Tums | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Carvedilol | Dilatrend | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Cetirizine | Zyrtec | MIXED | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Ciprofloxacin | Ciprobay | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Clopidogrel | Plavix | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Clotrimazole | Canesten | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Dextromethorphan | Sold generic | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Diclofenac (topical gel) | Voltaren Emulgel | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Dimenhydrinate | Dramamine | PHARMACY | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Diphenhydramine | Sold generic | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Doxycycline | Sold generic | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Duloxetine | Cymbalta | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Empagliflozin | Jardiance | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Epinephrine (adrenaline auto-injector) | EpiPen / Jext | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Escitalopram | Cipralex | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Famotidine | Sold generic | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Fexofenadine | Telfast | MIXED | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Fluoxetine | Prozac | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Fluticasone | Flixonase / Flixotide | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Furosemide | Lasix | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Gabapentin | Neurontin | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Guaifenesin | Mucinex | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Hydrochlorothiazide | Sold generic | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Hydrocodone / Paracetamol combination | Sold generic, only combined with paracetamol | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Hydrocortisone (cream) | Sold generic | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Ibuprofen | Brufen / Nurofen | MIXED | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Insulin Aspart | NovoRapid / Fiasp | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Insulin Degludec | Tresiba | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Insulin Detemir | Levemir | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Insulin Glargine | Lantus / Toujeo | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Insulin Human (Regular) | Actrapid / Humulin R | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Insulin Isophane (NPH) | Insulatard / Humulin N | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Insulin Lispro | Humalog | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Levonorgestrel (emergency contraception) | Navela / Ez-One | PHARMACY | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Levothyroxine | Synthroid / Euthyrox | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Lisinopril | Zestril | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Loperamide | Imodium | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Loratadine | Claritine | MIXED | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Losartan | Cozaar | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Meclozine | Sold generic | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Melatonin | Sold generic | MIXED | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Meloxicam | Mobic | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Metformin | Glucophage | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Methylphenidate | Concerta / Ritalin / Medikinet | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Metoprolol | Betaloc / Lopresor | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Montelukast | Singulair (mostly sold generic) | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Naproxen | Sold generic | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Omeprazole | Losec / Risek | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Ondansetron | Zofran | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Oral rehydration salts | Pedialyte / Oralite | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Oxycodone | OxyContin / OxyNorm | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Oxymetazoline (nasal spray) | Afrin / Nasivin | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Pantoprazole | Pantozol | MIXED | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Paracetamol | Panadol / Adol | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Polyethylene glycol 3350 (macrogol) | Casenlax / Macrostip | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Prednisone | Sold generic | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Pseudoephedrine | Sudogest | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Rosuvastatin | Crestor | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Salbutamol | Ventolin | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Scopolamine (motion-sickness patch) | Scopoderm | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Semaglutide | Ozempic / Wegovy | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Sertraline | Zoloft | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Simeticone | Disflatyl | OTC | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Simvastatin | Zocor | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Tamsulosin | Omnic | RX | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Tramadol | Tramal | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| high ✓ | Trazodone | Sold generic | CONTROLLED ⚠ | T1 [doh.gov.ae](https://www.doh.gov.ae/en/resources/drug-search-page) |
+| medium | Doxylamine | Not sold here | UNAVAILABLE | — |
+
+## 2. France (FR) — score 99
+
+80 high · 2 medium · 0 low · sources: 78 official, 2 professional, 1 secondary, 1 none · 80 registry-verified
+
+| Confidence | Medicine | Sold as | Status | Source |
+|---|---|---|---|---|
+| high ✓ | Acetazolamide | Diamox | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/68693244/extrait) |
+| high ✓ | Acetylsalicylic acid (Aspirin) | Aspégic / Aspirine UPSA | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61162942/extrait) |
+| high ✓ | Alprazolam | Xanax | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69847791/extrait) |
+| high ✓ | Amlodipine | Amlor | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61939921/extrait) |
+| high ✓ | Amoxicillin | Clamoxyl | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/64539416/extrait) |
+| high ✓ | Amphetamine / Dextroamphetamine | Not sold here | CONTROLLED ⚠ | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
+| high ✓ | Apixaban | Eliquis | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69340279/extrait) |
+| high ✓ | Atorvastatin | Tahor | RX | T1 [has-sante.fr](https://www.has-sante.fr/jcms/pprd_2984182/en/tahor-atorvastatine) |
+| high ✓ | Atovaquone / Proguanil | Malarone | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61638010/extrait) |
+| high ✓ | Azithromycin | Zithromax | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65740799/extrait) |
+| high ✓ | Bisacodyl | Dulcolax | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/64835956/extrait) |
+| high ✓ | Bismuth subsalicylate | Not sold here | UNAVAILABLE | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
+| high ✓ | Calcium carbonate (antacid) | Rennie | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63674254/extrait) |
+| high ✓ | Carvedilol | Kredex | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61271735/extrait) |
+| high ✓ | Cetirizine | Zyrtecset (no prescription) / Zyrtec (Rx) | MIXED | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/62636293/extrait) |
+| high ✓ | Ciprofloxacin | Ciflox | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65126598/extrait) |
+| high ✓ | Clopidogrel | Plavix | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60562855/extrait) |
+| high ✓ | Clotrimazole | MycoHydralin | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67301480/extrait) |
+| high ✓ | Dextromethorphan | Tussidane / Pulmodexane | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/66819541/extrait) |
+| high ✓ | Diclofenac (topical gel) | VoltarenActigo | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60851678/extrait) |
+| high ✓ | Dimenhydrinate | Nausicalm | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69806008/extrait) |
+| high ✓ | Diphenhydramine | Nautamine | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/62444574/extrait) |
+| high ✓ | Doxycycline | Doxypalu / Doxy | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63307856/extrait) |
+| high ✓ | Doxylamine | Donormyl | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67103299/extrait) |
+| high ✓ | Duloxetine | Sold generic | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
+| high ✓ | Empagliflozin | Jardiance | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67947145/extrait) |
+| high ✓ | Epinephrine (adrenaline auto-injector) | EpiPen / Anapen / Jext | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61846627/extrait) |
+| high ✓ | Escitalopram | Seroplex | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67219535/extrait) |
+| high ✓ | Famotidine | Sold generic as "Famotidine" | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
+| high ✓ | Fexofenadine | Allervi (no prescription) / Telfast (Rx) | MIXED | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/68712285/extrait) |
+| high ✓ | Fluoxetine | Sold generic | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
+| high ✓ | Fluticasone | Flixonase | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
+| high ✓ | Furosemide | Lasilix | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63736250/extrait) |
+| high ✓ | Gabapentin | Neurontin | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/62678755/extrait) |
+| high ✓ | Guaifenesin | Vicks Expectorant | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63320939/extrait) |
+| high ✓ | Hydrochlorothiazide | Esidrex | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/66153192/extrait) |
+| high ✓ | Hydrocodone / Paracetamol combination | Not sold here | UNAVAILABLE | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
+| high ✓ | Hydrocortisone (cream) | Cortapaisyl / CortiSédermyl | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67981927/extrait) |
+| high ✓ | Ibuprofen | Nurofen / Advil | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60305960/extrait) |
+| high ✓ | Insulin Aspart | NovoRapid / Fiasp | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69482353/extrait) |
+| high ✓ | Insulin Degludec | Tresiba | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60791754/extrait) |
+| high ✓ | Insulin Detemir | Levemir | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/64529525/extrait) |
+| high ✓ | Insulin Glargine | Lantus | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/64745003/extrait) |
+| high ✓ | Insulin Human (Regular) | Actrapid | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/62809126/extrait) |
+| high ✓ | Insulin Isophane (NPH) | Insulatard / Umuline NPH | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69704932/extrait) |
+| high ✓ | Insulin Lispro | Humalog | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65132156/extrait) |
+| high ✓ | Levonorgestrel (emergency contraception) | Norlevo | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60812935/extrait) |
+| high ✓ | Levothyroxine | Levothyrox | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/68416845/extrait) |
+| high ✓ | Lisinopril | Zestril | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/66729161/extrait) |
+| high ✓ | Loperamide | Imodium | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61203061/extrait) |
+| high ✓ | Losartan | Cozaar | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/66928996/extrait) |
+| high ✓ | Meclozine | Agyrax | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60456535/extrait) |
+| high ✓ | Meloxicam | Mobic | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65217119/extrait) |
+| high ✓ | Metformin | Glucophage | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61052830/extrait) |
+| high ✓ | Methylphenidate | Ritaline | CONTROLLED ⚠ | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60059081/extrait) |
+| high ✓ | Metoprolol | Seloken / Lopressor | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/68179830/extrait) |
+| high ✓ | Montelukast | Singulair | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69863646/extrait) |
+| high ✓ | Naproxen | Apranax / Naprosyne | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67849644/extrait) |
+| high ✓ | Omeprazole | Mopral (Rx) / Mopralpro (no prescription) | MIXED | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69606819/extrait) |
+| high ✓ | Ondansetron | Zophren | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65991171/extrait) |
+| high ✓ | Oxycodone | OxyContin | CONTROLLED ⚠ | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61200108/extrait) |
+| high ✓ | Oxymetazoline (nasal spray) | Pernazène | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65639939/extrait) |
+| high ✓ | Pantoprazole | Eupantol / Inipomp | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67232155/extrait) |
+| high ✓ | Paracetamol | Doliprane | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/66057393/extrait) |
+| high ✓ | Polyethylene glycol 3350 (macrogol) | Forlax / Transipeg | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69298346/extrait) |
+| high ✓ | Prednisone | Cortancyl | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60118715/extrait) |
+| high ✓ | Pseudoephedrine | Not sold here | RX | T1 [ansm.sante.fr](https://ansm.sante.fr/actualites/rhume-ordonnance-obligatoire-pour-toute-dispensation-de-medicament-a-base-de-pseudoephedrine) |
+| high ✓ | Rosuvastatin | Crestor | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/68479386/extrait) |
+| high ✓ | Salbutamol | Ventoline | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69077942/extrait) |
+| high ✓ | Scopolamine (motion-sickness patch) | Scopoderm TTS | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63958849/extrait) |
+| high ✓ | Semaglutide | Ozempic | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65766192/extrait) |
+| high ✓ | Sertraline | Zoloft | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60155788/extrait) |
+| high ✓ | Simeticone | Siligaz | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63660735/extrait) |
+| high ✓ | Simvastatin | Zocor | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67037301/extrait) |
+| high ✓ | Tamsulosin | Omix | RX | T1 [has-sante.fr](https://www.has-sante.fr/jcms/pprd_2983584/fr/josir-mecir-tamsulosine-chlorhydrate-de) |
+| high ✓ | Tramadol | Topalgic | CONTROLLED ⚠ | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/62355702/extrait) |
+| high ✓ | Trazodone | Not sold here | UNAVAILABLE | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
+| high ✓ | Loratadine | Sold generic | MIXED | T2 [vidal.fr](https://www.vidal.fr/medicaments/clarityne-10-mg-cp-4037.html) |
+| high ✓ | Melatonin | Circadin (Rx), or "mélatonine" supplements | MIXED | T3 [scienceinsights.org](https://scienceinsights.org/is-melatonin-legal-in-europe-country-by-country-rules/) |
+| high | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Not sold here | UNAVAILABLE | — |
+| medium ✓ | Bupropion | Marketed mainly as Zyban for smoking cessation, not routinely used as an antidepressant | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/64556383/extrait) |
+| medium | Oral rehydration salts | Sold generic as "soluté de réhydratation orale" | OTC | T2 [vidal.fr](https://www.vidal.fr/actualites/23815-sacolene-nouveau-solute-de-rehydratation-orale.html) |
+
+## 3. Spain (ES) — score 99
 
 80 high · 2 medium · 0 low · sources: 80 official, 0 professional, 1 secondary, 1 none · 81 registry-verified
 
@@ -119,96 +302,7 @@ when the data was researched; the tiers show how much evidence actually backs th
 | medium ✓ | Hydrocodone / Paracetamol combination | Not sold here | CONTROLLED ⚠ | T3 [documents.un.org](https://documents.un.org/doc/undoc/gen/v22/026/86/pdf/v2202686.pdf) |
 | medium | Scopolamine (motion-sickness patch) | Not sold here | UNAVAILABLE | — |
 
-## 2. France (FR) — score 99
-
-80 high · 2 medium · 0 low · sources: 78 official, 1 professional, 1 secondary, 2 none · 80 registry-verified
-
-| Confidence | Medicine | Sold as | Status | Source |
-|---|---|---|---|---|
-| high ✓ | Acetazolamide | Diamox | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/68693244/extrait) |
-| high ✓ | Acetylsalicylic acid (Aspirin) | Aspégic / Aspirine UPSA | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61162942/extrait) |
-| high ✓ | Alprazolam | Xanax | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69847791/extrait) |
-| high ✓ | Amlodipine | Amlor | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61939921/extrait) |
-| high ✓ | Amoxicillin | Clamoxyl | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/64539416/extrait) |
-| high ✓ | Amphetamine / Dextroamphetamine | Not sold here | BANNED ⚠ | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
-| high ✓ | Apixaban | Eliquis | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69340279/extrait) |
-| high ✓ | Atorvastatin | Tahor | RX | T1 [has-sante.fr](https://www.has-sante.fr/jcms/pprd_2984182/en/tahor-atorvastatine) |
-| high ✓ | Atovaquone / Proguanil | Malarone | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61638010/extrait) |
-| high ✓ | Azithromycin | Zithromax | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65740799/extrait) |
-| high ✓ | Bisacodyl | Dulcolax | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/64835956/extrait) |
-| high ✓ | Bismuth subsalicylate | Not sold here | UNAVAILABLE | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
-| high ✓ | Calcium carbonate (antacid) | Rennie | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63674254/extrait) |
-| high ✓ | Carvedilol | Kredex | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61271735/extrait) |
-| high ✓ | Cetirizine | Zyrtecset (no prescription) / Zyrtec (Rx) | MIXED | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/62636293/extrait) |
-| high ✓ | Ciprofloxacin | Ciflox | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65126598/extrait) |
-| high ✓ | Clopidogrel | Plavix | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60562855/extrait) |
-| high ✓ | Clotrimazole | MycoHydralin | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67301480/extrait) |
-| high ✓ | Dextromethorphan | Tussidane / Pulmodexane | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/66819541/extrait) |
-| high ✓ | Diclofenac (topical gel) | VoltarenActigo | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60851678/extrait) |
-| high ✓ | Dimenhydrinate | Nausicalm | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69806008/extrait) |
-| high ✓ | Diphenhydramine | Nautamine | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/62444574/extrait) |
-| high ✓ | Doxycycline | Doxypalu / Doxy | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63307856/extrait) |
-| high ✓ | Doxylamine | Donormyl | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67103299/extrait) |
-| high ✓ | Duloxetine | Sold generic | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
-| high ✓ | Empagliflozin | Jardiance | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67947145/extrait) |
-| high ✓ | Epinephrine (adrenaline auto-injector) | EpiPen / Anapen / Jext | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61846627/extrait) |
-| high ✓ | Escitalopram | Seroplex | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67219535/extrait) |
-| high ✓ | Famotidine | Sold generic as "Famotidine" | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
-| high ✓ | Fexofenadine | Allervi (no prescription) / Telfast (Rx) | MIXED | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/68712285/extrait) |
-| high ✓ | Fluoxetine | Sold generic | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
-| high ✓ | Fluticasone | Flixonase | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
-| high ✓ | Furosemide | Lasilix | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63736250/extrait) |
-| high ✓ | Gabapentin | Neurontin | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/62678755/extrait) |
-| high ✓ | Guaifenesin | Vicks Expectorant | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63320939/extrait) |
-| high ✓ | Hydrochlorothiazide | Esidrex | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/66153192/extrait) |
-| high ✓ | Hydrocodone / Paracetamol combination | Not sold here | UNAVAILABLE | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
-| high ✓ | Hydrocortisone (cream) | Cortapaisyl / CortiSédermyl | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67981927/extrait) |
-| high ✓ | Ibuprofen | Nurofen / Advil | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60305960/extrait) |
-| high ✓ | Insulin Aspart | NovoRapid / Fiasp | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69482353/extrait) |
-| high ✓ | Insulin Degludec | Tresiba | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60791754/extrait) |
-| high ✓ | Insulin Detemir | Levemir | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/64529525/extrait) |
-| high ✓ | Insulin Glargine | Lantus | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/64745003/extrait) |
-| high ✓ | Insulin Human (Regular) | Actrapid | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/62809126/extrait) |
-| high ✓ | Insulin Isophane (NPH) | Insulatard / Umuline NPH | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69704932/extrait) |
-| high ✓ | Insulin Lispro | Humalog | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65132156/extrait) |
-| high ✓ | Levonorgestrel (emergency contraception) | Norlevo | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60812935/extrait) |
-| high ✓ | Levothyroxine | Levothyrox | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/68416845/extrait) |
-| high ✓ | Lisinopril | Zestril | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/66729161/extrait) |
-| high ✓ | Loperamide | Imodium | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61203061/extrait) |
-| high ✓ | Losartan | Cozaar | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/66928996/extrait) |
-| high ✓ | Meclozine | Agyrax | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60456535/extrait) |
-| high ✓ | Meloxicam | Mobic | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65217119/extrait) |
-| high ✓ | Metformin | Glucophage | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61052830/extrait) |
-| high ✓ | Methylphenidate | Ritaline | CONTROLLED ⚠ | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60059081/extrait) |
-| high ✓ | Metoprolol | Seloken / Lopressor | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/68179830/extrait) |
-| high ✓ | Montelukast | Singulair | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69863646/extrait) |
-| high ✓ | Naproxen | Apranax / Naprosyne | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67849644/extrait) |
-| high ✓ | Omeprazole | Mopral (Rx) / Mopralpro (no prescription) | MIXED | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69606819/extrait) |
-| high ✓ | Ondansetron | Zophren | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65991171/extrait) |
-| high ✓ | Oxycodone | OxyContin | CONTROLLED ⚠ | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/61200108/extrait) |
-| high ✓ | Oxymetazoline (nasal spray) | Pernazène | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65639939/extrait) |
-| high ✓ | Pantoprazole | Eupantol / Inipomp | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67232155/extrait) |
-| high ✓ | Paracetamol | Doliprane | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/66057393/extrait) |
-| high ✓ | Polyethylene glycol 3350 (macrogol) | Forlax / Transipeg | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69298346/extrait) |
-| high ✓ | Prednisone | Cortancyl | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60118715/extrait) |
-| high ✓ | Pseudoephedrine | Not sold here | RX | T1 [ansm.sante.fr](https://ansm.sante.fr/actualites/rhume-ordonnance-obligatoire-pour-toute-dispensation-de-medicament-a-base-de-pseudoephedrine) |
-| high ✓ | Rosuvastatin | Crestor | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/68479386/extrait) |
-| high ✓ | Salbutamol | Ventoline | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/69077942/extrait) |
-| high ✓ | Scopolamine (motion-sickness patch) | Scopoderm TTS | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63958849/extrait) |
-| high ✓ | Semaglutide | Ozempic | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/65766192/extrait) |
-| high ✓ | Sertraline | Zoloft | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/60155788/extrait) |
-| high ✓ | Simeticone | Siligaz | OTC | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/63660735/extrait) |
-| high ✓ | Simvastatin | Zocor | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/67037301/extrait) |
-| high ✓ | Tamsulosin | Omix | RX | T1 [has-sante.fr](https://www.has-sante.fr/jcms/pprd_2983584/fr/josir-mecir-tamsulosine-chlorhydrate-de) |
-| high ✓ | Tramadol | Topalgic | CONTROLLED ⚠ | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/62355702/extrait) |
-| high ✓ | Trazodone | Not sold here | UNAVAILABLE | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/) |
-| high ✓ | Loratadine | Sold generic | MIXED | T2 [vidal.fr](https://www.vidal.fr/medicaments/clarityne-10-mg-cp-4037.html) |
-| high ✓ | Melatonin | Circadin (Rx), or "mélatonine" supplements | MIXED | T3 [scienceinsights.org](https://scienceinsights.org/is-melatonin-legal-in-europe-country-by-country-rules/) |
-| high | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Not sold here | UNAVAILABLE | — |
-| medium ✓ | Bupropion | Marketed mainly as Zyban for smoking cessation, not routinely used as an antidepressant | RX | T1 [base-donnees-publique.medicaments.gouv.fr](https://base-donnees-publique.medicaments.gouv.fr/medicament/64556383/extrait) |
-| medium | Oral rehydration salts | Sold generic as "soluté de réhydratation orale" | OTC | — |
-
-## 3. Singapore (SG) — score 99
+## 4. Singapore (SG) — score 99
 
 80 high · 2 medium · 0 low · sources: 72 official, 1 professional, 3 secondary, 6 none · 74 registry-verified
 
@@ -297,9 +391,9 @@ when the data was researched; the tiers show how much evidence actually backs th
 | medium ✓ | Methylphenidate | Concerta / Ritalin | CONTROLLED ⚠ | T1 [data.gov.sg](https://data.gov.sg/datasets/d_767279312753558cbf19d48344577084/view) |
 | medium | Oral rehydration salts | Sold generic as "oral rehydration salts" | OTC | — |
 
-## 4. United States (US) — score 98
+## 5. United States (US) — score 98
 
-79 high · 3 medium · 0 low · sources: 81 official, 0 professional, 0 secondary, 1 none · 81 registry-verified
+79 high · 3 medium · 0 low · sources: 81 official, 0 professional, 1 secondary, 0 none · 81 registry-verified
 
 | Confidence | Medicine | Sold as | Status | Source |
 |---|---|---|---|---|
@@ -384,9 +478,98 @@ when the data was researched; the tiers show how much evidence actually backs th
 | high ✓ | Trazodone | Sold generic (formerly Desyrel) | RX | T1 [mor.nlm.nih.gov](https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=10737) |
 | medium ✓ | Insulin Human (Regular) | Humulin R / Novolin R | PHARMACY | T1 [mor.nlm.nih.gov](https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=92881) |
 | medium ✓ | Insulin Isophane (NPH) | Humulin N / Novolin N | PHARMACY | T1 [mor.nlm.nih.gov](https://mor.nlm.nih.gov/RxNav/search?searchBy=RXCUI&searchTerm=92880) |
-| medium | Oral rehydration salts | Pedialyte | OTC | — |
+| medium | Oral rehydration salts | Pedialyte | OTC | T3 [pedialyte.com](https://www.pedialyte.com/) |
 
-## 5. Mexico (MX) — score 98
+## 6. Ireland (IE) — score 98
+
+78 high · 4 medium · 0 low · sources: 80 official, 0 professional, 0 secondary, 2 none · 80 registry-verified
+
+| Confidence | Medicine | Sold as | Status | Source |
+|---|---|---|---|---|
+| high ✓ | Acetazolamide | Diamox | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Acetylsalicylic acid (Aspirin) | Disprin | OTC | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Alprazolam | Xanax | CONTROLLED ⚠ | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Amlodipine | Istin (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Amoxicillin | Sold generic | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Amphetamine / Dextroamphetamine | Tyvense (lisdexamfetamine) | CONTROLLED ⚠ | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Apixaban | Eliquis | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Atorvastatin | Lipitor (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Atovaquone / Proguanil | Malarone (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Azithromycin | Zithromax (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Not sold here | UNAVAILABLE | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Bisacodyl | Dulcolax | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Bismuth subsalicylate | Not sold here | UNAVAILABLE | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Bupropion | Zyban | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Calcium carbonate (antacid) | Rennie | OTC | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Carvedilol | Eucardic (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Cetirizine | Zirtek | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Ciprofloxacin | Sold generic | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Clopidogrel | Plavix (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Clotrimazole | Canesten | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Dextromethorphan | Benylin Dry / Robitussin Dry | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Diclofenac (topical gel) | Voltarol Emulgel | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Diphenhydramine | Nytol (sold as a sleep aid) | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Doxycycline | Vibramycin (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Duloxetine | Cymbalta (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Empagliflozin | Jardiance | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Epinephrine (adrenaline auto-injector) | EpiPen / Jext / Anapen | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Escitalopram | Sold generic | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Famotidine | Sold generic | MIXED | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Fexofenadine | Telfast | MIXED | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Fluoxetine | Sold generic | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Fluticasone | Flixonase | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Furosemide | Sold generic | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Gabapentin | Neurontin (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Guaifenesin | Benylin Mucus Cough / Robitussin Chesty Cough | OTC | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Hydrochlorothiazide | Sold generic, only combined with other medicines | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Hydrocodone / Paracetamol combination | Not sold here | UNAVAILABLE | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Hydrocortisone (cream) | HC45 | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Ibuprofen | Nurofen | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Insulin Aspart | NovoRapid / Fiasp | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Insulin Degludec | Tresiba | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Insulin Detemir | Levemir | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Insulin Glargine | Lantus / Abasaglar | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Insulin Human (Regular) | Actrapid / Humulin S | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Insulin Isophane (NPH) | Insulatard / Humulin I | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Insulin Lispro | Humalog / Liprolog | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Levonorgestrel (emergency contraception) | NorLevo | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Levothyroxine | Eltroxin | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Lisinopril | Zestril (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Losartan | Cozaar (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Meclozine | Not sold here | UNAVAILABLE | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Melatonin | Circadin / Meladura | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Meloxicam | Sold generic | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Metformin | Glucophage (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Methylphenidate | Ritalin / Concerta / Medikinet | CONTROLLED ⚠ | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Metoprolol | Betaloc / Metocor | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Montelukast | Singulair (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Naproxen | Naprosyn | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Omeprazole | Losec | MIXED | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Ondansetron | Zofran (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Oral rehydration salts | Dioralyte | OTC | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Oxycodone | OxyContin / OxyNorm | CONTROLLED ⚠ | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Oxymetazoline (nasal spray) | Vicks Sinex | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Pantoprazole | Sold generic | MIXED | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Paracetamol | Panadol / Paralief | OTC | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Polyethylene glycol 3350 (macrogol) | Movicol / Laxido | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Prednisone | Not sold here | UNAVAILABLE | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Pseudoephedrine | Non-Drowsy Sudafed | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Rosuvastatin | Crestor (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Salbutamol | Ventolin / Salamol | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Scopolamine (motion-sickness patch) | Kwells (tablets) | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Semaglutide | Ozempic / Wegovy | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Sertraline | Lustral (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Simeticone | Dentinox | OTC | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Simvastatin | Zocor (mostly sold generic) | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Tamsulosin | Sold generic | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Tramadol | Tradol / Zydol | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| high ✓ | Trazodone | Molipaxin | RX | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| medium ✓ | Loperamide | Imodium / Arret | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| medium ✓ | Loratadine | Clarityn | PHARMACY | T1 [hpra.ie](https://www.hpra.ie/find-a-medicine) |
+| medium | Dimenhydrinate | Not sold here | UNAVAILABLE | — |
+| medium | Doxylamine | Not sold here | UNAVAILABLE | — |
+
+## 7. Mexico (MX) — score 98
 
 78 high · 4 medium · 0 low · sources: 71 official, 1 professional, 6 secondary, 4 none · 75 registry-verified
 
@@ -454,7 +637,7 @@ when the data was researched; the tiers show how much evidence actually backs th
 | high ✓ | Paracetamol | Tempra / Tylenol | OTC | T1 [registros.cofepris.gob.mx](https://registros.cofepris.gob.mx/BRSDM/) |
 | high ✓ | Polyethylene glycol 3350 (macrogol) | Contumax | OTC | T1 [registros.cofepris.gob.mx](https://registros.cofepris.gob.mx/BRSDM/) |
 | high ✓ | Prednisone | Meticorten | RX | T1 [registros.cofepris.gob.mx](https://registros.cofepris.gob.mx/BRSDM/) |
-| high | Pseudoephedrine | Not sold here | BANNED ⚠ | T1 [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/20707864/) |
+| high | Pseudoephedrine | Not sold here | BANNED ⚠ | T1 [dof.gob.mx](https://dof.gob.mx/nota_detalle_popup.php?codigo=5783573) |
 | high ✓ | Rosuvastatin | Crestor | RX | T1 [registros.cofepris.gob.mx](https://registros.cofepris.gob.mx/BRSDM/) |
 | high ✓ | Salbutamol | Ventolin (salbutamol) | RX | T1 [registros.cofepris.gob.mx](https://registros.cofepris.gob.mx/BRSDM/) |
 | high ✓ | Semaglutide | Ozempic | RX | T1 [registros.cofepris.gob.mx](https://registros.cofepris.gob.mx/BRSDM/) |
@@ -475,7 +658,185 @@ when the data was researched; the tiers show how much evidence actually backs th
 | medium | Epinephrine (adrenaline auto-injector) | Not sold here | UNAVAILABLE | — |
 | medium | Scopolamine (motion-sickness patch) | Not sold here | UNAVAILABLE | — |
 
-## 6. Germany (DE) — score 97
+## 8. Japan (JP) — score 98
+
+79 high · 3 medium · 0 low · sources: 40 official, 8 professional, 27 secondary, 7 none · 50 registry-verified
+
+| Confidence | Medicine | Sold as | Status | Source |
+|---|---|---|---|---|
+| high ✓ | Acetazolamide | Diamox (ダイアモックス) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Alprazolam | Solanax / Constan | CONTROLLED ⚠ | T1 [ncd.mhlw.go.jp](https://www.ncd.mhlw.go.jp/dl_data/keitai/total.pdf) |
+| high ✓ | Amlodipine | Norvasc / Amlodin | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Amoxicillin | Sold generic ("Amoxicillin") | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Apixaban | Eliquis | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Atorvastatin | Lipitor | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Atovaquone / Proguanil | Malarone (マラロン) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Azithromycin | Zithromac (ジスロマック) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Ciprofloxacin | Ciproxan (シプロキサン) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Clopidogrel | Plavix | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Doxycycline | Vibramycin (ビブラマイシン) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Duloxetine | Cymbalta | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Empagliflozin | Jardiance | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Epinephrine (adrenaline auto-injector) | EpiPen (エピペン) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Escitalopram | Lexapro | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Furosemide | Lasix | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Gabapentin | Gabapen | RX | T1 [info.pmda.go.jp](https://www.info.pmda.go.jp/downfiles/guide/ph/670109_1139007F1022_3_00G.pdf) |
+| high | Hydrocodone / Paracetamol combination | Not sold here | UNAVAILABLE | T1 [ncd.mhlw.go.jp](https://www.ncd.mhlw.go.jp/en/application2.html) |
+| high ✓ | Insulin Aspart | NovoRapid (ノボラピッド) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Insulin Degludec | Tresiba (トレシーバ) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Insulin Detemir | Levemir (レベミル) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Insulin Glargine | Lantus | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Insulin Human (Regular) | Humulin R (ヒューマリンR) / Novolin R (ノボリンR) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Insulin Isophane (NPH) | Humulin N (ヒューマリンN) / Novolin N (ノボリンN) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Insulin Lispro | Humalog (ヒューマログ) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Melatonin | Melatobel (メラトベル) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Methylphenidate | Concerta | CONTROLLED ⚠ | T1 [ncd.mhlw.go.jp](https://www.ncd.mhlw.go.jp/dl_data/keitai/total.pdf) |
+| high ✓ | Metoprolol | Seloken / Lopresor | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Montelukast | Kipres / Singulair | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Naproxen | Naixan (ナイキサン) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Ondansetron | Sold generic ("オンダンセトロン") | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Polyethylene glycol 3350 (macrogol) | Movicol (モビコール) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Rosuvastatin | Crestor | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Semaglutide | Ozempic | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Simvastatin | Lipovas | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Tamsulosin | Harnal | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| high ✓ | Tramadol | Tramal (トラマール) | RX | T1 [ncd.mhlw.go.jp](https://www.ncd.mhlw.go.jp/en/application2.html) |
+| high ✓ | Carvedilol | Artist | RX | T2 [medical.nikkeibp.co.jp](https://medical.nikkeibp.co.jp/inc/all/drugdic/prd/21/2149032F2028.html) |
+| high | Fluticasone | Flunase (フルナーゼ) / Allermist (アラミスト) / Flutide (フルタイド) | MIXED | T2 [flunase.jp](https://www.flunase.jp/) |
+| high | Ibuprofen | EVE A (イブA) | OTC | T2 [ssp.co.jp](https://www.ssp.co.jp/eve/en/) |
+| high ✓ | Levothyroxine | Thyradin S | RX | T2 [medical.nikkeibp.co.jp](https://medical.nikkeibp.co.jp/inc/all/drugdic/prd/24/2431004F1056.html) |
+| high | Loratadine | Claritin EX | OTC | T2 [catalog-taisho.com](https://www.catalog-taisho.com/content/dam/selfmedication/jp/ja/claritin/images/04839/pdf/04839_ProductPDF_en.pdf) |
+| high ✓ | Losartan | Nu-Lotan | RX | T2 [organonpro.com](https://organonpro.com/ja-jp/wp-content/uploads/sites/10/2025/09/if_nulotan_tab.pdf) |
+| high ✓ | Metformin | Metgluco | RX | T2 [sumitomo-pharma.com](https://www.sumitomo-pharma.com/news/20100120-01.html) |
+| high ✓ | Salbutamol | Sultanol | RX | T2 [rad-ar.or.jp](https://www.rad-ar.or.jp/siori/english/search/result?n=38384) |
+| high | Acetylsalicylic acid (Aspirin) | Bufferin A (バファリンA) / Bayer Aspirin | OTC | T3 [pmda.go.jp](https://www.pmda.go.jp/PmdaSearch/otcDetail/840001_J0601001404_06_01) |
+| high | Amphetamine / Dextroamphetamine | Not sold here | BANNED ⚠ | T3 [fodors.com](https://www.fodors.com/world/asia/japan/experiences/news/my-prescription-for-adderall-for-adhd-is-banned-in-japan-what-to-know) |
+| high | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Dolmycin (ドルマイシン軟膏) | OTC | T3 [pmda.go.jp](https://www.pmda.go.jp/PmdaSearch/otcDetail/380077_J0601006266_02_02) |
+| high | Bisacodyl | Colac (コーラック) | OTC | T3 [otcguidejapan.com](https://otcguidejapan.com/products/colac-tablets/) |
+| high | Bupropion | Not sold here | UNAVAILABLE | T3 [legalclarity.org](https://legalclarity.org/is-bupropion-legal-in-japan-rules-for-personal-use/) |
+| high | Cetirizine | Contac Rhinitis Z (新コンタック鼻炎Z) / Zyrtec (ジルテック) | OTC | T3 [otcguidejapan.com](https://otcguidejapan.com/products/contac-rhinitis-z/) |
+| high ✓ | Clotrimazole | Empecid (エンペシド) | PHARMACY | T3 [otcguidejapan.com](https://otcguidejapan.com/products/empecid-l/) |
+| high | Dimenhydrinate | Dramamine (ドラマミン) / Travelmin (トラベルミン) | MIXED | T3 [otcguidejapan.com](https://otcguidejapan.com/products/travelmin/) |
+| high | Diphenhydramine | Drewell (ドリエル) | OTC | T3 [otcguidejapan.com](https://otcguidejapan.com/guides/sleeping-pills-in-japan/) |
+| high | Famotidine | Gaster (ガスター) / Gaster 10 (ガスター10) | MIXED | T3 [pmda.go.jp](https://www.pmda.go.jp/PmdaSearch/otcDetail/430549_K1103000023_07_01) |
+| high | Fexofenadine | Allegra FX (アレグラFX) | OTC | T3 [otcguidejapan.com](https://otcguidejapan.com/products/allegra-fx/) |
+| high | Fluoxetine | Not sold here | UNAVAILABLE | T3 [interacnetwork.com](https://interacnetwork.com/antidepressants-availablity-in-japan-2/) |
+| high | Guaifenesin | Sold generic as "グアイフェネシン (guaifenesin)" | OTC | T3 [otcguidejapan.com](https://otcguidejapan.com/products/new-contac-cough-suppressant-liquid-double-attack/) |
+| high ✓ | Hydrochlorothiazide | Sold generic (ヒドロクロロチアジド) | RX | T3 [clinicaltrials.gov](https://clinicaltrials.gov/study/NCT03205137) |
+| high ✓ | Lisinopril | Sold generic (e.g. Mylan) | RX | T3 [drugs.com](https://www.drugs.com/international/lisinopril.html) |
+| high | Loperamide | Lopemin (ロペミン) / Tomedine Kowa (トメダインコーワ) | MIXED | T3 [otcguidejapan.com](https://otcguidejapan.com/products/loperamac-satto-tablets/) |
+| high ✓ | Meloxicam | Mobic | RX | T3 [qlife.jp](https://www.qlife.jp/meds/rx18262.html) |
+| high | Omeprazole | Omepral S (オメプラールS) / Omepral (オメプラール) | PHARMACY | T3 [otcguidejapan.com](https://otcguidejapan.com/products/omepral-s/) |
+| high | Oral rehydration salts | OS-1 (オーエスワン) | OTC | T3 [os-1.jp](https://www.os-1.jp/) |
+| high | Oxymetazoline (nasal spray) | Nasivin (ナシビン) | OTC | T3 [pmda.go.jp](https://www.pmda.go.jp/PmdaSearch/otcDetail/300089_J1101000048_03_01) |
+| high | Pantoprazole | Not sold here | UNAVAILABLE | T3 [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%88%E3%83%B3%E3%83%9D%E3%83%B3%E3%83%97%E9%98%BB%E5%AE%B3%E8%96%AC) |
+| high | Paracetamol | Tylenol A | OTC | T3 [otcguidejapan.com](https://otcguidejapan.com/guides/acetaminophen-in-japan/) |
+| high | Prednisone | Not sold here | UNAVAILABLE | T3 [sugamo-sengoku-hifu.jp](https://sugamo-sengoku-hifu.jp/medicines/predonin.html) |
+| high | Pseudoephedrine | New Contac 600 Plus S (新コンタック600プラスs) | CONTROLLED ⚠ | T3 [otcguidejapan.com](https://otcguidejapan.com/products/new-contac-600-plus-s/) |
+| high ✓ | Sertraline | Jzoloft | RX | T3 [clinicaltrials.gov](https://clinicaltrials.gov/study/NCT01699724) |
+| high | Simeticone | Gaspitan (ガスピタン) | OTC | T3 [pmda.go.jp](https://www.pmda.go.jp/PmdaSearch/otcDetail/780014_J0607000504_03_03) |
+| high ✓ | Trazodone | Reslin (レスリン) | RX | T3 [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%82%BE%E3%83%89%E3%83%B3) |
+| high | Bismuth subsalicylate | Not sold here | UNAVAILABLE | — |
+| high | Calcium carbonate (antacid) | Ohta Isan (太田胃散) | OTC | — |
+| high | Diclofenac (topical gel) | Voltaren EX (ボルタレンEX) | OTC | — |
+| high | Doxylamine | Not sold here | UNAVAILABLE | — |
+| high | Levonorgestrel (emergency contraception) | Norlevo (ノルレボ) | PHARMACY | — |
+| high | Meclozine | Sold generic as "メクリジン (meclizine)" | OTC | — |
+| high | Scopolamine (motion-sickness patch) | Not sold here | UNAVAILABLE | — |
+| medium ✓ | Dextromethorphan | Medicon (メジコン) | MIXED | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| medium ✓ | Hydrocortisone (cream) | Terra-Cortril (テラ・コートリル) | OTC | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
+| medium ✓ | Oxycodone | OxyContin TR (オキシコンチンTR) / Oxinorm (オキノーム) | CONTROLLED ⚠ | T1 [ncd.mhlw.go.jp](https://www.ncd.mhlw.go.jp/en/application2.html) |
+
+## 9. South Korea (KR) — score 97
+
+79 high · 1 medium · 2 low · sources: 80 official, 0 professional, 0 secondary, 2 none · 80 registry-verified
+
+| Confidence | Medicine | Sold as | Status | Source |
+|---|---|---|---|---|
+| high ✓ | Acetazolamide | Sold generic | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201403403) |
+| high ✓ | Acetylsalicylic acid (Aspirin) | Bayer Aspirin (바이엘아스피린) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200008591) |
+| high ✓ | Alprazolam | Xanax (자낙스) | CONTROLLED ⚠ | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410869) |
+| high ✓ | Amlodipine | Norvasc (노바스크) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201405857) |
+| high ✓ | Amoxicillin | Sold generic | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200203496) |
+| high ✓ | Amphetamine / Dextroamphetamine | Not sold here | CONTROLLED ⚠ | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/searchDrug) |
+| high ✓ | Apixaban | Eliquis (엘리퀴스) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201110501) |
+| high ✓ | Atorvastatin | Lipitor (리피토) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410090) |
+| high ✓ | Atovaquone / Proguanil | Malarone (말라론) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200209639) |
+| high ✓ | Azithromycin | Zithromax (지스로맥스) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200511061) |
+| high ✓ | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Sold generic, only in combination ointments | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201705764) |
+| high ✓ | Bisacodyl | Dulcolax (둘코락스) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200906478) |
+| high ✓ | Bismuth subsalicylate | Sold generic | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202600587) |
+| high ✓ | Bupropion | Wellbutrin (웰부트린) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200702571) |
+| high ✓ | Calcium carbonate (antacid) | Gaviscon (개비스콘) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801645) |
+| high ✓ | Carvedilol | Dilatrend (딜라트렌) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202002674) |
+| high ✓ | Cetirizine | Zyrtec (지르텍) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200610765) |
+| high ✓ | Ciprofloxacin | Sold generic | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200403053) |
+| high ✓ | Clopidogrel | Plavix (플라빅스) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201603148) |
+| high ✓ | Clotrimazole | Canesten (카네스텐) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200008588) |
+| high ✓ | Dextromethorphan | Sold generic, only in combination cold medicines | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202302948) |
+| high ✓ | Diclofenac (topical gel) | Voltaren Emulgel (볼타렌에멀겔) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200108778) |
+| high ✓ | Dimenhydrinate | Bonaling-A (보나링에이) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197000076) |
+| high ✓ | Diphenhydramine | Sold generic | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202502075) |
+| high ✓ | Doxycycline | Sold generic | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198000105) |
+| high ✓ | Doxylamine | Sold generic | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198802479) |
+| high ✓ | Duloxetine | Sold generic | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402460) |
+| high ✓ | Empagliflozin | Jardiance (자디앙) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201600389) |
+| high ✓ | Epinephrine (adrenaline auto-injector) | Jext (젝스트) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201708377) |
+| high ✓ | Escitalopram | Lexapro (렉사프로) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200410513) |
+| high ✓ | Famotidine | Sold generic | MIXED | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200109233) |
+| high ✓ | Fexofenadine | Allegra (알레그라) | MIXED | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200001308) |
+| high ✓ | Fluoxetine | Sold generic | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200500416) |
+| high ✓ | Fluticasone | Avamys (아바미스) / Flixotide (후릭소타이드) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200805432) |
+| high ✓ | Furosemide | Lasix (라식스) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=196400037) |
+| high ✓ | Gabapentin | Neurontin (뉴론틴) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200605253) |
+| high ✓ | Guaifenesin | Sold generic, only in combination cold medicines | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202401444) |
+| high ✓ | Hydrochlorothiazide | Dichlozid (다이크로짇) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=196000008) |
+| high ✓ | Hydrocodone / Paracetamol combination | Hycodone (하이코돈) | CONTROLLED ⚠ | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201202411) |
+| high ✓ | Hydrocortisone (cream) | Sold generic | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200801735) |
+| high ✓ | Ibuprofen | Brufen (부루펜) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197700120) |
+| high ✓ | Insulin Aspart | NovoRapid (노보래피드) / Fiasp (피아스프) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210110) |
+| high ✓ | Insulin Degludec | Tresiba (트레시바) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201401272) |
+| high ✓ | Insulin Detemir | Levemir (레버미어) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200603934) |
+| high ✓ | Insulin Glargine | Lantus (란투스) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200109054) |
+| high ✓ | Insulin Human (Regular) | Humulin R (휴물린알) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200409971) |
+| high ✓ | Insulin Isophane (NPH) | Humulin N (휴물린엔) / Insulatard (인슈라타드) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200907210) |
+| high ✓ | Insulin Lispro | Humalog (휴마로그) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200209624) |
+| high ✓ | Levonorgestrel (emergency contraception) | NorLevo (노레보) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200700537) |
+| high ✓ | Levothyroxine | Synthroid (씬지로이드) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201903264) |
+| high ✓ | Lisinopril | Sold generic | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199002095) |
+| high ✓ | Loperamide | Sold generic | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202500070) |
+| high ✓ | Loratadine | Clarityne (클라리틴) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200905692) |
+| high ✓ | Losartan | Cozaar (코자) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201902235) |
+| high ✓ | Meclozine | Sold generic | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200502837) |
+| high ✓ | Melatonin | Circadin (서카딘) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202602050) |
+| high ✓ | Meloxicam | Mobic (모빅) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402414) |
+| high ✓ | Metformin | Glucophage (글루코파지) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201002150) |
+| high ✓ | Methylphenidate | Concerta (콘서타) / Medikinet (메디키넷) | CONTROLLED ⚠ | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201501273) |
+| high ✓ | Metoprolol | Betaloc (베타록) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=198100126) |
+| high ✓ | Montelukast | Singulair (싱귤레어) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200307987) |
+| high ✓ | Omeprazole | Sold generic | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201706222) |
+| high ✓ | Ondansetron | Zofran (조프란) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199906878) |
+| high ✓ | Oxycodone | OxyContin (옥시콘틴) | CONTROLLED ⚠ | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200009386) |
+| high ✓ | Oxymetazoline (nasal spray) | Sold generic | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201802836) |
+| high ✓ | Pantoprazole | Pantoloc (판토록) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201006492) |
+| high ✓ | Paracetamol | Tylenol (타이레놀) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202200407) |
+| high ✓ | Prednisone | Not sold here | UNAVAILABLE | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/searchDrug) |
+| high ✓ | Pseudoephedrine | Sudafed (슈다페드) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=197900575) |
+| high ✓ | Rosuvastatin | Crestor (크레스토) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200210097) |
+| high ✓ | Salbutamol | Ventolin (벤토린) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199907319) |
+| high ✓ | Scopolamine (motion-sickness patch) | Kimite (키미테) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201901046) |
+| high ✓ | Semaglutide | Ozempic (오젬픽) / Wegovy (위고비) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201737) |
+| high ✓ | Sertraline | Zoloft (졸로푸트) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201007672) |
+| high ✓ | Simeticone | Sold generic | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200400975) |
+| high ✓ | Simvastatin | Zocor (조코) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201707670) |
+| high ✓ | Tamsulosin | Harnal D (하루날디) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200606210) |
+| high ✓ | Tramadol | Tridol (트리돌) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199900544) |
+| high ✓ | Trazodone | Trittico (트리티코) | RX | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=199200407) |
+| medium ✓ | Naproxen | Naxen (낙센) | PHARMACY | T1 [nedrug.mfds.go.kr](https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=201402074) |
+| low | Oral rehydration salts | Sold generic | UNCONFIRMED | — |
+| low | Polyethylene glycol 3350 (macrogol) | Sold generic | UNCONFIRMED | — |
+
+## 10. Germany (DE) — score 97
 
 77 high · 5 medium · 0 low · sources: 70 official, 8 professional, 3 secondary, 1 none · 79 registry-verified
 
@@ -564,9 +925,9 @@ when the data was researched; the tiers show how much evidence actually backs th
 | medium ✓ | Polyethylene glycol 3350 (macrogol) | Movicol / Macrogol-ratiopharm | PHARMACY | T1 [portal.bfarm.de](https://portal.bfarm.de/amguifree/) |
 | medium | Doxylamine | Hoggar Night / SchlafTabs-ratiopharm | PHARMACY | — |
 
-## 7. Italy (IT) — score 97
+## 11. Italy (IT) — score 97
 
-77 high · 5 medium · 0 low · sources: 77 official, 0 professional, 2 secondary, 3 none · 79 registry-verified
+77 high · 5 medium · 0 low · sources: 77 official, 0 professional, 3 secondary, 2 none · 79 registry-verified
 
 | Confidence | Medicine | Sold as | Status | Source |
 |---|---|---|---|---|
@@ -649,102 +1010,13 @@ when the data was researched; the tiers show how much evidence actually backs th
 | high ✓ | Trazodone | Trittico | RX | T1 [medicinali.aifa.gov.it](https://medicinali.aifa.gov.it/) |
 | medium ✓ | Amphetamine / Dextroamphetamine | Not sold here | CONTROLLED ⚠ | T3 [documents.un.org](https://documents.un.org/doc/undoc/gen/v22/026/80/pdf/v2202680.pdf) |
 | medium ✓ | Hydrocodone / Paracetamol combination | Not sold here | CONTROLLED ⚠ | T3 [documents.un.org](https://documents.un.org/doc/undoc/gen/v22/026/86/pdf/v2202686.pdf) |
+| medium | Oral rehydration salts | Dicodral / Reidrax | OTC | T3 [dicofarm.com](https://dicofarm.com/en/pediatric-line/products/oral-rehydration-solutions/dicodral/) |
 | medium | Doxylamine | Not sold here | UNAVAILABLE | — |
-| medium | Oral rehydration salts | Dicodral / Reidrax | OTC | — |
 | medium | Scopolamine (motion-sickness patch) | Not sold here | UNAVAILABLE | — |
 
-## 8. Japan (JP) — score 97
+## 12. Canada (CA) — score 96
 
-77 high · 5 medium · 0 low · sources: 44 official, 8 professional, 12 secondary, 18 none · 53 registry-verified
-
-| Confidence | Medicine | Sold as | Status | Source |
-|---|---|---|---|---|
-| high ✓ | Acetazolamide | Diamox (ダイアモックス) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Alprazolam | Solanax / Constan | CONTROLLED ⚠ | T1 [ncd.mhlw.go.jp](https://www.ncd.mhlw.go.jp/dl_data/keitai/total.pdf) |
-| high ✓ | Amlodipine | Norvasc / Amlodin | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Amoxicillin | Sold generic ("Amoxicillin") | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Apixaban | Eliquis | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Atorvastatin | Lipitor | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Atovaquone / Proguanil | Malarone (マラロン) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Azithromycin | Zithromac (ジスロマック) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Cetirizine | Zyrtec (ジルテック) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Ciprofloxacin | Ciproxan (シプロキサン) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Clopidogrel | Plavix | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Doxycycline | Vibramycin (ビブラマイシン) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Duloxetine | Cymbalta | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Empagliflozin | Jardiance | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Epinephrine (adrenaline auto-injector) | EpiPen (エピペン) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Escitalopram | Lexapro | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Furosemide | Lasix | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Gabapentin | Gabapen | RX | T1 [info.pmda.go.jp](https://www.info.pmda.go.jp/downfiles/guide/ph/670109_1139007F1022_3_00G.pdf) |
-| high | Hydrocodone / Paracetamol combination | Not sold here | UNAVAILABLE | T1 [ncd.mhlw.go.jp](https://www.ncd.mhlw.go.jp/en/application2.html) |
-| high ✓ | Insulin Aspart | NovoRapid (ノボラピッド) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Insulin Degludec | Tresiba (トレシーバ) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Insulin Detemir | Levemir (レベミル) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Insulin Glargine | Lantus | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Insulin Human (Regular) | Humulin R (ヒューマリンR) / Novolin R (ノボリンR) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Insulin Isophane (NPH) | Humulin N (ヒューマリンN) / Novolin N (ノボリンN) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Insulin Lispro | Humalog (ヒューマログ) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Melatonin | Melatobel (メラトベル) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Methylphenidate | Concerta | CONTROLLED ⚠ | T1 [ncd.mhlw.go.jp](https://www.ncd.mhlw.go.jp/dl_data/keitai/total.pdf) |
-| high ✓ | Metoprolol | Seloken / Lopresor | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Montelukast | Kipres / Singulair | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Naproxen | Naixan (ナイキサン) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Omeprazole | Omepral (オメプラール) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Ondansetron | Sold generic ("オンダンセトロン") | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Polyethylene glycol 3350 (macrogol) | Movicol (モビコール) | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Rosuvastatin | Crestor | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Semaglutide | Ozempic | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Simvastatin | Lipovas | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Tamsulosin | Harnal | RX | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| high ✓ | Tramadol | Tramal (トラマール) | RX | T1 [ncd.mhlw.go.jp](https://www.ncd.mhlw.go.jp/en/application2.html) |
-| high ✓ | Carvedilol | Artist | RX | T2 [medical.nikkeibp.co.jp](https://medical.nikkeibp.co.jp/inc/all/drugdic/prd/21/2149032F2028.html) |
-| high | Fluticasone | Flunase (フルナーゼ) / Allermist (アラミスト) / Flutide (フルタイド) | MIXED | T2 [flunase.jp](https://www.flunase.jp/) |
-| high | Ibuprofen | EVE A (イブA) | OTC | T2 [ssp.co.jp](https://www.ssp.co.jp/eve/en/) |
-| high ✓ | Levothyroxine | Thyradin S | RX | T2 [medical.nikkeibp.co.jp](https://medical.nikkeibp.co.jp/inc/all/drugdic/prd/24/2431004F1056.html) |
-| high | Loratadine | Claritin EX | OTC | T2 [catalog-taisho.com](https://www.catalog-taisho.com/content/dam/selfmedication/jp/ja/claritin/images/04839/pdf/04839_ProductPDF_en.pdf) |
-| high ✓ | Losartan | Nu-Lotan | RX | T2 [organonpro.com](https://organonpro.com/ja-jp/wp-content/uploads/sites/10/2025/09/if_nulotan_tab.pdf) |
-| high ✓ | Metformin | Metgluco | RX | T2 [sumitomo-pharma.com](https://www.sumitomo-pharma.com/news/20100120-01.html) |
-| high ✓ | Salbutamol | Sultanol | RX | T2 [rad-ar.or.jp](https://www.rad-ar.or.jp/siori/english/search/result?n=38384) |
-| high | Amphetamine / Dextroamphetamine | Not sold here | BANNED ⚠ | T3 [fodors.com](https://www.fodors.com/world/asia/japan/experiences/news/my-prescription-for-adderall-for-adhd-is-banned-in-japan-what-to-know) |
-| high | Bupropion | Not sold here | UNAVAILABLE | T3 [legalclarity.org](https://legalclarity.org/is-bupropion-legal-in-japan-rules-for-personal-use/) |
-| high | Diphenhydramine | Drewell (ドリエル) | OTC | T3 [otcguidejapan.com](https://otcguidejapan.com/guides/sleeping-pills-in-japan/) |
-| high | Fluoxetine | Not sold here | UNAVAILABLE | T3 [interacnetwork.com](https://interacnetwork.com/antidepressants-availablity-in-japan-2/) |
-| high ✓ | Hydrochlorothiazide | Sold generic (ヒドロクロロチアジド) | RX | T3 [clinicaltrials.gov](https://clinicaltrials.gov/study/NCT03205137) |
-| high ✓ | Lisinopril | Sold generic (e.g. Mylan) | RX | T3 [drugs.com](https://www.drugs.com/international/lisinopril.html) |
-| high ✓ | Meloxicam | Mobic | RX | T3 [qlife.jp](https://www.qlife.jp/meds/rx18262.html) |
-| high | Pantoprazole | Not sold here | UNAVAILABLE | T3 [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AD%E3%83%88%E3%83%B3%E3%83%9D%E3%83%B3%E3%83%97%E9%98%BB%E5%AE%B3%E8%96%AC) |
-| high | Paracetamol | Tylenol A | OTC | T3 [otcguidejapan.com](https://otcguidejapan.com/guides/acetaminophen-in-japan/) |
-| high | Prednisone | Not sold here | UNAVAILABLE | T3 [sugamo-sengoku-hifu.jp](https://sugamo-sengoku-hifu.jp/medicines/predonin.html) |
-| high ✓ | Sertraline | Jzoloft | RX | T3 [clinicaltrials.gov](https://clinicaltrials.gov/study/NCT01699724) |
-| high ✓ | Trazodone | Reslin (レスリン) | RX | T3 [ja.wikipedia.org](https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%82%BE%E3%83%89%E3%83%B3) |
-| high | Acetylsalicylic acid (Aspirin) | Bufferin A (バファリンA) / Bayer Aspirin | OTC | — |
-| high | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Dolmycin (ドルマイシン軟膏) | OTC | — |
-| high | Bisacodyl | Colac (コーラック) | OTC | — |
-| high | Bismuth subsalicylate | Not sold here | UNAVAILABLE | — |
-| high | Calcium carbonate (antacid) | Ohta Isan (太田胃散) | OTC | — |
-| high | Diclofenac (topical gel) | Voltaren EX (ボルタレンEX) | OTC | — |
-| high | Dimenhydrinate | Dramamine (ドラマミン) / Travelmin (トラベルミン) | MIXED | — |
-| high | Doxylamine | Not sold here | UNAVAILABLE | — |
-| high | Famotidine | Gaster (ガスター) / Gaster 10 (ガスター10) | MIXED | — |
-| high | Fexofenadine | Allegra FX (アレグラFX) | OTC | — |
-| high | Guaifenesin | Sold generic as "グアイフェネシン (guaifenesin)" | OTC | — |
-| high | Levonorgestrel (emergency contraception) | Norlevo (ノルレボ) | PHARMACY | — |
-| high | Loperamide | Lopemin (ロペミン) / Tomedine Kowa (トメダインコーワ) | MIXED | — |
-| high | Meclozine | Sold generic as "メクリジン (meclizine)" | OTC | — |
-| high | Oral rehydration salts | OS-1 (オーエスワン) | OTC | — |
-| high | Oxymetazoline (nasal spray) | Nasivin (ナシビン) | OTC | — |
-| high | Scopolamine (motion-sickness patch) | Not sold here | UNAVAILABLE | — |
-| high | Simeticone | Gaspitan (ガスピタン) | OTC | — |
-| medium ✓ | Clotrimazole | Empecid (エンペシド) | OTC | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| medium ✓ | Dextromethorphan | Medicon (メジコン) | MIXED | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| medium ✓ | Hydrocortisone (cream) | Terra-Cortril (テラ・コートリル) | OTC | T1 [mhlw.go.jp](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html) |
-| medium ✓ | Oxycodone | OxyContin TR (オキシコンチンTR) / Oxinorm (オキノーム) | CONTROLLED ⚠ | T1 [ncd.mhlw.go.jp](https://www.ncd.mhlw.go.jp/en/application2.html) |
-| medium ✓ | Pseudoephedrine | Sold generic as "Pseudoephedrine" | CONTROLLED ⚠ | T1 [ncd.mhlw.go.jp](https://www.ncd.mhlw.go.jp/dl_data/keitai/cotrolled_substances_list20241212%20.pdf) |
-
-## 9. Canada (CA) — score 96
-
-76 high · 6 medium · 0 low · sources: 79 official, 0 professional, 0 secondary, 3 none · 79 registry-verified
+76 high · 6 medium · 0 low · sources: 79 official, 0 professional, 1 secondary, 2 none · 79 registry-verified
 
 | Confidence | Medicine | Sold as | Status | Source |
 |---|---|---|---|---|
@@ -829,9 +1101,9 @@ when the data was researched; the tiers show how much evidence actually backs th
 | medium ✓ | Insulin Human (Regular) | Humulin R / Novolin ge Toronto | PHARMACY | T1 [health-products.canada.ca](https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=12569) |
 | medium ✓ | Insulin Isophane (NPH) | Humulin N / Novolin ge NPH | PHARMACY | T1 [health-products.canada.ca](https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=5326) |
 | medium ✓ | Insulin Lispro | Humalog / Admelog | RX | T1 [health-products.canada.ca](https://health-products.canada.ca/dpd-bdpp/info?lang=eng&code=47871) |
-| medium | Oral rehydration salts | Pedialyte | OTC | — |
+| medium | Oral rehydration salts | Pedialyte | OTC | T3 [pedialyte.ca](https://www.pedialyte.ca/en/home) |
 
-## 10. Portugal (PT) — score 95
+## 13. Portugal (PT) — score 95
 
 74 high · 8 medium · 0 low · sources: 77 official, 2 professional, 2 secondary, 1 none · 81 registry-verified
 
@@ -917,10 +1189,10 @@ when the data was researched; the tiers show how much evidence actually backs th
 | medium ✓ | Loperamide | Imodium Rapid | MIXED | T1 [extranet.infarmed.pt](https://extranet.infarmed.pt/INFOMED-fo/pesquisa-avancada.xhtml) |
 | medium ✓ | Melatonin | Circadin (Rx), or "melatonina" supplements | MIXED | T1 [infarmed.pt](https://www.infarmed.pt/web/infarmed/entidades/medicamentos-uso-humano/fronteira_sup_alimentares) |
 | medium ✓ | Pantoprazole | Pantoc | MIXED | T1 [extranet.infarmed.pt](https://extranet.infarmed.pt/INFOMED-fo/pesquisa-avancada.xhtml) |
-| medium ✓ | Tramadol | Sold generic, prescription-only | CONTROLLED ⚠ | T1 [extranet.infarmed.pt](https://extranet.infarmed.pt/INFOMED-fo/pesquisa-avancada.xhtml) |
+| medium ✓ | Tramadol | Sold generic | RX | T1 [infarmed.pt](https://www.infarmed.pt/documents/15786/1070504/068-DL_15_93_VF.pdf) |
 | medium | Calcium carbonate (antacid) | Rennie | OTC | — |
 
-## 11. United Kingdom (GB) — score 95
+## 14. United Kingdom (GB) — score 95
 
 74 high · 8 medium · 0 low · sources: 64 official, 8 professional, 6 secondary, 4 none · 78 registry-verified
 
@@ -1009,7 +1281,96 @@ when the data was researched; the tiers show how much evidence actually backs th
 | medium ✓ | Naproxen | Feminax Ultra | PHARMACY | T1 [products.mhra.gov.uk](https://products.mhra.gov.uk/search/?search=Feminax%20Ultra&page=1) |
 | medium ✓ | Polyethylene glycol 3350 (macrogol) | Movicol / Laxido | PHARMACY | T1 [products.mhra.gov.uk](https://products.mhra.gov.uk/search/?search=Movicol&page=1) |
 
-## 12. Ethiopia (ET) — score 94
+## 15. Netherlands (NL) — score 94
+
+73 high · 8 medium · 1 low · sources: 80 official, 0 professional, 0 secondary, 2 none · 80 registry-verified
+
+| Confidence | Medicine | Sold as | Status | Source |
+|---|---|---|---|---|
+| high ✓ | Acetazolamide | Diamox | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg00643) |
+| high ✓ | Acetylsalicylic acid (Aspirin) | Aspirine / Aspro | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg16362) |
+| high ✓ | Amlodipine | Norvasc (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg13349) |
+| high ✓ | Amoxicillin | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg117002) |
+| high ✓ | Apixaban | Eliquis | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp132024) |
+| high ✓ | Atorvastatin | Lipitor (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg107608) |
+| high ✓ | Atovaquone / Proguanil | Malarone (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg28319) |
+| high ✓ | Azithromycin | Zithromax (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg14999) |
+| high ✓ | Bisacodyl | Dulcolax | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg03843) |
+| high ✓ | Bismuth subsalicylate | Not sold here | UNAVAILABLE | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/) |
+| high ✓ | Bupropion | Wellbutrin / Zyban | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg135181) |
+| high ✓ | Calcium carbonate (antacid) | Rennie | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg127333) |
+| high ✓ | Carvedilol | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg28745) |
+| high ✓ | Cetirizine | Zyrtec (mostly sold generic) | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg133995) |
+| high ✓ | Ciprofloxacin | Ciproxin (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg106526) |
+| high ✓ | Clopidogrel | Plavix (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp100988) |
+| high ✓ | Clotrimazole | Canesten | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg135988) |
+| high ✓ | Dextromethorphan | Tussipect | PHARMACY | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg19939) |
+| high ✓ | Diclofenac (topical gel) | Voltaren Emulgel | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg104102) |
+| high ✓ | Dimenhydrinate | Arlevert (with cinnarizine) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg34875) |
+| high ✓ | Diphenhydramine | Not sold here | UNAVAILABLE | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/) |
+| high ✓ | Doxycycline | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg15344) |
+| high ✓ | Doxylamine | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg130094) |
+| high ✓ | Duloxetine | Cymbalta (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp72130) |
+| high ✓ | Empagliflozin | Jardiance | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp114607) |
+| high ✓ | Epinephrine (adrenaline auto-injector) | EpiPen / Jext | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg133498) |
+| high ✓ | Escitalopram | Lexapro (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg125039) |
+| high ✓ | Fexofenadine | Allegra / Telfast | MIXED | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg21624) |
+| high ✓ | Fluoxetine | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg24609) |
+| high ✓ | Fluticasone | Flixonase | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg14424) |
+| high ✓ | Furosemide | Lasix (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg121093) |
+| high ✓ | Gabapentin | Neurontin (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg25247) |
+| high ✓ | Guaifenesin | Not sold here | UNAVAILABLE | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/) |
+| high ✓ | Hydrochlorothiazide | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg112549) |
+| high ✓ | Hydrocodone / Paracetamol combination | Not sold here | UNAVAILABLE | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/) |
+| high ✓ | Hydrocortisone (cream) | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg20729) |
+| high ✓ | Ibuprofen | Nurofen / Advil | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg104647) |
+| high ✓ | Insulin Aspart | NovoRapid / Fiasp | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp72901) |
+| high ✓ | Insulin Degludec | Tresiba | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp112715) |
+| high ✓ | Insulin Detemir | Levemir | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp71817) |
+| high ✓ | Insulin Glargine | Lantus / Abasaglar | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp71062) |
+| high ✓ | Insulin Human (Regular) | Actrapid / Humuline Regular / Insuman Rapid | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp71535) |
+| high ✓ | Insulin Isophane (NPH) | Insulatard / Humuline NPH / Protaphane | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp71505) |
+| high ✓ | Insulin Lispro | Humalog / Liprolog | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp70094) |
+| high ✓ | Levonorgestrel (emergency contraception) | NorLevo / Postinor | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg32303) |
+| high ✓ | Levothyroxine | Euthyrox / Thyrax Duotab | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg135805) |
+| high ✓ | Lisinopril | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg133947) |
+| high ✓ | Loperamide | Imodium (mostly sold generic) | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg33724) |
+| high ✓ | Loratadine | Claritine (mostly sold generic) | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg13388) |
+| high ✓ | Losartan | Cozaar (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg101836) |
+| high ✓ | Meclozine | Suprimal | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg03189) |
+| high ✓ | Melatonin | Sold generic | MIXED | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg124634) |
+| high ✓ | Meloxicam | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg100494) |
+| high ✓ | Metformin | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg103638) |
+| high ✓ | Metoprolol | Selokeen (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg112532) |
+| high ✓ | Montelukast | Singulair (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg104604) |
+| high ✓ | Omeprazole | Losec (mostly sold generic) | MIXED | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg21684) |
+| high ✓ | Ondansetron | Zofran (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg128432) |
+| high ✓ | Oxymetazoline (nasal spray) | Nasivin / Afrin | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg26124) |
+| high ✓ | Pantoprazole | Pantozol (mostly sold generic) | MIXED | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg18300) |
+| high ✓ | Paracetamol | Sold generic | OTC | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg127861) |
+| high ✓ | Polyethylene glycol 3350 (macrogol) | Forlax | MIXED | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg33837) |
+| high ✓ | Prednisone | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg52249) |
+| high ✓ | Pseudoephedrine | Aerinaze (with desloratadine) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp73401) |
+| high ✓ | Rosuvastatin | Crestor (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg26874) |
+| high ✓ | Salbutamol | Ventolin / Airomir | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg06676) |
+| high ✓ | Scopolamine (motion-sickness patch) | Scopoderm | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg09709) |
+| high ✓ | Semaglutide | Ozempic / Wegovy | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/cp127832) |
+| high ✓ | Sertraline | Zoloft (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg105254) |
+| high ✓ | Simvastatin | Zocor (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg126682) |
+| high ✓ | Tamsulosin | Omnic (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg30565) |
+| high ✓ | Tramadol | Tramal (mostly sold generic) | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg15510) |
+| high ✓ | Trazodone | Sold generic | RX | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg125027) |
+| medium ✓ | Alprazolam | Xanax (mostly sold generic) | CONTROLLED ⚠ | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg19886) |
+| medium ✓ | Amphetamine / Dextroamphetamine | Tentin (dexamfetamine) / Elvanse (lisdexamfetamine) | CONTROLLED ⚠ | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg126116) |
+| medium ✓ | Famotidine | Sold generic | MIXED | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg25579) |
+| medium ✓ | Methylphenidate | Ritalin / Concerta / Medikinet | CONTROLLED ⚠ | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg116381) |
+| medium ✓ | Naproxen | Aleve | MIXED | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg09006) |
+| medium ✓ | Oxycodone | OxyContin / OxyNorm | CONTROLLED ⚠ | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg27536) |
+| medium ✓ | Simeticone | Sold generic as "Simeticon" | UNCONFIRMED | T1 [geneesmiddeleninformatiebank.nl](https://www.geneesmiddeleninformatiebank.nl/nl/rvg117485) |
+| medium | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Not sold here | UNAVAILABLE | — |
+| low | Oral rehydration salts | Sold generic as "ORS" | UNCONFIRMED | — |
+
+## 16. Ethiopia (ET) — score 94
 
 72 high · 10 medium · 0 low · sources: 76 official, 0 professional, 5 secondary, 1 none · 81 registry-verified
 
@@ -1098,274 +1459,363 @@ when the data was researched; the tiers show how much evidence actually backs th
 | medium ✓ | Oxycodone | Not sold here | CONTROLLED ⚠ | T3 [documents.un.org](https://documents.un.org/doc/undoc/gen/v22/026/86/pdf/v2202686.pdf) |
 | medium | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Not sold here | UNAVAILABLE | — |
 
-## 13. Vietnam (VN) — score 76
+## 17. Australia (AU) — score 88
 
-42 high · 40 medium · 0 low · sources: 0 official, 0 professional, 82 secondary, 0 none · 82 registry-verified
+62 high · 20 medium · 0 low · sources: 82 official, 0 professional, 0 secondary, 0 none · 82 registry-verified
 
 | Confidence | Medicine | Sold as | Status | Source |
 |---|---|---|---|---|
-| high ✓ | Acetylsalicylic acid (Aspirin) | Aspirin (spelling unchanged) | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Amlodipine | Norvasc | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Amoxicillin | Sold generic | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Atorvastatin | Lipitor | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Polybamycin | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Bisacodyl | Sold generic as "Bisacodyl" | MIXED | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Bismuth subsalicylate | Amebismo / Bisoenti | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Calcium carbonate (antacid) | Gaviscon (with alginate) | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Carvedilol | Sold generic as "Carvedilol" | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Clotrimazole | Canesten | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Dextromethorphan | Sold generic as "Dextromethorphan" | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Diclofenac (topical gel) | Voltaren Emulgel | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Dimenhydrinate | Sold generic as "Dimenhydrinate" | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Diphenhydramine | Sold generic as "Diphenhydramine" | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Doxycycline | Sold generic | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Acetazolamide | Diamox | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Alprazolam | Xanax / Kalma | CONTROLLED ⚠ | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Amlodipine | Norvasc | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Amoxicillin | Amoxil (mostly sold generic) | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Amphetamine / Dextroamphetamine | Vyvanse (lisdexamfetamine) | CONTROLLED ⚠ | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Apixaban | Eliquis | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Atorvastatin | Lipitor | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Atovaquone / Proguanil | Malarone | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Azithromycin | Zithromax | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Sold generic | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Bisacodyl | Dulcolax | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Bismuth subsalicylate | Not sold here | UNAVAILABLE | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Bupropion | Zyban | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Calcium carbonate (antacid) | Quick-Eze / Rennie | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Carvedilol | Dilatrend | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Ciprofloxacin | Ciproxin | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Clopidogrel | Plavix / Iscover | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Doxycycline | Doryx / Vibra-Tabs | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Duloxetine | Cymbalta | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Empagliflozin | Jardiance | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Escitalopram | Lexapro | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Famotidine | Sold generic | MIXED | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Fluoxetine | Lovan / Prozac | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Fluticasone | Flixonase / Flixotide | MIXED | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Furosemide | Lasix / Urex | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Gabapentin | Neurontin | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Hydrochlorothiazide | Dithiazide | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Hydrocodone / Paracetamol combination | Not sold here | UNAVAILABLE | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Insulin Aspart | NovoRapid / Fiasp | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Insulin Degludec | Tresiba | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Insulin Detemir | Levemir | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Insulin Glargine | Lantus / Optisulin / Toujeo | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Insulin Human (Regular) | Actrapid / Humulin R | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Insulin Isophane (NPH) | Protaphane / Humulin NPH | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Insulin Lispro | Humalog | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Levothyroxine | Eutroxsig / Oroxine | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Lisinopril | Sold generic | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Losartan | Cozaar | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Meclozine | Not sold here | UNAVAILABLE | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Melatonin | Circadin | MIXED | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Metformin | Diabex / Diaformin | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Methylphenidate | Ritalin / Concerta | CONTROLLED ⚠ | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Metoprolol | Betaloc | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Montelukast | Singulair | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Naproxen | Naprogesic / Naprosyn | MIXED | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Omeprazole | Losec | MIXED | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Ondansetron | Zofran | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Oral rehydration salts | Hydralyte / Gastrolyte | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Oxycodone | OxyContin / Endone | CONTROLLED ⚠ | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Oxymetazoline (nasal spray) | Drixine | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Pantoprazole | Somac | MIXED | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Polyethylene glycol 3350 (macrogol) | OsmoLax / Movicol | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Prednisone | Panafcort / Sone | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Rosuvastatin | Crestor | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Scopolamine (motion-sickness patch) | Kwells (tablets) | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Semaglutide | Ozempic / Wegovy | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Sertraline | Zoloft | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Simeticone | Infacol / De-Gas | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Simvastatin | Zocor | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Tamsulosin | Flomaxtra | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Tramadol | Tramal | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| high ✓ | Trazodone | Not sold here | UNAVAILABLE | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Acetylsalicylic acid (Aspirin) | Disprin / Aspro Clear | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Cetirizine | Zyrtec | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Clotrimazole | Canesten | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Dextromethorphan | Vicks | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Diclofenac (topical gel) | Voltaren Emulgel | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Dimenhydrinate | Travacalm | PHARMACY | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Diphenhydramine | Snuzaid | PHARMACY | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Doxylamine | Restavit / Dozile | PHARMACY | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Epinephrine (adrenaline auto-injector) | EpiPen / Anapen | PHARMACY | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Fexofenadine | Telfast | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Guaifenesin | Robitussin | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Hydrocortisone (cream) | DermAid / Sigmacort | PHARMACY | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Ibuprofen | Nurofen / Advil | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Levonorgestrel (emergency contraception) | Postinor-1 / NorLevo | PHARMACY | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Loperamide | Imodium | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Loratadine | Claratyne | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Meloxicam | Mobic | RX | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Paracetamol | Panadol / Panamax | OTC | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Pseudoephedrine | Sudafed | PHARMACY | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+| medium ✓ | Salbutamol | Ventolin / Asmol | PHARMACY | T1 [healthterminologies.gov.au](https://www.healthterminologies.gov.au/) |
+
+## 18. Vietnam (VN) — score 76
+
+42 high · 40 medium · 0 low · sources: 75 official, 0 professional, 7 secondary, 0 none · 82 registry-verified
+
+| Confidence | Medicine | Sold as | Status | Source |
+|---|---|---|---|---|
+| high ✓ | Acetylsalicylic acid (Aspirin) | Aspirin (spelling unchanged) | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Amlodipine | Norvasc | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Amoxicillin | Sold generic | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Atorvastatin | Lipitor | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Polybamycin | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Bisacodyl | Sold generic as "Bisacodyl" | MIXED | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Bismuth subsalicylate | Amebismo / Bisoenti | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Calcium carbonate (antacid) | Gaviscon (with alginate) | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Carvedilol | Sold generic as "Carvedilol" | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Clotrimazole | Canesten | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Dextromethorphan | Sold generic as "Dextromethorphan" | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Diclofenac (topical gel) | Voltaren Emulgel | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Dimenhydrinate | Sold generic as "Dimenhydrinate" | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Diphenhydramine | Sold generic as "Diphenhydramine" | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Doxycycline | Sold generic | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Epinephrine (adrenaline auto-injector) | Not sold here | UNAVAILABLE | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Escitalopram | Escipra / Recita | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Famotidine | Peptacid / Famodin | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Fexofenadine | Telfast | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Fluoxetine | Sold generic as "Fluoxetin" (also Oxedep) | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Furosemide | Sold generic as "Furosemid" | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Hydrocortisone (cream) | Sold generic as "Hydrocortisone cream" | MIXED | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Ibuprofen | Sold generic as "Ibuprofen" | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Levonorgestrel (emergency contraception) | Postinor | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Levothyroxine | Sold generic as "Levothyroxine" | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Lisinopril | Sold generic as "Lisinopril" | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Loperamide | Imodium | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Loratadine | Clarityne | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Melatonin | Sold generic as "Melatonin" | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Naproxen | Sold generic as "Naproxen" | MIXED | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Ondansetron | Sold generic | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Oral rehydration salts | Oresol | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Oxymetazoline (nasal spray) | Sold generic as "Oxymetazoline" | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Paracetamol | Panadol | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Polyethylene glycol 3350 (macrogol) | Forlax | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Prednisone | Sold generic as "Prednison" | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| high ✓ | Simeticone | Espumisan | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
 | high ✓ | Duloxetine | Cymbalta | RX | T3 [thuocbietduoc.com.vn](https://thuocbietduoc.com.vn/thuoc-60316/cymbalta.aspx) |
-| high ✓ | Epinephrine (adrenaline auto-injector) | Not sold here | UNAVAILABLE | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Escitalopram | Escipra / Recita | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Famotidine | Peptacid / Famodin | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Fexofenadine | Telfast | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Fluoxetine | Sold generic as "Fluoxetin" (also Oxedep) | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
 | high ✓ | Fluticasone | Flixonase | RX | T3 [nhathuocankhang.com](https://nhathuocankhang.com/thuoc-xit-nho-mui/flixonase) |
-| high ✓ | Furosemide | Sold generic as "Furosemid" | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Hydrocortisone (cream) | Sold generic as "Hydrocortisone cream" | MIXED | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Ibuprofen | Sold generic as "Ibuprofen" | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Levonorgestrel (emergency contraception) | Postinor | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Levothyroxine | Sold generic as "Levothyroxine" | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Lisinopril | Sold generic as "Lisinopril" | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Loperamide | Imodium | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Loratadine | Clarityne | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Melatonin | Sold generic as "Melatonin" | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
 | high ✓ | Meloxicam | Mobic | RX | T3 [nhathuoclongchau.com.vn](https://nhathuoclongchau.com.vn/thuoc/mobic-75mg-2985.html) |
-| high ✓ | Naproxen | Sold generic as "Naproxen" | MIXED | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
 | high ✓ | Omeprazole | Losec / generic omeprazole | RX | T3 [nhathuoclongchau.com.vn](https://nhathuoclongchau.com.vn/thuoc/losec-mups-20-1314.html) |
-| high ✓ | Ondansetron | Sold generic | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Oral rehydration salts | Oresol | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Oxymetazoline (nasal spray) | Sold generic as "Oxymetazoline" | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Paracetamol | Panadol | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Polyethylene glycol 3350 (macrogol) | Forlax | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| high ✓ | Prednisone | Sold generic as "Prednison" | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
 | high ✓ | Sertraline | Zoloft | RX | T3 [nhathuoclongchau.com.vn](https://nhathuoclongchau.com.vn/thuoc/zoloft-50mg-pfizer-3x10-21685.html) |
-| high ✓ | Simeticone | Espumisan | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Acetazolamide | Sold generic as "Acetazolamid" | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Alprazolam | Frixitas | CONTROLLED ⚠ | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Acetazolamide | Sold generic as "Acetazolamid" | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Alprazolam | Frixitas | CONTROLLED ⚠ | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Apixaban | Eliquis | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Atovaquone / Proguanil | Malanil | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Azithromycin | Zitromax | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Bupropion | Nobila / Breakin | UNCONFIRMED | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Cetirizine | Zyrtec | OTC | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Ciprofloxacin | Ciprobay | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Clopidogrel | Plavix | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Doxylamine | Sold generic as "Doxylamine" | UNCONFIRMED | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Empagliflozin | Jardiance | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Gabapentin | Neurontin | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Guaifenesin | Sold generic as "Guaifenesin" | UNCONFIRMED | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Hydrochlorothiazide | Sold generic as "Hydrochlorothiazide" | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Insulin Aspart | NovoRapid | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Insulin Degludec | Tresiba | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Insulin Detemir | Levemir | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Insulin Glargine | Toujeo / Basaglar | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Insulin Human (Regular) | Actrapid | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Insulin Isophane (NPH) | Insulatard | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Insulin Lispro | Humalog | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Losartan | Cozaar | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Meclozine | Sold generic as "Meclizine" | UNCONFIRMED | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Metformin | Glucophage | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Methylphenidate | Concerta | CONTROLLED ⚠ | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Metoprolol | Betaloc | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Montelukast | Singulair | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Oxycodone | OxyContin / Oxynorm | CONTROLLED ⚠ | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Pantoprazole | Pantoloc | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Pseudoephedrine | Deconal / Rumednic (combinations) | UNCONFIRMED | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Rosuvastatin | Crestor | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Salbutamol | Ventolin | PHARMACY | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Scopolamine (motion-sickness patch) | Kimite (patch) | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Semaglutide | Ozempic | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Simvastatin | Zocor | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Tamsulosin | Harnal | RX | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Tramadol | Tramapar / Velpain (with paracetamol) | CONTROLLED ⚠ | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
+| medium ✓ | Trazodone | Gotorat / Lerfozi | UNCONFIRMED | T1 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
 | medium ✓ | Amphetamine / Dextroamphetamine | Not sold here | CONTROLLED ⚠ | T3 [documents.un.org](https://documents.un.org/doc/undoc/gen/v22/026/80/pdf/v2202680.pdf) |
-| medium ✓ | Apixaban | Eliquis | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Atovaquone / Proguanil | Malanil | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Azithromycin | Zitromax | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Bupropion | Nobila / Breakin | UNCONFIRMED | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Cetirizine | Zyrtec | OTC | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Ciprofloxacin | Ciprobay | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Clopidogrel | Plavix | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Doxylamine | Sold generic as "Doxylamine" | UNCONFIRMED | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Empagliflozin | Jardiance | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Gabapentin | Neurontin | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Guaifenesin | Sold generic as "Guaifenesin" | UNCONFIRMED | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Hydrochlorothiazide | Sold generic as "Hydrochlorothiazide" | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
 | medium ✓ | Hydrocodone / Paracetamol combination | Not sold here | CONTROLLED ⚠ | T3 [documents.un.org](https://documents.un.org/doc/undoc/gen/v22/026/86/pdf/v2202686.pdf) |
-| medium ✓ | Insulin Aspart | NovoRapid | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Insulin Degludec | Tresiba | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Insulin Detemir | Levemir | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Insulin Glargine | Toujeo / Basaglar | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Insulin Human (Regular) | Actrapid | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Insulin Isophane (NPH) | Insulatard | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Insulin Lispro | Humalog | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Losartan | Cozaar | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Meclozine | Sold generic as "Meclizine" | UNCONFIRMED | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Metformin | Glucophage | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Methylphenidate | Concerta | CONTROLLED ⚠ | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Metoprolol | Betaloc | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Montelukast | Singulair | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Oxycodone | OxyContin / Oxynorm | CONTROLLED ⚠ | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Pantoprazole | Pantoloc | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Pseudoephedrine | Deconal / Rumednic (combinations) | UNCONFIRMED | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Rosuvastatin | Crestor | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Salbutamol | Ventolin | PHARMACY | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Scopolamine (motion-sickness patch) | Kimite (patch) | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Semaglutide | Ozempic | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Simvastatin | Zocor | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Tamsulosin | Harnal | RX | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Tramadol | Tramapar / Velpain (with paracetamol) | CONTROLLED ⚠ | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
-| medium ✓ | Trazodone | Gotorat / Lerfozi | UNCONFIRMED | T3 [dichvucong.dav.gov.vn](https://dichvucong.dav.gov.vn/congbothuoc/index) |
 
-## 14. Morocco (MA) — score 61
+## 19. Morocco (MA) — score 61
 
-18 high · 64 medium · 0 low · sources: 0 official, 0 professional, 79 secondary, 3 none · 79 registry-verified
+18 high · 64 medium · 0 low · sources: 74 official, 0 professional, 5 secondary, 3 none · 79 registry-verified
 
 | Confidence | Medicine | Sold as | Status | Source |
 |---|---|---|---|---|
-| high ✓ | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=BACITRACIN) |
-| high ✓ | Bismuth subsalicylate | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=BISMUTH%20SUBS) |
-| high ✓ | Calcium carbonate (antacid) | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=CALCIUM%20CARB) |
-| high ✓ | Dimenhydrinate | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=DIMENHYDRINA) |
-| high ✓ | Duloxetine | Dulophi / Welin | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Dulophi) |
-| high ✓ | Epinephrine (adrenaline auto-injector) | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=EPINEPHRINE) |
-| high ✓ | Famotidine | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=FAMOTIDINE) |
-| high ✓ | Fexofenadine | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=FEXOFENADINE) |
+| high ✓ | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=BACITRACIN) |
+| high ✓ | Bismuth subsalicylate | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=BISMUTH%20SUBS) |
+| high ✓ | Calcium carbonate (antacid) | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=CALCIUM%20CARB) |
+| high ✓ | Dimenhydrinate | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=DIMENHYDRINA) |
+| high ✓ | Duloxetine | Dulophi / Welin | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Dulophi) |
+| high ✓ | Epinephrine (adrenaline auto-injector) | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=EPINEPHRINE) |
+| high ✓ | Famotidine | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=FAMOTIDINE) |
+| high ✓ | Fexofenadine | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=FEXOFENADINE) |
+| high ✓ | Loratadine | Clartec / Lorix | PHARMACY | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Clartec) |
+| high ✓ | Meclozine | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=MECLOZINE) |
+| high ✓ | Methylphenidate | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=METHYLPHENID) |
+| high ✓ | Metoprolol | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=METOPROLOL) |
+| high ✓ | Oxycodone | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=OXYCODONE) |
+| high ✓ | Scopolamine (motion-sickness patch) | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=SCOPOLAMINE) |
+| high ✓ | Trazodone | Not sold here | UNAVAILABLE | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=TRAZODONE) |
 | high ✓ | Fluoxetine | Fluoxet | RX | T3 [sahha.ma](https://sahha.ma/medicaments/fluoxet-20mg-gelule-2) |
-| high ✓ | Loratadine | Clartec / Lorix | PHARMACY | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Clartec) |
-| high ✓ | Meclozine | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=MECLOZINE) |
 | high ✓ | Meloxicam | Mobic | RX | T3 [sahha.ma](https://sahha.ma/medicaments/mobic-7-5-mg-comprime) |
-| high ✓ | Methylphenidate | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=METHYLPHENID) |
-| high ✓ | Metoprolol | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=METOPROLOL) |
-| high ✓ | Oxycodone | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=OXYCODONE) |
-| high ✓ | Scopolamine (motion-sickness patch) | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=SCOPOLAMINE) |
-| high ✓ | Trazodone | Not sold here | UNAVAILABLE | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=TRAZODONE) |
 | high | Melatonin | Sold generic as "Mélatonine" | OTC | — |
-| medium ✓ | Acetazolamide | Diamox | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Diamox) |
-| medium ✓ | Acetylsalicylic acid (Aspirin) | Aspégic | OTC | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Asp%C3%A9gic) |
-| medium ✓ | Alprazolam | Xanax / Alpraz | UNCONFIRMED | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Xanax) |
-| medium ✓ | Amlodipine | Amlor | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Amlor) |
-| medium ✓ | Amoxicillin | Sold generic | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=AMOXICILLIN) |
+| medium ✓ | Acetazolamide | Diamox | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Diamox) |
+| medium ✓ | Acetylsalicylic acid (Aspirin) | Aspégic | OTC | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Asp%C3%A9gic) |
+| medium ✓ | Alprazolam | Xanax / Alpraz | UNCONFIRMED | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Xanax) |
+| medium ✓ | Amlodipine | Amlor | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Amlor) |
+| medium ✓ | Amoxicillin | Sold generic | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=AMOXICILLIN) |
+| medium ✓ | Apixaban | Eliquis | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Eliquis) |
+| medium ✓ | Atorvastatin | Tahor | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Tahor) |
+| medium ✓ | Atovaquone / Proguanil | Malanil | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Malanil) |
+| medium ✓ | Azithromycin | Zithromax | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Zithromax) |
+| medium ✓ | Bisacodyl | Contalax | PHARMACY | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Contalax) |
+| medium ✓ | Bupropion | Wellbutrin XR | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Wellbutrin%20XR) |
+| medium ✓ | Carvedilol | Dilatrend / Cardinor | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Dilatrend) |
+| medium ✓ | Cetirizine | Zyrtec | PHARMACY | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Zyrtec) |
+| medium ✓ | Ciprofloxacin | Cifloxine | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Cifloxine) |
+| medium ✓ | Clopidogrel | Plavix | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Plavix) |
+| medium ✓ | Clotrimazole | Clomiter / Mycohydralin | PHARMACY | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Clomiter) |
+| medium ✓ | Dextromethorphan | Sold generic as "Dextrométhorphane" | UNCONFIRMED | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=DEXTROMETHOR) |
+| medium ✓ | Diclofenac (topical gel) | Voltarène Emulgel | PHARMACY | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Voltar%C3%A8ne%20Emulgel) |
+| medium ✓ | Diphenhydramine | Sold generic as "Diphénhydramine" | UNCONFIRMED | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=DIPHENHYDRAM) |
+| medium ✓ | Doxycycline | Sold generic | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=DOXYCYCLINE) |
+| medium ✓ | Doxylamine | Cariban | PHARMACY | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Cariban) |
+| medium ✓ | Empagliflozin | Jardiance | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Jardiance) |
+| medium ✓ | Escitalopram | Seroplex | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Seroplex) |
+| medium ✓ | Furosemide | Lasilix | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Lasilix) |
+| medium ✓ | Gabapentin | Neurontin | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Neurontin) |
+| medium ✓ | Guaifenesin | Sold generic as "Guaïfénésine" | UNCONFIRMED | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=GUAIFENESIN) |
+| medium ✓ | Hydrochlorothiazide | Esidrex | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Esidrex) |
+| medium ✓ | Hydrocortisone (cream) | Sold generic as "Hydrocortisone crème" | UNCONFIRMED | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=HYDROCORTISO) |
+| medium ✓ | Ibuprofen | Brufen / Nurodol | OTC | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Brufen) |
+| medium ✓ | Insulin Aspart | NovoRapid | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=NovoRapid) |
+| medium ✓ | Insulin Degludec | Tresiba | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Tresiba) |
+| medium ✓ | Insulin Detemir | Levemir | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Levemir) |
+| medium ✓ | Insulin Glargine | Lantus | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Lantus) |
+| medium ✓ | Insulin Human (Regular) | Actrapid | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Actrapid) |
+| medium ✓ | Insulin Isophane (NPH) | Insulatard | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Insulatard) |
+| medium ✓ | Insulin Lispro | Humalog | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Humalog) |
+| medium ✓ | Levonorgestrel (emergency contraception) | Aconcept / Levo | PHARMACY | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Aconcept) |
+| medium ✓ | Levothyroxine | Levothyrox | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Levothyrox) |
+| medium ✓ | Lisinopril | Lisor | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Lisor) |
+| medium ✓ | Loperamide | Loperium | OTC | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Loperium) |
+| medium ✓ | Losartan | Tanzaar / Prezar | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Tanzaar) |
+| medium ✓ | Metformin | Glucophage | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Glucophage) |
+| medium ✓ | Montelukast | Singulair | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Singulair) |
+| medium ✓ | Naproxen | Algixene | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Algixene) |
+| medium ✓ | Omeprazole | Omepral / IPP | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Omepral) |
+| medium ✓ | Ondansetron | Onset | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Onset) |
+| medium ✓ | Pantoprazole | Razon | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Razon) |
+| medium ✓ | Paracetamol | Doliprane | OTC | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Doliprane) |
+| medium ✓ | Polyethylene glycol 3350 (macrogol) | Forlax | PHARMACY | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Forlax) |
+| medium ✓ | Prednisone | Cortancyl | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Cortancyl) |
+| medium ✓ | Pseudoephedrine | Sold generic as "Pseudoéphédrine" | UNCONFIRMED | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=PSEUDOEPHEDR) |
+| medium ✓ | Rosuvastatin | Crestor | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Crestor) |
+| medium ✓ | Salbutamol | Ventoline | PHARMACY | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Ventoline) |
+| medium ✓ | Semaglutide | Ozempic | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Ozempic) |
+| medium ✓ | Sertraline | Zoloft | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Zoloft) |
+| medium ✓ | Simeticone | Sold generic as "Siméticone" | UNCONFIRMED | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=SIMETICONE) |
+| medium ✓ | Simvastatin | Zovas / Simvacol | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Zovas) |
+| medium ✓ | Tamsulosin | Umax / Contiflo | RX | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Umax) |
+| medium ✓ | Tramadol | Tramal | UNCONFIRMED | T1 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Tramal) |
 | medium ✓ | Amphetamine / Dextroamphetamine | Not sold here | CONTROLLED ⚠ | T3 [documents.un.org](https://documents.un.org/doc/undoc/gen/v22/026/80/pdf/v2202680.pdf) |
-| medium ✓ | Apixaban | Eliquis | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Eliquis) |
-| medium ✓ | Atorvastatin | Tahor | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Tahor) |
-| medium ✓ | Atovaquone / Proguanil | Malanil | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Malanil) |
-| medium ✓ | Azithromycin | Zithromax | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Zithromax) |
-| medium ✓ | Bisacodyl | Contalax | PHARMACY | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Contalax) |
-| medium ✓ | Bupropion | Wellbutrin XR | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Wellbutrin%20XR) |
-| medium ✓ | Carvedilol | Dilatrend / Cardinor | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Dilatrend) |
-| medium ✓ | Cetirizine | Zyrtec | PHARMACY | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Zyrtec) |
-| medium ✓ | Ciprofloxacin | Cifloxine | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Cifloxine) |
-| medium ✓ | Clopidogrel | Plavix | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Plavix) |
-| medium ✓ | Clotrimazole | Clomiter / Mycohydralin | PHARMACY | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Clomiter) |
-| medium ✓ | Dextromethorphan | Sold generic as "Dextrométhorphane" | UNCONFIRMED | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=DEXTROMETHOR) |
-| medium ✓ | Diclofenac (topical gel) | Voltarène Emulgel | PHARMACY | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Voltar%C3%A8ne%20Emulgel) |
-| medium ✓ | Diphenhydramine | Sold generic as "Diphénhydramine" | UNCONFIRMED | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=DIPHENHYDRAM) |
-| medium ✓ | Doxycycline | Sold generic | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=DOXYCYCLINE) |
-| medium ✓ | Doxylamine | Cariban | PHARMACY | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Cariban) |
-| medium ✓ | Empagliflozin | Jardiance | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Jardiance) |
-| medium ✓ | Escitalopram | Seroplex | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Seroplex) |
 | medium ✓ | Fluticasone | Flixonase | RX | T3 [medicament.ma](https://medicament.ma/medicament/flixonase-suspension-pour-instillation-nasale-50-mcg/) |
-| medium ✓ | Furosemide | Lasilix | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Lasilix) |
-| medium ✓ | Gabapentin | Neurontin | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Neurontin) |
-| medium ✓ | Guaifenesin | Sold generic as "Guaïfénésine" | UNCONFIRMED | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=GUAIFENESIN) |
-| medium ✓ | Hydrochlorothiazide | Esidrex | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Esidrex) |
 | medium ✓ | Hydrocodone / Paracetamol combination | Not sold here | CONTROLLED ⚠ | T3 [documents.un.org](https://documents.un.org/doc/undoc/gen/v22/026/86/pdf/v2202686.pdf) |
-| medium ✓ | Hydrocortisone (cream) | Sold generic as "Hydrocortisone crème" | UNCONFIRMED | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=HYDROCORTISO) |
-| medium ✓ | Ibuprofen | Brufen / Nurodol | OTC | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Brufen) |
-| medium ✓ | Insulin Aspart | NovoRapid | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=NovoRapid) |
-| medium ✓ | Insulin Degludec | Tresiba | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Tresiba) |
-| medium ✓ | Insulin Detemir | Levemir | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Levemir) |
-| medium ✓ | Insulin Glargine | Lantus | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Lantus) |
-| medium ✓ | Insulin Human (Regular) | Actrapid | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Actrapid) |
-| medium ✓ | Insulin Isophane (NPH) | Insulatard | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Insulatard) |
-| medium ✓ | Insulin Lispro | Humalog | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Humalog) |
-| medium ✓ | Levonorgestrel (emergency contraception) | Aconcept / Levo | PHARMACY | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Aconcept) |
-| medium ✓ | Levothyroxine | Levothyrox | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Levothyrox) |
-| medium ✓ | Lisinopril | Lisor | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Lisor) |
-| medium ✓ | Loperamide | Loperium | OTC | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Loperium) |
-| medium ✓ | Losartan | Tanzaar / Prezar | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Tanzaar) |
-| medium ✓ | Metformin | Glucophage | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Glucophage) |
-| medium ✓ | Montelukast | Singulair | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Singulair) |
-| medium ✓ | Naproxen | Algixene | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Algixene) |
-| medium ✓ | Omeprazole | Omepral / IPP | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Omepral) |
-| medium ✓ | Ondansetron | Onset | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Onset) |
-| medium ✓ | Pantoprazole | Razon | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Razon) |
-| medium ✓ | Paracetamol | Doliprane | OTC | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Doliprane) |
-| medium ✓ | Polyethylene glycol 3350 (macrogol) | Forlax | PHARMACY | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Forlax) |
-| medium ✓ | Prednisone | Cortancyl | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Cortancyl) |
-| medium ✓ | Pseudoephedrine | Sold generic as "Pseudoéphédrine" | UNCONFIRMED | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=PSEUDOEPHEDR) |
-| medium ✓ | Rosuvastatin | Crestor | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Crestor) |
-| medium ✓ | Salbutamol | Ventoline | PHARMACY | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Ventoline) |
-| medium ✓ | Semaglutide | Ozempic | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Ozempic) |
-| medium ✓ | Sertraline | Zoloft | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Zoloft) |
-| medium ✓ | Simeticone | Sold generic as "Siméticone" | UNCONFIRMED | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=SIMETICONE) |
-| medium ✓ | Simvastatin | Zovas / Simvacol | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Zovas) |
-| medium ✓ | Tamsulosin | Umax / Contiflo | RX | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Umax) |
-| medium ✓ | Tramadol | Tramal | UNCONFIRMED | T3 [ammps.gov.ma](https://www.ammps.gov.ma/basesdedonnes/liste_marocaine_des_medicaments?search=Tramal) |
 | medium | Oral rehydration salts | Sold generic as "sels de réhydratation orale" | PHARMACY | — |
 | medium | Oxymetazoline (nasal spray) | Nasivine | UNCONFIRMED | — |
 
-## 15. Türkiye (TR) — score 59
+## 20. Türkiye (TR) — score 59
 
-14 high · 68 medium · 0 low · sources: 0 official, 0 professional, 82 secondary, 0 none · 82 registry-verified
+14 high · 68 medium · 0 low · sources: 74 official, 0 professional, 8 secondary, 0 none · 82 registry-verified
 
 | Confidence | Medicine | Sold as | Status | Source |
 |---|---|---|---|---|
-| high ✓ | Alprazolam | Xanax | CONTROLLED ⚠ | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| high ✓ | Atovaquone / Proguanil | Not sold here | UNAVAILABLE | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| high ✓ | Alprazolam | Xanax | CONTROLLED ⚠ | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| high ✓ | Atovaquone / Proguanil | Not sold here | UNAVAILABLE | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| high ✓ | Methylphenidate | Concerta / Ritalin | CONTROLLED ⚠ | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| high ✓ | Omeprazole | Omeprol / Demeprazol | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| high ✓ | Oxycodone | Oxopane | CONTROLLED ⚠ | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| high ✓ | Scopolamine (motion-sickness patch) | Not sold here | UNAVAILABLE | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| high ✓ | Tramadol | Contramal | CONTROLLED ⚠ | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| high ✓ | Trazodone | Desyrel | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
 | high ✓ | Carvedilol | Dilatrend | RX | T3 [ilacabak.com](https://www.ilacabak.com/dilatrend-12-5-mg-30-tablet-24026) |
 | high ✓ | Duloxetine | Cymbalta | RX | T3 [ilacabak.com](https://www.ilacabak.com/cymbalta-30-mg-28-kapsul-7375) |
 | high ✓ | Escitalopram | Cipralex | RX | T3 [drugs.com](https://www.drugs.com/international/escitalopram.html) |
 | high ✓ | Meloxicam | Melcam / Melox | RX | T3 [antalyaeo.org.tr](https://www.antalyaeo.org.tr/tr/m/turk-eczacilari-birligi/mobic-7-5-mg-tb-mobic-15-mg-tb-ve-mobic-15-mg-supp-isimli-mustahzarlar-hk-.html) |
-| high ✓ | Methylphenidate | Concerta / Ritalin | CONTROLLED ⚠ | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| high ✓ | Omeprazole | Omeprol / Demeprazol | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| high ✓ | Oxycodone | Oxopane | CONTROLLED ⚠ | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
 | high ✓ | Paracetamol | Parol | OTC | T3 [atabay.com](https://www.atabay.com/en/ilac/parol-500-mg-tablet-30-tablet-blister-2-2/) |
-| high ✓ | Scopolamine (motion-sickness patch) | Not sold here | UNAVAILABLE | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
 | high ✓ | Sertraline | Lustral | RX | T3 [medikalakademi.com.tr](https://www.medikalakademi.com.tr/lustral-sertralin-nedir-ne-icin-kullanilir-yan-etkileri-nelerdir/) |
-| high ✓ | Tramadol | Contramal | CONTROLLED ⚠ | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| high ✓ | Trazodone | Desyrel | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Acetazolamide | Diazomid | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Acetylsalicylic acid (Aspirin) | Aspirin / Ecopirin | OTC | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Amlodipine | Norvasc | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Amoxicillin | Sold generic as "Amoksisilin" | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Acetazolamide | Diazomid | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Acetylsalicylic acid (Aspirin) | Aspirin / Ecopirin | OTC | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Amlodipine | Norvasc | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Amoxicillin | Sold generic as "Amoksisilin" | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Apixaban | Eliquis | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Atorvastatin | Lipitor | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Azithromycin | Zitromax / Azitro | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Thiocilline | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Bisacodyl | Bekunis | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Bismuth subsalicylate | Bizmopeptol / Bizmopen | OTC | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Bupropion | Wellbutrin | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Calcium carbonate (antacid) | Rennie | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Cetirizine | Zyrtec | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Ciprofloxacin | Cipro | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Clopidogrel | Plavix | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Clotrimazole | Canesten | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Dextromethorphan | Sold generic as "Dekstrometorfan" | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Diclofenac (topical gel) | Voltaren Emulgel | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Dimenhydrinate | Sold generic as "Dimenhidrinat" | UNCONFIRMED | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Diphenhydramine | Sold generic as "Difenhidramin" | UNCONFIRMED | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Doxycycline | Tetradox / Monodoks | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Doxylamine | Unisom | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Empagliflozin | Jardiance | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Epinephrine (adrenaline auto-injector) | Penepin | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Famotidine | Famodin | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Fexofenadine | Sold generic as "Feksofenadin" | OTC | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Fluoxetine | Prozac | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Fluticasone | Flixonase | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Furosemide | Lasix | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Gabapentin | Neurontin | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Guaifenesin | Sold generic as "Guaifenesin" | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Hydrochlorothiazide | Sold generic as "Hidroklorotiyazid" | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Hydrocortisone (cream) | Sold generic as "Hidrokortizon krem" | OTC | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Ibuprofen | Nurofen / generic ibuprofen | OTC | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Insulin Aspart | NovoRapid | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Insulin Degludec | Tresiba | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Insulin Detemir | Levemir | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Insulin Glargine | Lantus | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Insulin Human (Regular) | Actrapid / Humulin R | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Insulin Isophane (NPH) | Humulin N / Insulatard | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Insulin Lispro | Humalog | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Levonorgestrel (emergency contraception) | Norlevo | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Levothyroxine | Euthyrox | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Lisinopril | Sold generic as "Lisinopril" | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Loperamide | Lopermid | OTC | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Loratadine | Sold generic as "Loratadin" | UNCONFIRMED | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Losartan | Sold generic as "Losartan" | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Meclozine | Prizin / Meklifem (with vitamin B6) | OTC | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Melatonin | Sold generic as "Melatonin" | UNCONFIRMED | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Metformin | Glifor / Matofin | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Metoprolol | Beloc | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Montelukast | Singulair | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Naproxen | Apranax / Naprosyn | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Ondansetron | Zofer | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Oral rehydration salts | Ge-Oral, or generic "oral rehidrasyon tuzu" | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Oxymetazoline (nasal spray) | Iliadin | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Pantoprazole | Sold generic as "Pantoprazol" | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Polyethylene glycol 3350 (macrogol) | Sold generic as "Makrogol" | OTC | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Prednisone | Romezon | UNCONFIRMED | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Pseudoephedrine | Coldaway (with ibuprofen) | MIXED | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Rosuvastatin | Crestor | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Salbutamol | Ventolin | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Semaglutide | Ozempic | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Simeticone | Metsil | PHARMACY | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Simvastatin | Lipvakol / Simta | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
+| medium ✓ | Tamsulosin | Flomax | RX | T1 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
 | medium ✓ | Amphetamine / Dextroamphetamine | Not sold here | CONTROLLED ⚠ | T3 [documents.un.org](https://documents.un.org/doc/undoc/gen/v22/026/80/pdf/v2202680.pdf) |
-| medium ✓ | Apixaban | Eliquis | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Atorvastatin | Lipitor | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Azithromycin | Zitromax / Azitro | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Bacitracin / Neomycin / Polymyxin B (antibiotic ointment) | Thiocilline | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Bisacodyl | Bekunis | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Bismuth subsalicylate | Bizmopeptol / Bizmopen | OTC | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Bupropion | Wellbutrin | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Calcium carbonate (antacid) | Rennie | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Cetirizine | Zyrtec | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Ciprofloxacin | Cipro | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Clopidogrel | Plavix | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Clotrimazole | Canesten | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Dextromethorphan | Sold generic as "Dekstrometorfan" | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Diclofenac (topical gel) | Voltaren Emulgel | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Dimenhydrinate | Sold generic as "Dimenhidrinat" | UNCONFIRMED | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Diphenhydramine | Sold generic as "Difenhidramin" | UNCONFIRMED | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Doxycycline | Tetradox / Monodoks | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Doxylamine | Unisom | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Empagliflozin | Jardiance | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Epinephrine (adrenaline auto-injector) | Penepin | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Famotidine | Famodin | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Fexofenadine | Sold generic as "Feksofenadin" | OTC | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Fluoxetine | Prozac | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Fluticasone | Flixonase | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Furosemide | Lasix | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Gabapentin | Neurontin | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Guaifenesin | Sold generic as "Guaifenesin" | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Hydrochlorothiazide | Sold generic as "Hidroklorotiyazid" | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
 | medium ✓ | Hydrocodone / Paracetamol combination | Not sold here | CONTROLLED ⚠ | T3 [documents.un.org](https://documents.un.org/doc/undoc/gen/v22/026/86/pdf/v2202686.pdf) |
-| medium ✓ | Hydrocortisone (cream) | Sold generic as "Hidrokortizon krem" | OTC | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Ibuprofen | Nurofen / generic ibuprofen | OTC | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Insulin Aspart | NovoRapid | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Insulin Degludec | Tresiba | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Insulin Detemir | Levemir | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Insulin Glargine | Lantus | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Insulin Human (Regular) | Actrapid / Humulin R | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Insulin Isophane (NPH) | Humulin N / Insulatard | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Insulin Lispro | Humalog | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Levonorgestrel (emergency contraception) | Norlevo | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Levothyroxine | Euthyrox | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Lisinopril | Sold generic as "Lisinopril" | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Loperamide | Lopermid | OTC | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Loratadine | Sold generic as "Loratadin" | UNCONFIRMED | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Losartan | Sold generic as "Losartan" | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Meclozine | Prizin / Meklifem (with vitamin B6) | OTC | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Melatonin | Sold generic as "Melatonin" | UNCONFIRMED | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Metformin | Glifor / Matofin | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Metoprolol | Beloc | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Montelukast | Singulair | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Naproxen | Apranax / Naprosyn | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Ondansetron | Zofer | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Oral rehydration salts | Ge-Oral, or generic "oral rehidrasyon tuzu" | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Oxymetazoline (nasal spray) | Iliadin | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Pantoprazole | Sold generic as "Pantoprazol" | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Polyethylene glycol 3350 (macrogol) | Sold generic as "Makrogol" | OTC | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Prednisone | Romezon | UNCONFIRMED | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Pseudoephedrine | Coldaway (with ibuprofen) | MIXED | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Rosuvastatin | Crestor | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Salbutamol | Ventolin | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Semaglutide | Ozempic | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Simeticone | Metsil | PHARMACY | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Simvastatin | Lipvakol / Simta | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
-| medium ✓ | Tamsulosin | Flomax | RX | T3 [titck.gov.tr](https://www.titck.gov.tr/dinamikmodul/85) |
 
-## 16. India (IN) — score 55
+## 21. India (IN) — score 55
 
 18 high · 54 medium · 10 low · sources: 0 official, 1 professional, 14 secondary, 67 none · 0 registry-verified
 

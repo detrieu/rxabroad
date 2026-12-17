@@ -1,5 +1,6 @@
 // Ranks countries from most to least confident and lists every entry per country,
-// strongest evidence first. Writes research/confidence-by-country.md.
+// strongest evidence first. Writes research/confidence-by-country.md, and the worksheet
+// research/proposals/unsourced-high.csv (high-confidence entries with no source).
 //
 // Usage: node scripts/confidence-report.mjs
 //
@@ -12,6 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { parseSheet, toCsv } from './proposals/lib.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DRUGS = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/drugs.json'), 'utf8')).filter((d) => !d.hidden);
@@ -21,12 +23,16 @@ const COUNTRY_NAMES = {
   IT: 'Italy', ES: 'Spain', NL: 'Netherlands', IE: 'Ireland', AU: 'Australia', KR: 'South Korea', AE: 'United Arab Emirates',
 };
 
+export const UNSOURCED_COLUMNS = ['country', 'drug', 'brand', 'status', 'source', 'decision'];
+
 export const TIER_1 = [
   'health-products.canada.ca', 'ndf.gov.sg', 'infarmed.pt', 'base-donnees-publique.medicaments.gouv.fr',
   'ansm.sante.fr', 'has-sante.fr', 'us.emb-japan.go.jp', 'info.pmda.go.jp', 'gob.mx', 'efda.gov.et',
   'ema.europa.eu', 'fda.gov', 'hweclinicalguidance.nhs.uk',
   // registries checked by scripts/verify
   'nlm.nih.gov', 'data.gov.sg', 'mhra.gov.uk', 'isd.digital.nhs.uk', 'mhlw.go.jp', 'bfarm.de', 'cofepris.gob.mx', 'aemps.es', 'aifa.gov.it',
+  'dav.gov.vn', 'ammps.gov.ma', 'titck.gov.tr', 'doh.gov.ae', 'hpra.ie', 'geneesmiddeleninformatiebank.nl', 'mfds.go.kr',
+  'healthterminologies.gov.au', 'legislation.gov.au',
 ];
 export const TIER_2 = [
   'medicines.org.uk', 'gelbe-liste.de', 'vidal.fr', 'mims.com', 'vademecum.es', 'flexikon.doccheck.com',
@@ -130,3 +136,26 @@ for (const [i, c] of countries.entries()) {
 }
 console.log(`\nTiers: ${totals.t1} official, ${totals.t2} professional, ${totals.t3} secondary, ${totals.unsourced} unsourced (of ${totals.n})`);
 console.log(`Wrote ${path.relative(ROOT, out)}`);
+
+// ---- Unsourced sheet: high-confidence entries with no source, for the pharmacist to fill in ----
+const unsourced = rows
+  .filter((r) => r.code in COUNTRY_NAMES && r.confidence === 'high' && r.tier === 0)
+  .map((r) => ({ country: r.code, drug: r.id, brand: r.brand, status: r.status, source: '', decision: '' }))
+  .sort((a, b) => (a.country < b.country ? -1 : a.country > b.country ? 1 : a.drug < b.drug ? -1 : a.drug > b.drug ? 1 : 0));
+const sheetDir = path.join(ROOT, 'research/proposals');
+const sheet = path.join(sheetDir, 'unsourced-high.csv');
+let marked = false;
+if (fs.existsSync(sheet)) {
+  try {
+    marked = parseSheet(fs.readFileSync(sheet, 'utf8'), UNSOURCED_COLUMNS).some((r) => r.source.trim() !== '' || r.decision.trim() !== '');
+  } catch {
+    marked = true; // unreadable: treated as marked
+  }
+}
+if (marked) {
+  console.log("research/proposals/unsourced-high.csv has the pharmacist's marks. Move it first to regenerate it.");
+} else {
+  fs.mkdirSync(sheetDir, { recursive: true });
+  fs.writeFileSync(sheet, toCsv(unsourced, UNSOURCED_COLUMNS));
+  console.log(`Wrote ${path.relative(ROOT, sheet)} (${unsourced.length} rows)`);
+}
