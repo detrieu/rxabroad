@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { GUIDES, guideFor, reviewNote } from './index';
 import type { CountryCode } from '../types';
@@ -35,13 +36,37 @@ describe('reviewNote', () => {
 });
 
 describe('bringing-in guides', () => {
-  it('covers exactly the five countries with a guide', () => {
-    expect(Object.keys(GUIDES).sort()).toEqual(['DE', 'ES', 'FR', 'IT', 'JP']);
+  it('covers exactly the nine countries with a guide', () => {
+    expect(Object.keys(GUIDES).sort()).toEqual(['AE', 'DE', 'ES', 'FR', 'GB', 'IT', 'JP', 'MX', 'SG']);
   });
 
   it('returns nothing for a country without a guide', () => {
     expect(guideFor('US' as CountryCode)).toBeUndefined();
-    expect(guideFor('AE' as CountryCode)).toBeUndefined();
+    expect(guideFor('VN' as CountryCode)).toBeUndefined();
+  });
+
+  it('says nothing about OTC medicines in the AE and SG guides', () => {
+    for (const code of ['AE', 'SG'] as CountryCode[]) {
+      const g = guideFor(code)!;
+      const texts = [g.intro, ...g.sections.flatMap((s) => [s.title, s.body, ...(s.steps ?? [])])];
+      for (const t of texts) expect(t).not.toMatch(/non-prescription|without a prescription|over the counter|\bOTC\b/i);
+    }
+  });
+
+  it('links every guide to a URL already cited in our sources', () => {
+    const sources = [
+      'src/data/carry-rules.ts',
+      'src/data/carry-defaults.json',
+      'research/country-brief-MX-GB-IE-PT-NL-AU-KR.md',
+      'research/country-allowances-SG-VN-AE.md',
+      ...['de', 'fr', 'es', 'it', 'jp'].map((c) => `src/data/guides/${c}.ts`),
+    ]
+      .map((f) => readFileSync(f, 'utf8'))
+      .join('\n');
+    for (const code of ['MX', 'GB', 'AE', 'SG'] as CountryCode[]) {
+      const g = guideFor(code)!;
+      for (const url of [g.source, ...g.sections.map((s) => s.link.href)]) expect(sources).toContain(url);
+    }
   });
 
   for (const [code, guide] of Object.entries(GUIDES)) {
