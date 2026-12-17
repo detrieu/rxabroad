@@ -56,8 +56,8 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | Bring no more than 90 days' supply, with your prescription. The Ethiopian Food and Drug Authority (EFDA) may ask for a request with a copy of your passport. | document | 90 |  | false | https://www.efda.gov.et/wp-content/uploads/2025/09/Guideline-For-Medicine-and-Medicine-Raw-Material-Port-Clearance-version-001-2025.pdf | 2026-12-16 |
+| OTC default | Bring no more than 90 days' supply. | limit | 90 |  | false | https://www.efda.gov.et/wp-content/uploads/2025/09/Guideline-For-Medicine-and-Medicine-Raw-Material-Port-Clearance-version-001-2025.pdf | 2026-12-16 |
 
 ## Japan (JP)
 
@@ -93,8 +93,8 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
-| OTC default |  |  |  |  |  |  |  |
+| Rx default | No permit is needed for medicines for your own use. Show customs a prescription or medical certificate. | document |  |  | false | https://www.douane.gov.ma/dms/loadDocument?documentId=87245 | 2026-12-16 |
+| OTC default | No permit is needed for medicines for your own use. Show customs a prescription or medical certificate. | document |  |  | false | https://www.douane.gov.ma/dms/loadDocument?documentId=87245 | 2026-12-16 |
 
 ## Portugal (PT)
 
@@ -164,7 +164,7 @@ For DE, FR, ES and IT the verdict follows the official rule, and the usual pract
 
 | Rule | text | verdict | maxDays | applyDaysBefore | coversUnregistered | source | checkedAt |
 |---|---|---|---|---|---|---|---|
-| Rx default |  |  |  |  |  |  |  |
+| Rx default | Bring no more than you need for your stay, up to 3 months, with your prescription. Dubai Customs also asks for the prescription to be stamped by the UAE embassy in your country. | limit | 90 |  | false | https://mohap.gov.ae/documents/20117/1212145/moh_guidelines_2012_for_carrying_of_personal_medicines_with_travelers_in_to_the_united_arab_emirates-842.pdf/0840b897-bbb6-c717-1b6e-c35ccf892790 | 2026-12-16 |
 | OTC default |  |  |  |  |  |  |  |
 | Controlled | Controlled here. Bring no more than you need for your stay, up to three months. Carry your prescription and a medical report. You can also apply ahead for a free permit from the Emirates Drug Establishment (EDE), which takes about one working day. |  |  |  |  | https://www.ede.gov.ae/en/w/issue-of-permit-to-import-medicines-for-personal-use |  |
 | Controlled: pseudoephedrine | Controlled here. Bring no more than you need for your stay, up to three months. Carry your prescription and a medical report. You can also apply ahead for a free permit from the Emirates Drug Establishment (EDE), which takes about one working day. |  |  |  |  | https://www.ede.gov.ae/en/w/issue-of-permit-to-import-medicines-for-personal-use |  |
