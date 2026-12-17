@@ -6,6 +6,10 @@ import { ES_GUIDE } from './es';
 import { FR_GUIDE } from './fr';
 import { IT_GUIDE } from './it';
 import { JP_GUIDE } from './jp';
+import { MX_GUIDE } from './mx';
+import { GB_GUIDE } from './gb';
+import { AE_GUIDE } from './ae';
+import { SG_GUIDE } from './sg';
 
 export type { CountryGuide, GuideLink, GuideSection } from './types';
 
@@ -15,6 +19,10 @@ export const GUIDES: Partial<Record<CountryCode, CountryGuide>> = {
   ES: ES_GUIDE,
   IT: IT_GUIDE,
   JP: JP_GUIDE,
+  MX: MX_GUIDE,
+  GB: GB_GUIDE,
+  AE: AE_GUIDE,
+  SG: SG_GUIDE,
 };
 
 export const guideFor = (code: CountryCode): CountryGuide | undefined => GUIDES[code];
