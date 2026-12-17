@@ -45,6 +45,6 @@ export function daysLabel(days: number): string {
 
 /** The day limit, followed by the trip length when the trip is over it. */
 export function dayLimitText(maxDays: number, tripDays: number | null): string {
-  const limit = `Allowed up to ${daysLabel(maxDays)}.`;
+  const limit = `Limit: ${daysLabel(maxDays)}.`;
   return tripDays !== null && overMaxDays(tripDays, maxDays) ? `${limit} Your trip is ${daysLabel(tripDays)}.` : limit;
 }

@@ -56,7 +56,7 @@ describe('carryLead', () => {
     expect(entry.status).toBe('RX');
     const lead = carryLead(carryRuleFor(drug, 'FR', entry));
     expect(lead.verdict).toMatchObject({ verdict: 'limit', tone: 'DEFAULT' });
-    expect(lead.dayLimit).toBe('Allowed up to 90 days.');
+    expect(lead.dayLimit).toBe('Limit: 90 days.');
   });
   it('is empty where there is no carry answer', () => {
     expect(carryLead({ kind: 'none' })).toEqual({ verdict: null, dayLimit: null });

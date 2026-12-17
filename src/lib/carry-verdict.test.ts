@@ -53,10 +53,10 @@ describe('verdict and day limit on real data', () => {
   };
   const rows = [
     ['amoxicillin', 'NL', 'allowed', 'DEFAULT', null],
-    ['amoxicillin', 'IT', 'limit', 'DEFAULT', 'Allowed up to 30 days.'],
+    ['amoxicillin', 'IT', 'limit', 'DEFAULT', 'Limit: 30 days.'],
     ['amoxicillin', 'GB', 'limit', 'DEFAULT', null],
     ['methylphenidate', 'MX', 'document', 'CONTROLLED', null],
-    ['methylphenidate', 'GB', 'limit', 'CONTROLLED', 'Allowed up to 90 days.'],
+    ['methylphenidate', 'GB', 'limit', 'CONTROLLED', 'Limit: 90 days.'],
   ] as const;
   it.each(rows)('%s in %s', (id, code, verdict, tone, dayLimit) => {
     expect(lead(id, code)).toMatchObject({ verdict: { verdict, tone }, dayLimit });

@@ -52,9 +52,9 @@ describe('carryRowLines', () => {
   });
   it('adds the day-limit line, with the trip length only above the limit', () => {
     const over = carryRowLines({ rule: RULE, kind: 'default' }, trip(null, 31));
-    expect(over).toContainEqual({ kind: 'dayLimit', text: 'Allowed up to 30 days. Your trip is 31 days.' });
+    expect(over).toContainEqual({ kind: 'dayLimit', text: 'Limit: 30 days. Your trip is 31 days.' });
     const at = carryRowLines({ rule: RULE, kind: 'default' }, trip(null, 30));
-    expect(at).toContainEqual({ kind: 'dayLimit', text: 'Allowed up to 30 days.' });
+    expect(at).toContainEqual({ kind: 'dayLimit', text: 'Limit: 30 days.' });
   });
   it('adds no day-limit line without maxDays or for kind none', () => {
     expect(carryRowLines({ rule: { text: 'x' }, kind: 'default' }, trip(null, 31))).toEqual([]);
@@ -67,13 +67,13 @@ describe('carryRowLines', () => {
 
 describe('dayLimitText', () => {
   it('gives the limit alone at or below it, or with no trip length', () => {
-    expect(dayLimitText(30, 20)).toBe('Allowed up to 30 days.');
-    expect(dayLimitText(30, 30)).toBe('Allowed up to 30 days.');
-    expect(dayLimitText(30, null)).toBe('Allowed up to 30 days.');
-    expect(dayLimitText(1, null)).toBe('Allowed up to 1 day.');
+    expect(dayLimitText(30, 20)).toBe('Limit: 30 days.');
+    expect(dayLimitText(30, 30)).toBe('Limit: 30 days.');
+    expect(dayLimitText(30, null)).toBe('Limit: 30 days.');
+    expect(dayLimitText(1, null)).toBe('Limit: 1 day.');
   });
   it('adds the trip length above the limit', () => {
-    expect(dayLimitText(30, 45)).toBe('Allowed up to 30 days. Your trip is 45 days.');
+    expect(dayLimitText(30, 45)).toBe('Limit: 30 days. Your trip is 45 days.');
   });
 });
 
