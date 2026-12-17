@@ -1,4 +1,15 @@
 {
+  "AE": {
+    "rx": {
+      "text": "Bring no more than you need for your stay, up to 3 months, with your prescription. Dubai Customs also asks for the prescription to be stamped by the UAE embassy in your country.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://mohap.gov.ae/documents/20117/1212145/moh_guidelines_2012_for_carrying_of_personal_medicines_with_travelers_in_to_the_united_arab_emirates-842.pdf/0840b897-bbb6-c717-1b6e-c35ccf892790",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    }
+  },
   "AU": {
     "rx": {
       "text": "You may bring up to a 3-month supply, at the maximum dose the manufacturer recommends. Carry the prescription or a letter from your doctor.",
@@ -76,6 +87,26 @@
       "coversUnregistered": false,
       "source": "https://www.aemps.gob.es/industria-farmaceutica/comercio-exterior/medicamentos-destinados-al-tratamiento-de-los-viajeros/",
       "checkedAt": "2026-12-15",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "ET": {
+    "rx": {
+      "text": "Bring no more than 90 days' supply, with your prescription. The Ethiopian Food and Drug Authority (EFDA) may ask for a request with a copy of your passport.",
+      "verdict": "document",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://www.efda.gov.et/wp-content/uploads/2025/09/Guideline-For-Medicine-and-Medicine-Raw-Material-Port-Clearance-version-001-2025.pdf",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "Bring no more than 90 days' supply.",
+      "verdict": "limit",
+      "maxDays": 90,
+      "coversUnregistered": false,
+      "source": "https://www.efda.gov.et/wp-content/uploads/2025/09/Guideline-For-Medicine-and-Medicine-Raw-Material-Port-Clearance-version-001-2025.pdf",
+      "checkedAt": "2026-12-16",
       "reviewed": "2026-12-16"
     }
   },
@@ -190,6 +221,24 @@
       "verdict": "limit",
       "coversUnregistered": true,
       "source": "https://www.e-health.go.kr/gh/heNws/selectBbsDtlViewInfo.do?menuId=200048&bbsId=U00186&bbsNo=422281",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    }
+  },
+  "MA": {
+    "rx": {
+      "text": "No permit is needed for medicines for your own use. Show customs a prescription or medical certificate.",
+      "verdict": "document",
+      "coversUnregistered": false,
+      "source": "https://www.douane.gov.ma/dms/loadDocument?documentId=87245",
+      "checkedAt": "2026-12-16",
+      "reviewed": "2026-12-16"
+    },
+    "otc": {
+      "text": "No permit is needed for medicines for your own use. Show customs a prescription or medical certificate.",
+      "verdict": "document",
+      "coversUnregistered": false,
+      "source": "https://www.douane.gov.ma/dms/loadDocument?documentId=87245",
       "checkedAt": "2026-12-16",
       "reviewed": "2026-12-16"
     }
