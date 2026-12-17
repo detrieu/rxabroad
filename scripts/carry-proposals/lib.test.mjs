@@ -248,9 +248,9 @@ describe('the committed sheet', () => {
     expect(it.maxDays).toBe('30');
   });
 
-  it('leaves the conflicting UAE rule for the pharmacist', () => {
+  it('uses the pharmacist\'s 3 months for the UAE and keeps the conflict noted', () => {
     const ae = rows.find((r) => r.country === 'AE' && r.rule === 'rx');
-    expect(ae.text).toBe('');
+    expect(ae.maxDays).toBe('90');
     expect(ae.openPoints).toMatch(/6 months/);
     expect(ae.openPoints).toMatch(/3 months/);
   });
