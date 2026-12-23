@@ -12,6 +12,7 @@ import {
   RULE_ALERT_MAX_SENDS,
   selectRuleAlerts, type StoredRow,
 } from '@/lib/rule-alerts';
+import { reportJobFailure, withJobAlert } from '@/lib/job-alert';
 import { hasTripEmailsConsent } from '@/lib/trip-emails';
 import { sentKey, type ReminderTrip } from '@/lib/trip-reminders';
 
@@ -26,7 +27,7 @@ const CLERK_BATCH = 100;
 
 const message = (err: unknown) => (err instanceof Error ? err.message : String(err));
 
-export async function GET(req: Request) {
+async function run(req: Request): Promise<Response> {
   if (!isCronAuthorized(req)) return new Response(null, { status: 401 });
 
   const today = new Date().toISOString().slice(0, 10);
@@ -92,6 +93,7 @@ export async function GET(req: Request) {
     }
   } catch (err) {
     console.error('rule alerts failed to load:', message(err));
+    await reportJobFailure('rule-alerts', err);
     return new Response(null, { status: 503 });
   }
 
@@ -142,3 +144,5 @@ export async function GET(req: Request) {
 
   return Response.json({ pairs: current.length, changed: diff.changed.length, trips: alerts.length, sent: sentCount, skipped });
 }
+
+export const GET = withJobAlert('rule-alerts', run);
