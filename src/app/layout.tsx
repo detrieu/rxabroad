@@ -8,7 +8,6 @@ import { SiteAnalytics } from '@/components/SiteAnalytics';
 import { Toaster } from 'sonner';
 import { headInitScript } from '@/lib/theme';
 import { SITE_NAME, SITE_TAGLINE, SITE_URL } from '@/lib/site';
-import { COUNTRIES } from '@/data';
 import { cn } from '@/lib/utils';
 import './globals.css';
 
