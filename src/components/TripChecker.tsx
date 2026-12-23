@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { SearchIcon, XIcon } from 'lucide-react';
 import { COUNTRIES, DRUGS, getCountry, getDrug, isCountryCode, type Country, type Drug } from '@/data';
 import { useLayovers, useMyDestinations, useMyMeds } from '@/lib/my-meds';
+import { CHECKED_HREF } from '@/lib/analytics';
 import { drugMatches } from '@/lib/search';
 import { Button } from '@/components/ui/button';
 import { Checkbox } from '@/components/ui/checkbox';
@@ -157,7 +158,7 @@ export function TripChecker({ className }: { className?: string }) {
         type="button"
         className="mt-4 w-full sm:w-auto"
         disabled={addedDrugs.length === 0 || dests.length === 0}
-        onClick={() => router.push('/my-meds')}
+        onClick={() => router.push(CHECKED_HREF)}
       >
         Check my trip
       </Button>

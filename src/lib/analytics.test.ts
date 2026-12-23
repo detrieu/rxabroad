@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { isOptedOut, stripQueryAndHash } from './analytics';
+import { CHECKED_HREF, isOptedOut, measuredUrl, stripQueryAndHash } from './analytics';
 
 describe('stripQueryAndHash', () => {
   it.each([
@@ -12,6 +12,22 @@ describe('stripQueryAndHash', () => {
     ['', ''],
   ])('%s -> %s', (input, expected) => {
     expect(stripQueryAndHash(input)).toBe(expected);
+  });
+});
+
+describe('measuredUrl', () => {
+  it.each([
+    [CHECKED_HREF, '/my-meds/checked'],
+    ['https://rxabroad.com/my-meds?check=1', 'https://rxabroad.com/my-meds/checked'],
+    ['/my-meds?check=1#trip=oxycodone', '/my-meds/checked'],
+    ['/my-meds', '/my-meds'],
+    ['/my-meds?check=2', '/my-meds'],
+    ['/my-meds#?check=1', '/my-meds'],
+    ['/?q=zoloft&check=1', '/'],
+    ['/drug/sertraline/japan?check=1', '/drug/sertraline/japan'],
+    ['', ''],
+  ])('%s -> %s', (input, expected) => {
+    expect(measuredUrl(input)).toBe(expected);
   });
 });
 

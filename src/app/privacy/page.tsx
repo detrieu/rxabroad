@@ -74,7 +74,7 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong>Page views.</strong> Counts of which pages are visited, in aggregate, with no cookies, IP address or
-            search terms. Visitors are told apart only by a code that resets every day. Used to see which pages help travelers and to improve the site. Page views aren&apos;t
+            search terms. Using Check my trip counts as a page view too, without your medicines or countries. Visitors are told apart only by a code that resets every day. Used to see which pages help travelers and to improve the site. Page views aren&apos;t
             counted when your browser sends Do Not Track or Global Privacy Control. Basis: our legitimate interest in
             improving the site (art. 6(1)(f)).
           </li>
