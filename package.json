@@ -11,6 +11,7 @@
     "verify": "node scripts/verify/all.mjs",
     "verify:write": "node scripts/verify/all.mjs --write",
     "db:migrate": "node --env-file=.env.local scripts/migrate.mjs",
+    "db:status": "node --env-file=.env.local scripts/migrate-status.mjs",
     "db:backup": "node --env-file=.env.local scripts/backup.mjs",
     "db:restore": "node --env-file=.env.local scripts/restore.mjs",
     "feedback": "node --env-file=.env.local scripts/feedback.mjs"

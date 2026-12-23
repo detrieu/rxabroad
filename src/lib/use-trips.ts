@@ -34,6 +34,10 @@ export function useTrips(
   const trips = userId && loaded?.userId === userId ? loaded.trips : null;
   const consented = !!userId && loaded?.userId === userId && loaded.consented;
   const tripEmails = !!userId && loaded?.userId === userId && loaded.tripEmails;
+  // A failed load is not an empty list: say so, so nobody thinks their trips are gone.
+  const [failedFor, setFailedFor] = useState<string | null>(null);
+  const [attempt, setAttempt] = useState(0);
+  const loadFailed = !!userId && failedFor === userId;
   const [tripEmailsPending, setTripEmailsPending] = useState(false);
   const [agree, setAgree] = useState(false);
   const setTrips = useCallback(
@@ -60,12 +64,17 @@ export function useTrips(
         // Forget an "open" trip that isn't this user's (e.g. after switching accounts or deleting elsewhere).
         if (activeId && !list.some((t) => t.id === activeId)) setActiveId(null);
       })
-      .catch(() => !cancelled && setLoaded({ userId, trips: [], consented: false, tripEmails: false }));
+      .catch(() => !cancelled && setFailedFor(userId));
     return () => {
       cancelled = true;
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- reload only when the user changes
-  }, [userId]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- reload only when the user changes or retries
+  }, [userId, attempt]);
+
+  function retry() {
+    setFailedFor(null);
+    setAttempt((n) => n + 1);
+  }
 
   // Autosave the open trip when the card or its name differs from what's saved (debounced).
   const trimmedName = name.trim() || active?.name || '';
@@ -170,7 +179,7 @@ export function useTrips(
   }
 
   return {
-    isPending, userId, trips, consented, agree, setAgree, active, activeId, name, setName, saveState,
+    isPending, userId, trips, loadFailed, retry, consented, agree, setAgree, active, activeId, name, setName, saveState,
     open, startNew, saveAsNew, remove, withdraw, tripEmails, tripEmailsPending, setTripEmails,
   };
 }
