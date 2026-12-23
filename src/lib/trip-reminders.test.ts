@@ -25,9 +25,33 @@ describe('selectReminders', () => {
     expect(select('2027-02-09')[0].countries).toEqual([{ code: 'JP', applyBy: '2027-02-23', kind: 'apply-14:JP:2027-02-23' }]);
   });
 
-  it('is not due 29 or 15 days before', () => {
-    expect(select('2027-01-25')).toEqual([]);
-    expect(select('2027-02-08')).toEqual([]);
+  it('is not due before the first mark or after the deadline', () => {
+    expect(select('2027-01-14')).toEqual([]); // 40 days before
+    expect(select('2027-01-23')).toEqual([]); // 31 days before
+    expect(select('2027-02-24')).toEqual([]); // the day after
+  });
+
+  it('sends a trip saved late one reminder, for the nearest mark', () => {
+    expect(select('2027-02-03')[0].countries.map((c) => c.kind)).toEqual(['apply-30:JP:2027-02-23']); // 20 days before
+    expect(select('2027-02-18')[0].countries.map((c) => c.kind)).toEqual(['apply-14:JP:2027-02-23']); // 5 days before
+    expect(select('2027-02-23')[0].countries.map((c) => c.kind)).toEqual(['apply-14:JP:2027-02-23']); // the last day
+  });
+
+  it('catches up the day after a missed run', () => {
+    expect(select('2027-01-25')[0].countries.map((c) => c.kind)).toEqual(['apply-30:JP:2027-02-23']);
+  });
+
+  it('sends each mark once over the whole countdown', () => {
+    const sent = new Set<string>();
+    const kinds: string[] = [];
+    for (let day = 0; day < 60; day++) {
+      const today = new Date(Date.UTC(2027, 0, 1 + day)).toISOString().slice(0, 10);
+      for (const c of select(today, { sent })[0]?.countries ?? []) {
+        kinds.push(c.kind);
+        sent.add(sentKey('t1', c.kind));
+      }
+    }
+    expect(kinds).toEqual(['apply-30:JP:2027-02-23', 'apply-14:JP:2027-02-23']);
   });
 
   it('skips a reminder already sent', () => {
