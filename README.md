@@ -205,8 +205,8 @@ research. To check that the import still matches the prototype, run
 
 ## Disclaimer
 
-This is seed data for a prototype, compiled from general pharmacology knowledge. It is not a live
-regulatory feed. Brand names, availability, and prescription status change, and they vary by region and
+Entries are checked against official medicines registries where one can be read, and ruled on by a pharmacist. This is
+not a live regulatory feed. Brand names, availability, and prescription status change, and they vary by region and
 even by pharmacy. Confirm with a local pharmacist or physician before relying on this while traveling.
 
 This product uses publicly available data from the U.S. National Library of Medicine (NLM), National
