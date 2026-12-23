@@ -22,7 +22,7 @@ interface TripsPanelProps {
 /** Saved trips for signed-in travelers; the open trip autosaves as the card changes (see useTrips). */
 export function TripsPanel({ meds, dests, setMeds, setDests }: TripsPanelProps) {
   const {
-    isPending, userId, trips, consented, agree, setAgree, active, activeId, name, setName, saveState,
+    isPending, userId, trips, loadFailed, retry, consented, agree, setAgree, active, activeId, name, setName, saveState,
     open, startNew, saveAsNew, remove, withdraw, tripEmails, tripEmailsPending, setTripEmails,
   } = useTrips(meds, dests, setMeds, setDests);
 
@@ -46,6 +46,17 @@ export function TripsPanel({ meds, dests, setMeds, setDests }: TripsPanelProps) 
         <SignInButton mode="redirect" forceRedirectUrl="/my-meds">
           <Button className="mt-3 w-full"><LogInIcon /> Sign in to save trips</Button>
         </SignInButton>
+      </section>
+    );
+  }
+
+  // No save form here: without the list, it isn't known whether the traveler agreed to saving medicines.
+  if (loadFailed) {
+    return (
+      <section className="no-print bg-card rounded-2xl border p-5 shadow-sm">
+        {heading}
+        <p role="alert" className="mt-1.5 text-sm">We couldn’t load your trips. Try again.</p>
+        <Button variant="outline" className="mt-3 w-full" onClick={retry}>Try again</Button>
       </section>
     );
   }
