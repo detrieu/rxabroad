@@ -42,7 +42,7 @@ describe('Indonesia and Greece stay hidden', () => {
     expect(indexableDrugCountryPaths(DRUGS, COUNTRIES).some((p) => SLUGS.some((s) => p.endsWith(`/${s}`)))).toBe(false);
     const urls = sitemap().map((e) => e.url);
     expect(urls.some((u) => SLUGS.some((s) => u.includes(s)))).toBe(false);
-    expect(urls).toHaveLength(7 + DRUGS.length + COUNTRIES.length + indexableDrugCountryPaths(DRUGS, COUNTRIES).length + SYMPTOMS.length);
+    expect(urls).toHaveLength(8 + DRUGS.length + COUNTRIES.length + indexableDrugCountryPaths(DRUGS, COUNTRIES).length + SYMPTOMS.length);
   });
   it('are not in the static params, so their pages 404', () => {
     const country = countryStaticParams();
