@@ -16,7 +16,7 @@ import { cn } from '@/lib/utils';
 import { AddMedButton } from '@/components/AddMedButton';
 import { BRINGING_ANCHOR, hasBringingGuide } from '@/components/BringingGuide';
 import { CautionBox } from '@/components/CautionBox';
-import { EntryBadges } from '@/components/ConfBadge';
+import { EntryBadges } from '@/components/EntryBadges';
 import { LocalName, SourceLink } from '@/components/DrugEntry';
 import { Flag } from '@/components/Flag';
 import { JsonLd } from '@/components/JsonLd';

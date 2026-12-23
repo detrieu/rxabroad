@@ -9,7 +9,7 @@ import { Flag } from './Flag';
 import { Highlight } from './Highlight';
 import { LazyDetails } from './LazyDetails';
 import { inkClass, StatusPill } from './StatusPill';
-import { EntryBadges } from './ConfBadge';
+import { EntryBadges } from './EntryBadges';
 import { AddMedButton } from './AddMedButton';
 import { PharmacistNote } from './PharmacistNote';
 import { ReportProblem } from './ReportProblem';

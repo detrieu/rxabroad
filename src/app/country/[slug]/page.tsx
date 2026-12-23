@@ -5,7 +5,7 @@ import { SearchIcon } from 'lucide-react';
 import { DRUGS, bannerNote, entryFor, hasName, getCountryBySlug, isEntryRules, isInProgress, type CountryCode, type Status } from '@/data';
 import { Button } from '@/components/ui/button';
 import { StatusPill } from '@/components/StatusPill';
-import { EntryBadges } from '@/components/ConfBadge';
+import { EntryBadges } from '@/components/EntryBadges';
 import { PharmacistNote } from '@/components/PharmacistNote';
 import { LocalName, SourceLink } from '@/components/DrugEntry';
 import { InProgressBanner } from '@/components/InProgressBanner';
