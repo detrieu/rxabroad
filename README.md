@@ -23,6 +23,11 @@ Morocco, Portugal, Türkiye, Italy, Spain, Netherlands, Ireland, Australia, Sout
   for search engines. There is also a sitemap.
 - **My meds travel card** (`/my-meds`). Pick your medicines and a destination to get a printable one-page
   card with the local name to ask for and any cautions. Your list is saved only in your browser.
+- **Can you bring it?** Add your medicines and every stop, layovers included, to see each country's rule: allowed, a limit,
+  documents, a permit or banned, each with its official source and the date it was checked.
+- **Saved trips and trip emails.** With an account, trips are saved with their dates. Travelers who agree get permit-deadline
+  reminders and an email when a rule on their trip changes.
+- **Bringing-in guides** for Germany, France, Spain, Italy, Japan, Mexico, the UK, the UAE and Singapore.
 - **Confidence markers and sources.** † means general knowledge that isn't registry-checked, and ? means
   unconfirmed. A check mark means the entry was confirmed against that country's official medicines
   registry. Use "Show sources" to see the citation links.
@@ -42,7 +47,8 @@ npm run lint
 Built with Next.js 16 (App Router), React 19, Tailwind CSS v4 and [shadcn/ui](https://ui.shadcn.com)
 (Radix base, Nova preset). The "passport" theme lives in `src/app/globals.css`: color tokens for light
 (passport paper) and dark (night flight), rubber-stamp status styles, and print rules. Add more shadcn
-components with `npx shadcn@latest add <name>`. There's no backend.
+components with `npx shadcn@latest add <name>`. Pages are prerendered; accounts,
+saved trips and emails use Clerk, Neon and Resend.
 
 ### Accounts and saved trips (Clerk + Neon)
 
@@ -159,7 +165,8 @@ local match. The route is excluded from the Clerk matcher in `src/proxy.ts`, so 
 
 | Path | What |
 | --- | --- |
-| `src/data/drugs.json` | The formulary: 82 drugs × 16 countries (India's entries are kept but hidden from the site: `hidden` in `src/data/countries.ts`). A drug's optional `kit` field puts it in a travel-essentials group (`src/data/kit.ts`); drugs without one are listed under "Other". Its optional `symptoms` list says what it is sold for (`src/data/symptoms.ts`). **Edit this to change the data.** |
+| `src/data/drugs.json` | The formulary: 82 medicines × 20 shown countries, plus 12 medicines marked `hidden` until they are ruled. India, Indonesia and Greece are hidden too (`hidden` in `src/data/countries.ts`). A drug's optional `kit` field puts it in a travel-essentials group (`src/data/kit.ts`); drugs without one are listed under "Other". Its optional `symptoms` list says what it is sold for (`src/data/symptoms.ts`). **Edit this to change the data.** |
+| `src/data/carry-rules.ts`, `carry-defaults.json`, `guides/` | Rules for bringing medicines in: controlled medicines, each country's general allowance, and the guides. The pharmacist rules on all of them |
 | `src/data/countries.ts`, `status.ts`, `types.ts` | Countries (with URL slugs), status labels, types |
 | `src/lib/search.ts` | Search matching and country narrowing |
 | `src/components/` | App components (`ui/` holds the shadcn components) |
