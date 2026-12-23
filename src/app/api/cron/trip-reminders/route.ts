@@ -5,6 +5,7 @@ import { reserveEmailSlot } from '@/lib/email/cap';
 import { tripEmailLinks, unsubscribeHeaders } from '@/lib/email/links';
 import { sendEmail } from '@/lib/email/send';
 import { tripReminderEmail } from '@/lib/email/templates';
+import { reportJobFailure, withJobAlert } from '@/lib/job-alert';
 import { hasTripEmailsConsent } from '@/lib/trip-emails';
 import { selectReminders, sentKey, type ReminderTrip } from '@/lib/trip-reminders';
 
@@ -19,7 +20,7 @@ const CLERK_BATCH = 100;
 
 const message = (err: unknown) => (err instanceof Error ? err.message : String(err));
 
-export async function GET(req: Request) {
+async function run(req: Request): Promise<Response> {
   if (!isCronAuthorized(req)) return new Response(null, { status: 401 });
 
   const today = new Date().toISOString().slice(0, 10);
@@ -48,6 +49,7 @@ export async function GET(req: Request) {
     }
   } catch (err) {
     console.error('trip reminders failed to load:', message(err));
+    await reportJobFailure('trip-reminders', err);
     return new Response(null, { status: 503 });
   }
 
@@ -92,3 +94,5 @@ export async function GET(req: Request) {
 
   return Response.json({ trips: rows.length, due: due.length, sent: sentCount, skipped });
 }
+
+export const GET = withJobAlert('trip-reminders', run);
