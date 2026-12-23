@@ -29,7 +29,7 @@ export function tripCheck(rule: Rule | undefined, kind: CarryKind, trip: Trip): 
 
 export type CarryRowLine = { kind: 'applyBy' | 'dayLimit'; text: string };
 
-/** Extra lines under a card row. A row with no carry rule gets none, until the country allowances are ruled. */
+/** Extra lines under a card row. A row with no carry rule gets none; the card says there is no rule instead (noRuleText). */
 export function carryRowLines(result: CarryRuleResult, trip: Trip): CarryRowLine[] {
   const check = tripCheck(result.rule, result.kind, trip);
   const lines: CarryRowLine[] = [];

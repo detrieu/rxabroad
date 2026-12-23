@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { entryFor, entryForCountry, getCountryBySlug, getDrug, statusMeta, type Country, type Drug } from '@/data';
+import { COUNTRIES, DRUGS, entryFor, entryForCountry, getCountryBySlug, getDrug, statusMeta, type Country, type Drug } from '@/data';
 import { carryRuleFor } from '@/data/carry-rules';
-import { askName, carryDescription, carryLead, drugInCountryMeta, firstSentence, ruleCheckedLine, truncateAtWord } from './carry-page';
+import { askName, carryDescription, carryLead, drugInCountryMeta, firstSentence, NO_RULE_TEXT, noRuleText, ruleCheckedLine, truncateAtWord } from './carry-page';
 import { formatDate } from './dates';
 
 describe('firstSentence', () => {
@@ -60,6 +60,26 @@ describe('carryLead', () => {
   });
   it('is empty where there is no carry answer', () => {
     expect(carryLead({ kind: 'none' })).toEqual({ verdict: null, dayLimit: null });
+  });
+});
+
+describe('noRuleText', () => {
+  it('speaks up only where there is no carry answer', () => {
+    expect(noRuleText({ kind: 'none' })).toBe(NO_RULE_TEXT);
+    expect(noRuleText({ kind: 'controlled', caution: 'CONTROLLED' })).toBeNull();
+    expect(noRuleText({ kind: 'controlled', caution: 'BANNED' })).toBeNull();
+  });
+  it('leaves no shown medicine and country without an answer or the line', () => {
+    let lines = 0;
+    for (const drug of DRUGS) {
+      for (const c of COUNTRIES) {
+        const carry = carryRuleFor(drug, c.code, entryFor(drug, c.code));
+        const answered = carry.rule !== undefined || carry.caution !== undefined;
+        expect(noRuleText(carry) === null).toBe(answered);
+        if (!answered) lines++;
+      }
+    }
+    expect(lines).toBeGreaterThan(0);
   });
 });
 

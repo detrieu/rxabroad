@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ChevronDownIcon } from 'lucide-react';
 import { entryFor, hasName, isSafeSource, statusMeta, type Country, type CountryCode, type CountryEntry, type Drug } from '@/data';
 import { carryRuleFor } from '@/data/carry-rules';
-import { carryLead } from '@/lib/carry-page';
+import { carryLead, noRuleText } from '@/lib/carry-page';
 import { hasThreshold } from '@/lib/threshold';
 import { cn } from '@/lib/utils';
 import { Flag } from './Flag';
@@ -153,6 +153,7 @@ function CountryRow({
   const carry = showCarry ? carryRuleFor(drug, country.code, entry) : null;
   const rule = carry?.rule;
   const lead = carry && carryLead(carry);
+  const noRule = carry && noRuleText(carry);
   return (
     <div
       role="row"
@@ -186,6 +187,7 @@ function CountryRow({
           {lead.dayLimit && <p className="text-[0.82rem] font-semibold leading-snug">{lead.dayLimit}</p>}
         </div>
       )}
+      {noRule && <p className="text-muted-foreground col-span-full text-[0.82rem] leading-relaxed">{noRule}</p>}
       {rule && hasThreshold(rule.thresholdMg) && <ThresholdCalculator thresholdMg={rule.thresholdMg} needs={rule.thresholdNeeds} className="col-span-full" />}
       <div className="col-span-full flex flex-wrap items-center gap-x-4 gap-y-1">
         <SourceLink source={entry.source ?? entry.verified?.url ?? null} />

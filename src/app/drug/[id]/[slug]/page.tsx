@@ -7,7 +7,7 @@ import {
 } from '@/data';
 import { STATUS_DESCRIPTION } from '@/data/status';
 import { CAUTION_TEXT, carryRuleFor, hasCarryAnswer } from '@/data/carry-rules';
-import { carryLead, drugInCountryMeta, ruleCheckedLine } from '@/lib/carry-page';
+import { carryLead, drugInCountryMeta, noRuleText, ruleCheckedLine } from '@/lib/carry-page';
 import { REVIEWED, TIPS, evidenceFor, whatWasChecked } from '@/lib/evidence';
 import { isIndexable } from '@/lib/indexing';
 import { drugInCountryJsonLd } from '@/lib/json-ld';
@@ -76,6 +76,7 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
   const { rule, caution } = carry;
   const questionFirst = hasCarryAnswer(carry);
   const lead = carryLead(carry);
+  const noRule = noRuleText(carry);
   const checkedLine = ruleCheckedLine(rule);
   const evidence = evidenceFor(entry);
   const tip = TIPS[entry.confidence];
@@ -144,6 +145,13 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
               </Link>
             )}
             {checkedLine && <p className="text-muted-foreground mt-3 text-xs">{checkedLine}</p>}
+          </section>
+        )}
+
+        {noRule && (
+          <section aria-labelledby="no-rule-heading" className={SECTION}>
+            <h2 id="no-rule-heading" className={SECTION_LABEL}>Bringing your own</h2>
+            <CautionBox caution="DEFAULT" className="py-2.5 text-[0.88rem] leading-snug">{noRule}</CautionBox>
           </section>
         )}
 
