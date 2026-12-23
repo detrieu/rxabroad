@@ -7,8 +7,9 @@ import { hasThreshold } from '@/lib/threshold';
 import { cn } from '@/lib/utils';
 import { Flag } from './Flag';
 import { Highlight } from './Highlight';
+import { LazyDetails } from './LazyDetails';
 import { inkClass, StatusPill } from './StatusPill';
-import { EntryBadges } from './ConfBadge';
+import { EntryBadges } from './EntryBadges';
 import { AddMedButton } from './AddMedButton';
 import { PharmacistNote } from './PharmacistNote';
 import { ReportProblem } from './ReportProblem';
@@ -25,61 +26,64 @@ interface DrugEntryProps {
   countryHits?: CountryHits;
 }
 
-/** A drug as a boarding pass: body (name, class, visa strip) + stub; opens to the destination table. */
+/** A drug as a boarding pass: body (name, class, visa strip) + stub; opens to the destination table, which renders on first open. Client only. */
 export function DrugEntry({ drug, countries, query, open, countryHits }: DrugEntryProps) {
   const single = countries.length === 1 ? countries[0] : null;
   const singleEntry = single ? entryFor(drug, single.code) : null;
 
   return (
-    <details
+    <LazyDetails
       className="ticket group bg-card text-card-foreground overflow-hidden rounded-2xl border shadow-sm transition-shadow open:shadow-md hover:shadow-md"
       open={open}
-    >
-      <summary className="flex cursor-pointer list-none focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none">
-        <div className="min-w-0 flex-1 p-4 sm:p-5">
-          <div className="text-muted-foreground flex items-center gap-2 font-mono text-[0.65rem] tracking-[0.16em] uppercase">
-            <span className="truncate">{drug.cls}</span>
-            <span aria-hidden="true">·</span>
-            <span className="shrink-0">{drug.atc}</span>
+      summary={
+        <summary className="flex cursor-pointer list-none focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none">
+          <div className="min-w-0 flex-1 p-4 sm:p-5">
+            <div className="text-muted-foreground flex items-center gap-2 font-mono text-[0.65rem] tracking-[0.16em] uppercase">
+              <span className="truncate">{drug.cls}</span>
+              <span aria-hidden="true">·</span>
+              <span className="shrink-0">{drug.atc}</span>
+            </div>
+            <h2 className="font-heading mt-1 text-[1.6rem] leading-tight font-bold tracking-tight">
+              <Link href={`/drug/${drug.id}`} className="hover:text-primary decoration-gold underline-offset-4 hover:underline">
+                <Highlight text={drug.generic} query={query} />
+              </Link>
+            </h2>
+            {drug.usAlt && (
+              <p className="text-muted-foreground text-sm">
+                <Highlight text={drug.usAlt} query={query} />
+              </p>
+            )}
+            <VisaStrip drug={drug} countries={countries} />
+            <AddMedButton drugId={drug.id} generic={drug.generic} className="mt-4" />
           </div>
-          <h2 className="font-heading mt-1 text-[1.6rem] leading-tight font-bold tracking-tight">
-            <Link href={`/drug/${drug.id}`} className="hover:text-primary decoration-gold underline-offset-4 hover:underline">
-              <Highlight text={drug.generic} query={query} />
-            </Link>
-          </h2>
-          {drug.usAlt && (
-            <p className="text-muted-foreground text-sm">
-              <Highlight text={drug.usAlt} query={query} />
-            </p>
-          )}
-          <VisaStrip drug={drug} countries={countries} />
-          <AddMedButton drugId={drug.id} generic={drug.generic} className="mt-4" />
-        </div>
 
-        <div className="perforation hidden w-40 shrink-0 flex-col items-center justify-center gap-2 px-4 py-5 text-center sm:flex">
-          {single && singleEntry ? (
-            <>
-              <span className="flex items-center gap-1.5 font-mono text-[0.65rem] tracking-[0.16em] uppercase">
-                <Flag code={single.code} /> {single.code}
-              </span>
-              {/* The stub is narrow: let long labels ("No Rx: Ask Pharmacist") wrap inside it instead of spilling past its edges. */}
-              <StatusPill status={singleEntry.status} size="sm" className="max-w-full justify-center text-center leading-[1.3] whitespace-normal" />
-            </>
-          ) : (
-            <>
-              <span className="text-muted-foreground font-mono text-[0.6rem] tracking-[0.2em] uppercase">Destinations</span>
-              <span className="font-heading text-3xl leading-none font-bold tabular-nums">{countries.length}</span>
-            </>
-          )}
-          <ChevronDownIcon className="text-muted-foreground size-4 transition-transform group-open:rotate-180" aria-hidden="true" />
+          <div className="perforation hidden w-40 shrink-0 flex-col items-center justify-center gap-2 px-4 py-5 text-center sm:flex">
+            {single && singleEntry ? (
+              <>
+                <span className="flex items-center gap-1.5 font-mono text-[0.65rem] tracking-[0.16em] uppercase">
+                  <Flag code={single.code} /> {single.code}
+                </span>
+                {/* The stub is narrow: let long labels ("No Rx: Ask Pharmacist") wrap inside it instead of spilling past its edges. */}
+                <StatusPill status={singleEntry.status} size="sm" className="max-w-full justify-center text-center leading-[1.3] whitespace-normal" />
+              </>
+            ) : (
+              <>
+                <span className="text-muted-foreground font-mono text-[0.6rem] tracking-[0.2em] uppercase">Destinations</span>
+                <span className="font-heading text-3xl leading-none font-bold tabular-nums">{countries.length}</span>
+              </>
+            )}
+            <ChevronDownIcon className="text-muted-foreground size-4 transition-transform group-open:rotate-180" aria-hidden="true" />
+          </div>
+          <ChevronDownIcon className="text-muted-foreground m-4 size-5 shrink-0 transition-transform group-open:rotate-180 sm:hidden" aria-hidden="true" />
+        </summary>
+      }
+    >
+      {() => (
+        <div className="perforation-h">
+          <DrugTable drug={drug} countries={countries} query={query} countryHits={countryHits} />
         </div>
-        <ChevronDownIcon className="text-muted-foreground m-4 size-5 shrink-0 transition-transform group-open:rotate-180 sm:hidden" aria-hidden="true" />
-      </summary>
-
-      <div className="perforation-h">
-        <DrugTable drug={drug} countries={countries} query={query} countryHits={countryHits} />
-      </div>
-    </details>
+      )}
+    </LazyDetails>
   );
 }
 
@@ -195,7 +199,7 @@ function CountryRow({
         >
           Details →
         </Link>
-        <ReportProblem drug={drug} country={country} />
+        <ReportProblem drugId={drug.id} generic={drug.generic} country={country.code} countryName={country.name} />
       </div>
     </div>
   );

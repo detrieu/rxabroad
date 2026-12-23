@@ -16,7 +16,7 @@ import { cn } from '@/lib/utils';
 import { AddMedButton } from '@/components/AddMedButton';
 import { BRINGING_ANCHOR, hasBringingGuide } from '@/components/BringingGuide';
 import { CautionBox } from '@/components/CautionBox';
-import { EntryBadges } from '@/components/ConfBadge';
+import { EntryBadges } from '@/components/EntryBadges';
 import { LocalName, SourceLink } from '@/components/DrugEntry';
 import { Flag } from '@/components/Flag';
 import { JsonLd } from '@/components/JsonLd';
@@ -166,7 +166,7 @@ export default async function DrugInCountryPage({ params }: PageProps<'/drug/[id
           {entry.pharmacistNote && <PharmacistNote note={entry.pharmacistNote} block />}
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 border-t px-5 py-3">
             <SourceLink source={entry.source ?? entry.verified?.url ?? null} />
-            <ReportProblem drug={drug} country={country} />
+            <ReportProblem drugId={drug.id} generic={drug.generic} country={country.code} countryName={country.name} />
           </div>
         </section>
 
