@@ -157,7 +157,7 @@ export default async function CountryPage({ params }: PageProps<'/country/[slug]
                 >
                   Details →
                 </Link>
-                <ReportProblem drug={drug} country={country} />
+                <ReportProblem drugId={drug.id} generic={drug.generic} country={country.code} countryName={country.name} />
               </div>
             </div>
           ))}
