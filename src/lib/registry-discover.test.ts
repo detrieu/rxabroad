@@ -30,7 +30,8 @@ const createClient = () => ({
     return answer;
   },
   buffer: async () => Buffer.from('PK'),
-  text: async () => '<Products></Products>',
+  // One blank product: the Irish adapter refuses a list with none.
+  text: async () => '<Products><Product></Product></Products>',
 });
 
 beforeAll(async () => {

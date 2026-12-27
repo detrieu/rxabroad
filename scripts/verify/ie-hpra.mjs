@@ -43,7 +43,12 @@ export async function open({ createClient }) {
     supply: tag(b, 'SupplyLegalStatus'),
     comment: tag(b, 'SupplyComments'),
   }));
-  return { version: `${products.length} authorised products, published ${xml.match(/datePublished="([^"T]+)/)?.[1] ?? 'unknown'}` };
+  const published = xml.match(/datePublished="([^"T]+)/)?.[1] ?? 'unknown';
+  // This adapter proves a medicine isn't sold by not finding it, so an empty list must never be read as one.
+  if (!products.length) {
+    throw new Error(`HPRA's list has no products (published ${published}). Nothing was checked. The download is cached for a day: delete node_modules/.cache/rxabroad-verify to fetch it again.`);
+  }
+  return { version: `${products.length} authorised products, published ${published}` };
 }
 
 const isSingle = (p) => p.substances.length === 1;

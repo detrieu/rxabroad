@@ -106,3 +106,11 @@ describe('ie-hpra verify with a brand', () => {
     });
   });
 });
+
+describe('ie-hpra open', () => {
+  // HPRA served this on 25 December 2026. Read as a list, it would show that no medicine is sold in Ireland.
+  it('stops when the list has no products', async () => {
+    const empty = '<?xml version="1.0"?><Products schemaVersion="1.0" datePublished="2026-12-25T02:30:07" />';
+    await expect(open({ createClient: () => ({ text: async () => empty }) })).rejects.toThrow('no products (published 2026-12-25)');
+  });
+});
