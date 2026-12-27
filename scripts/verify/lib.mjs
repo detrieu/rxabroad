@@ -21,11 +21,12 @@ const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 //   localName       the ingredient's name in the country's language, when known
 //   products        marketed products only: [{ name, id, url, legalClass, status }]
 //                   legalClass is the registry's own class text; status is one of the app's Status values
+//                   (GB: licensed products, because the MHRA index has no marketing flag)
 //   registryStatus  aggregateStatus() over the products, so it can also be 'NO_RX' or null
 //   suggestedStatus (optional) null when that class can't rule out a controlled medicine, so no status is suggested
-//   statusEvidence  { source, products: { <class>: count } } or null
-//   note            why nothing was searched, when that happens
-// Only es-cima.mjs and it-aifa.mjs have it so far.
+//   statusEvidence  { source, products: { <class>: count } } or null (AU: { source, schedules })
+//   note            why nothing was searched, there are no products, or no status is suggested
+// us-rxnorm.mjs, ca-dpd.mjs, gb-mhra.mjs, ie-hpra.mjs, au-amt.mjs, es-cima.mjs and it-aifa.mjs have it.
 export const ADAPTERS = {
   US: './us-rxnorm.mjs',
   CA: './ca-dpd.mjs',
@@ -175,6 +176,12 @@ export function primaryIngredient(drug) {
   return drug.generic.split(' / ')[0].replace(/\s*\(.*?\)/g, '').replace(/\s+combination$/i, '').trim();
 }
 
+/** Every ingredient the drug names, cleaned as primaryIngredient() does.
+ *  "Hydrocodone / Paracetamol combination" → ["Hydrocodone", "Paracetamol"] */
+export function listedIngredients(drug) {
+  return drug.generic.split(' / ').map((generic) => primaryIngredient({ generic }));
+}
+
 /**
  * Normalised stems to look for in a registry's ingredient field. Truncated to 12 characters so
  * the English INN also matches its French form ("ATORVASTATIN" ⊂ "ATORVASTATINE").
@@ -187,6 +194,18 @@ export function ingredientKeys(drug) {
 export function hasIngredient(text, keys) {
   const t = ` ${norm(text)}`;
   return keys.some((k) => t.includes(` ${k}`));
+}
+
+/** True when `names` (one string per ingredient of a product) has at least 2 items and covers every listed ingredient. */
+export function hasEveryIngredient(drug, names) {
+  if (names.length < 2) return false;
+  return listedIngredients(drug).every((ingredient) => {
+    const stem = norm(ingredient).slice(0, 12);
+    const keys = [stem, ...(INGREDIENT_ALIASES[ingredient.toLowerCase()] ?? [])];
+    const joined = stem.replace(/ /g, '');
+    // The second test matches a name split in two: "ETHINYL ESTRADIOL" for Ethinylestradiol.
+    return names.some((n) => hasIngredient(n, keys) || norm(n).replace(/ /g, '').startsWith(joined));
+  });
 }
 
 /**
@@ -265,4 +284,33 @@ export function compareStatus(entryStatus, registryStatus, cannotDetect = []) {
   if (cannotDetect.includes(entryStatus)) return 'na';
   if (registryStatus === 'NO_RX') return entryStatus === 'OTC' || entryStatus === 'PHARMACY' ? 'agree' : 'differ';
   return entryStatus === registryStatus ? 'agree' : 'differ';
+}
+
+/**
+ * What discover() lists, and what it reads the status from. Unlike statusPool(), it never falls back to
+ * combinations for a single drug, or to single products for a combination.
+ */
+export function draftProducts(drug, products, { isSingle, namesOf }) {
+  if (!isCombo(drug)) return { products, pool: products.filter(isSingle) };
+  const full = products.filter((p) => hasEveryIngredient(drug, namesOf(p)));
+  return { products: full, pool: full };
+}
+
+/** A value valid in products[].status: null and NO_RX become 'UNCONFIRMED'. */
+export function productStatus(status) {
+  return !status || status === 'NO_RX' ? 'UNCONFIRMED' : status;
+}
+
+/**
+ * The suggestion part of a discover() result. `blank` holds reasons to suggest no status, `info` reasons
+ * that only add a note; falsy items are ignored.
+ * → {} | { note } | { suggestedStatus: null, note }
+ */
+export function draftSuggestion({ registryStatus, classes, blank, info }) {
+  const blanking = blank.filter(Boolean);
+  // aggregateStatus() drops a class under a 10% share, so a controlled product can be hidden.
+  if (classes.includes('CONTROLLED') && registryStatus !== 'CONTROLLED') blanking.push('Some products are controlled: no status suggested');
+  const reasons = [...blanking, ...info.filter(Boolean)];
+  if (!reasons.length) return {};
+  return { ...(blanking.length ? { suggestedStatus: null } : {}), note: reasons.join('. ') };
 }

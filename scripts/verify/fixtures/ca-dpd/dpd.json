@@ -1,0 +1,32 @@
+{
+  "ingredients": {
+    "ibuprofen": [{ "drug_code": 3, "ingredient_name": "IBUPROFEN" }, { "drug_code": 2, "ingredient_name": "IBUPROFEN" }, { "drug_code": 1, "ingredient_name": "IBUPROFEN" }],
+    "oxycodone": [{ "drug_code": 10, "ingredient_name": "OXYCODONE HYDROCHLORIDE" }],
+    "hydrocodone": [{ "drug_code": 20, "ingredient_name": "HYDROCODONE BITARTRATE" }, { "drug_code": 21, "ingredient_name": "HYDROCODONE BITARTRATE" }],
+    "codeine": [{ "drug_code": 30, "ingredient_name": "CODEINE PHOSPHATE" }],
+    "loratadine": [{ "drug_code": 40, "ingredient_name": "LORATADINE" }],
+    "insulin glargine": [{ "drug_code": 50, "ingredient_name": "INSULIN GLARGINE" }],
+    "omeprazole": [{ "drug_code": 60, "ingredient_name": "ESOMEPRAZOLE MAGNESIUM" }],
+    "paracetamol": [],
+    "acetaminophen": [{ "drug_code": 70, "ingredient_name": "ACETAMINOPHEN" }],
+    "cetirizine": [{ "drug_code": 80, "ingredient_name": "CETIRIZINE" }, { "drug_code": 81, "ingredient_name": "CETIRIZINE" }],
+    "nothing": null
+  },
+  "brands": {
+    "Advil": [{ "drug_code": 3, "class_name": "Human", "brand_name": "ADVIL", "drug_identification_number": "00000003", "number_of_ais": "1" }]
+  },
+  "products": {
+    "1": { "status": "Marketed", "name": "IBUPROFEN TABLETS", "ais": ["IBUPROFEN"], "schedules": ["Prescription"] },
+    "2": { "status": "Marketed", "name": "MOTRIN", "ais": ["IBUPROFEN"], "schedules": ["OTC"] },
+    "3": { "status": "Marketed", "name": "ADVIL", "ais": ["IBUPROFEN"], "schedules": ["OTC"] },
+    "10": { "status": "Marketed", "name": "OXYNEO", "ais": ["OXYCODONE HYDROCHLORIDE"], "schedules": ["Narcotic (CDSA I)", "Prescription"] },
+    "20": { "status": "Marketed", "name": "DALMACOL", "ais": ["HYDROCODONE BITARTRATE"], "schedules": ["Narcotic (CDSA I)"] },
+    "21": { "status": "Marketed", "name": "VASOFRINIC", "ais": ["HYDROCODONE BITARTRATE", "ACETAMINOPHEN"], "schedules": ["Narcotic (CDSA I)"] },
+    "30": { "status": "Marketed", "name": "TYLENOL NO 3", "ais": ["ACETAMINOPHEN", "CODEINE PHOSPHATE"], "schedules": ["Narcotic (CDSA I)"] },
+    "40": { "status": "Marketed", "name": "CLARITIN", "ais": ["LORATADINE"], "schedules": ["OTC"] },
+    "50": { "status": "Marketed", "name": "LANTUS", "ais": ["INSULIN GLARGINE"], "schedules": ["Schedule D"] },
+    "70": { "status": "Marketed", "name": "TYLENOL", "ais": ["ACETAMINOPHEN"], "schedules": ["OTC"] },
+    "80": { "status": "Marketed", "name": "PET ZYRTEC", "class": "Veterinary", "ais": ["CETIRIZINE"], "schedules": ["Prescription"] },
+    "81": { "status": "Cancelled Post Market", "name": "REACTINE", "ais": ["CETIRIZINE"], "schedules": ["OTC"] }
+  }
+}

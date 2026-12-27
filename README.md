@@ -135,6 +135,8 @@ registries: `rxnav.nlm.nih.gov`, `api.fda.gov`, `health-products.canada.ca`, `da
 `base-donnees-publique.medicaments.gouv.fr`, `isd.digital.nhs.uk`, `mhraproducts4853.search.windows.net`, `www.mhlw.go.jp`, `portal.bfarm.de`, `auth.bfarm.de`, `registros.cofepris.gob.mx`, `api.aifa.gov.it`, `cima.aemps.es`, `titck.gov.tr`, `www.titck.gov.tr`, `dichvucong.dav.gov.vn`, `api.eris.efda.gov.et`, `www.efda.gov.et`, `extranet.infarmed.pt`, `www.ammps.gov.ma`, `www.geneesmiddeleninformatiebank.nl`, `www.hpra.ie`, `nedrug.mfds.go.kr`, `shafafiyaportal.doh.gov.ae`, `r4.ontoserver.csiro.au` and `api.prod.legislation.gov.au`, plus the default package
 list. If a run reports HTTP 403 from a registry, check that list first.
 
+**Drafting review sheets.** `node scripts/propose.mjs <CC>` drafts `research/proposals/<CC>.csv` for the pharmacist to mark. US, CA, GB, IE, AU, ES and IT are pre-filled from the registry. That calls the registry, so only a person runs it. `--new` covers the hidden medicines, and `--blank` makes an empty sheet with no call. A sheet with marks is not replaced without `--force`. GB needs `TRUD_API_KEY` for legal status. `suggested_status` is blank where the registry can't settle it. `scripts/apply-proposals.mjs` applies the marked sheet (a dry run unless `--write`).
+
 **Going live.** `node scripts/go-live-check.mjs <CC>` checks a hidden country, with no network. Every country needs
 ruled carry rules (a source and a date on the Rx default, the OTC default and, if any entry is CONTROLLED, the controlled
 rule). An entry-rules country also needs every medicine ruled with a source and a reviewed date. A full country needs its
@@ -167,6 +169,7 @@ local match. The route is excluded from the Clerk matcher in `src/proxy.ts`, so 
 | `src/lib/auth.ts`, `src/lib/db.ts`, `db/migrations/` | Clerk user helper, Neon database client, schema |
 | `src/lib/rxnorm.ts`, `src/app/api/rxnorm/resolve/` | US name lookup through RxNorm |
 | `scripts/verify/` | Registry verifiers: `run.mjs`, shared `lib.mjs`, one adapter per country |
+| `scripts/propose.mjs` | Drafts a country's review sheet for the pharmacist, pre-filled from its registry |
 | `scripts/go-live-check.mjs` | Read-only check that a hidden country or medicine is ready to show |
 | `scripts/confidence-report.mjs` | Rebuilds `research/confidence-by-country.md` |
 | `research/verification/` | Evidence and mismatches from the last verifier run, per country |

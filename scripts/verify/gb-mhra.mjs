@@ -4,7 +4,9 @@
 // that comes from the NHS dm+d (gb-dmd.mjs) when a TRUD_API_KEY is available. Without one, legal status is
 // left unchecked and the adapter behaves as MHRA-only.
 
-import { aggregateStatus, brandMatches, hasIngredient, leadingNames, norm, primaryIngredient, statusPool } from './lib.mjs';
+import {
+  aggregateStatus, brandMatches, draftProducts, draftSuggestion, hasIngredient, ingredientKeys, leadingNames, norm, primaryIngredient, statusPool,
+} from './lib.mjs';
 import { loadDmd } from './gb-dmd.mjs';
 
 const INDEX = 'https://mhraproducts4853.search.windows.net/indexes/products-index/docs';
@@ -66,9 +68,72 @@ const contains = (row, keys, exact = []) =>
 const summarise = (row) => ({ licence: licence(row.pl_number?.[0]), product: row.product_name, substances: row.substance_name });
 const unique = (rows) => [...new Map(rows.map((r) => [r.product_name, r])).values()];
 
+/** What to match the drug on, and the term to search. */
+function searchFor(drug, baseKeys) {
+  return {
+    keys: [...baseKeys, ...(UK_NAMES[drug.id] ?? [])],
+    exact: UK_EXACT[drug.id] ?? [],
+    term: (UK_NAMES[drug.id]?.[0] ?? primaryIngredient(drug)).toLowerCase(),
+  };
+}
+
+// The substance field can't be searched directly, so search the text and keep the records whose substances match.
+const licensedRecords = async ({ keys, exact, term }) => unique((await search(term)).filter((r) => contains(r, keys, exact)));
+
+const dmdWithIngredient = ({ keys, exact }) => dmd.products.filter(
+  (p) => hasIngredient(p.ingredients.join(' '), keys) || p.ingredients.some((i) => exact.includes(norm(i))),
+);
+
+/** The registry status of these dm+d products, and the counts behind it. */
+function dmdStatus(drug, scoped) {
+  const pool = statusPool(drug, scoped.flatMap((p) => classesOf(p).map((legal) => ({ legal, single: p.ingredients.length === 1 }))), (e) => e.single);
+  const tally = {};
+  for (const e of pool) tally[e.legal] = (tally[e.legal] ?? 0) + 1;
+  return {
+    classes: pool.map((e) => e.legal),
+    registryStatus: aggregateStatus(pool.map((e) => e.legal)),
+    statusEvidence: pool.length ? { source: `NHS dm+d ${dmd.releaseDate}, packs on the market`, products: tally } : null,
+  };
+}
+
+/** A draft of the drug's entry from the registry alone, for scripts/propose.mjs. See the contract in lib.mjs. */
+export async function discover({ drug, keys: baseKeys = ingredientKeys(drug) }) {
+  const query = searchFor(drug, baseKeys);
+  const { products } = draftProducts(drug, await licensedRecords(query), {
+    isSingle: (r) => r.substance_name?.length === 1, namesOf: (r) => r.substance_name ?? [],
+  });
+
+  let status = { classes: [], registryStatus: null, statusEvidence: null };
+  let reason = 'No legal status: the MHRA index doesn\'t carry it, and NHS dm+d needs TRUD_API_KEY';
+  if (dmd) {
+    const packs = draftProducts(drug, dmdWithIngredient(query), { isSingle: (p) => p.ingredients.length === 1, namesOf: (p) => p.ingredients });
+    status = dmdStatus(drug, packs.pool);
+    reason = !packs.products.length ? 'NHS dm+d lists no pack on the market for this medicine'
+      : !packs.pool.length && 'Only combination products found: they don\'t set the status of the single medicine';
+  }
+
+  return {
+    searched: query.term,
+    url: pageUrl(query.term),
+    // Only a British name for the drug itself: GLUCOSE is a component of rehydration salts.
+    ...(drug.id === 'scopolamine' ? { localName: UK_NAMES.scopolamine[0].toLowerCase() } : {}),
+    products: products.map((r) => ({
+      name: r.product_name, id: licence(r.pl_number?.[0]), url: pageUrl(namesOf(r)[0]), legalClass: '', status: 'UNCONFIRMED',
+    })),
+    registryStatus: status.registryStatus,
+    statusEvidence: status.statusEvidence,
+    ...draftSuggestion({
+      registryStatus: status.registryStatus,
+      classes: status.classes,
+      blank: [!products.length && `No products with this ingredient found in ${registry.name}`, reason],
+      info: [],
+    }),
+  };
+}
+
 export async function verify({ drug, parsed, keys: baseKeys }) {
-  const keys = [...baseKeys, ...(UK_NAMES[drug.id] ?? [])];
-  const exact = UK_EXACT[drug.id] ?? [];
+  const query = searchFor(drug, baseKeys);
+  const { keys, exact, term } = query;
 
   const brands = [];
   for (const name of parsed.names) {
@@ -89,10 +154,8 @@ export async function verify({ drug, parsed, keys: baseKeys }) {
     }
   }
 
-  // Is anything with this ingredient licensed at all? The substance field can't be searched directly,
-  // so search the text and keep the records whose substances match.
-  const term = (UK_NAMES[drug.id]?.[0] ?? primaryIngredient(drug)).toLowerCase();
-  const licensed = unique((await search(term)).filter((r) => contains(r, keys, exact)));
+  // Is anything with this ingredient licensed at all?
+  const licensed = await licensedRecords(query);
   for (const b of brands) {
     if (!b.confirmed && !b.note.startsWith('licensed') && licensed.length) {
       b.note += ` (for this ingredient the MHRA lists ${leadingNames(licensed.map((r) => r.product_name)).join(', ')})`;
@@ -103,15 +166,9 @@ export async function verify({ drug, parsed, keys: baseKeys }) {
   let registryStatus = null;
   let statusEvidence = null;
   if (dmd) {
-    const withIngredient = dmd.products.filter(
-      (p) => hasIngredient(p.ingredients.join(' '), keys) || p.ingredients.some((i) => exact.includes(norm(i))),
-    );
+    const withIngredient = dmdWithIngredient(query);
     const scoped = parsed.kind === 'brand' ? withIngredient.filter((p) => parsed.names.some((n) => brandMatches(p.name, n))) : withIngredient;
-    const pool = statusPool(drug, scoped.flatMap((p) => classesOf(p).map((legal) => ({ legal, single: p.ingredients.length === 1 }))), (e) => e.single);
-    const tally = {};
-    for (const e of pool) tally[e.legal] = (tally[e.legal] ?? 0) + 1;
-    registryStatus = aggregateStatus(pool.map((e) => e.legal));
-    if (pool.length) statusEvidence = { source: `NHS dm+d ${dmd.releaseDate}, packs on the market`, products: tally };
+    ({ registryStatus, statusEvidence } = dmdStatus(drug, scoped));
   }
 
   return {

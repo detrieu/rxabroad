@@ -12,7 +12,9 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { aggregateStatus, brandMatches, leadingNames, primaryIngredient, unxml } from './lib.mjs';
+import {
+  aggregateStatus, brandMatches, draftSuggestion, isCombo, leadingNames, listedIngredients, norm, primaryIngredient, unxml,
+} from './lib.mjs';
 
 const FHIR = 'https://r4.ontoserver.csiro.au/fhir/ValueSet/$expand';
 const TPUU_REFSET = '929360031000036100'; // AMT trade product unit of use: one brand, form and strength
@@ -110,12 +112,71 @@ async function expand(ecl, params = {}) {
 
 const amtName = (drug) => AMT_NAME[drug.id] ?? primaryIngredient(drug).toLowerCase();
 
-export async function verify({ drug, parsed }) {
-  const name = amtName(drug);
+/** The AMT substance of this name (undefined when there is none) and every product containing it. */
+async function findProducts(name) {
   const substance = (await expand(`< ${SUBSTANCE}`, { filter: name, count: '20' })).find((c) => c.display.toLowerCase() === name);
   const products = substance
     ? await expand(`^${TPUU_REFSET} : * = (${substance.code} OR (< ${SUBSTANCE} : ${IS_MODIFICATION_OF} = ${substance.code}))`)
     : [];
+  return { substance, products };
+}
+
+const indexName = (drug, name) => SUSMP_NAME[drug.id] ?? name.toUpperCase();
+
+// Schedules 5 to 7 and 10 are for chemicals and poisons, not medicines sold to people.
+const medicineClasses = (listed) => listed?.filter((s) => SCHEDULE_CLASS[s]).map((s) => SCHEDULE_CLASS[s]) ?? [];
+
+/** The legal class the Poisons Standard index shows for the substance. */
+function scheduleStatus(drug, name) {
+  const listed = schedules.get(indexName(drug, name));
+  const registryStatus = !listed
+    ? (UNSCHEDULED.has(drug.id) ? 'OTC' : null)
+    : aggregateStatus(medicineClasses(listed));
+  return { registryStatus, statusEvidence: { source: `${susmpTitle.name} index`, schedules: listed ?? 'unscheduled' } };
+}
+
+/** A draft of the drug's entry from the registry alone, for scripts/propose.mjs. See the contract in lib.mjs. */
+export async function discover({ drug }) {
+  const combo = isCombo(drug);
+  const names = [amtName(drug), ...(combo ? listedIngredients(drug).slice(1).map((n) => n.toLowerCase()) : [])];
+  const results = [];
+  for (const name of names) results.push(await findProducts(name));
+  const [first, ...others] = results;
+  // A combination's products are those found under every one of its substances.
+  const products = first.products.filter((p) => others.every((o) => o.products.some((x) => x.code === p.code)));
+
+  const missing = names.filter((_, i) => !results[i].substance).map((name) => `No AMT substance named "${name}"`);
+  const none = missing.length ? missing : [!products.length && `No products with this ingredient found in ${registry.name}`];
+
+  const { registryStatus, statusEvidence } = combo ? { registryStatus: null, statusEvidence: null } : scheduleStatus(drug, names[0]);
+  const listed = combo ? undefined : schedules.get(indexName(drug, names[0]));
+  let unknown = null;
+  if (combo) unknown = 'The Poisons Standard index lists single substances, so it doesn\'t show the class of a combination';
+  else if (!registryStatus) {
+    unknown = listed
+      ? 'Listed in the Poisons Standard index, but under no medicine schedule'
+      : `Not in the Poisons Standard index under "${indexName(drug, names[0])}": legal status unknown`;
+  }
+
+  // For rehydration salts the AMT name is one component, not the medicine.
+  const localName = !combo && drug.id !== 'oral-rehydration-salts' && first.substance
+    && norm(names[0]) !== norm(primaryIngredient(drug)) ? names[0] : null;
+
+  return {
+    searched: names.join(', '),
+    url: registry.url,
+    ...(localName ? { localName } : {}),
+    // The index is per substance, not per product.
+    products: products.map((p) => ({ name: p.display, id: p.code, url: registry.url, legalClass: '', status: 'UNCONFIRMED' })),
+    registryStatus,
+    statusEvidence,
+    ...draftSuggestion({ registryStatus, classes: medicineClasses(listed), blank: [...none, unknown], info: [] }),
+  };
+}
+
+export async function verify({ drug, parsed }) {
+  const name = amtName(drug);
+  const { substance, products } = await findProducts(name);
 
   const brands = parsed.names.map((brand) => {
     const matched = products.filter((p) => brandMatches(p.display, brand));
@@ -124,12 +185,7 @@ export async function verify({ drug, parsed }) {
     return { name: brand, id: null, url: null, confirmed: false, note: `not in the AMT${listed.length ? ` (for this ingredient it lists ${listed.join(', ')})` : ''}`, products: [] };
   });
 
-  // Schedules 5 to 7 and 10 are for chemicals and poisons, not medicines sold to people.
-  const listed = schedules.get(SUSMP_NAME[drug.id] ?? name.toUpperCase());
-  const medicineSchedules = listed?.filter((s) => SCHEDULE_CLASS[s]) ?? [];
-  const registryStatus = !listed
-    ? (UNSCHEDULED.has(drug.id) ? 'OTC' : null)
-    : medicineSchedules.length ? aggregateStatus(medicineSchedules.map((s) => SCHEDULE_CLASS[s])) : null;
+  const { registryStatus, statusEvidence } = scheduleStatus(drug, name);
 
   return {
     ingredient: {
@@ -138,7 +194,7 @@ export async function verify({ drug, parsed }) {
     },
     brands,
     registryStatus,
-    statusEvidence: { source: `${susmpTitle.name} index`, schedules: listed ?? 'unscheduled' },
+    statusEvidence,
     flags: substance ? [] : [`No AMT substance named "${name}"`],
   };
 }

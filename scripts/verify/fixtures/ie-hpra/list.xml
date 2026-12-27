@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Products datePublished="2026-01-01T00:00:00">
+  <Product>
+    <LicenceNumber>PA1/1</LicenceNumber>
+    <ProductName>Nurofen 200mg tablets</ProductName>
+    <MarketInfo>Marketed</MarketInfo>
+    <Status>Product not subject to medical prescription</Status>
+    <SupplyLegalStatus>Supply through non-pharmacy outlets and pharmacies</SupplyLegalStatus>
+    <SupplyComments></SupplyComments>
+    <ATCs><ATC>M01AE01</ATC></ATCs>
+    <ActiveSubstances><ActiveSubstance>Ibuprofen</ActiveSubstance></ActiveSubstances>
+  </Product>
+  <Product>
+    <LicenceNumber>PA1/2</LicenceNumber>
+    <ProductName>Brufen 400mg tablets</ProductName>
+    <MarketInfo>Marketed</MarketInfo>
+    <Status>Product subject to prescription which may be renewed</Status>
+    <SupplyLegalStatus>Supply through pharmacies only</SupplyLegalStatus>
+    <SupplyComments></SupplyComments>
+    <ATCs><ATC>M01AE01</ATC></ATCs>
+    <ActiveSubstances><ActiveSubstance>Ibuprofen</ActiveSubstance></ActiveSubstances>
+  </Product>
+  <Product>
+    <LicenceNumber>PA2/1</LicenceNumber>
+    <ProductName>OxyContin 10mg</ProductName>
+    <MarketInfo>Marketed</MarketInfo>
+    <Status>Product subject to prescription which may be renewed</Status>
+    <SupplyLegalStatus>Supply through pharmacies only</SupplyLegalStatus>
+    <SupplyComments>Schedule 2 controlled drug</SupplyComments>
+    <ATCs><ATC>N02AA05</ATC></ATCs>
+    <ActiveSubstances><ActiveSubstance>Oxycodone hydrochloride</ActiveSubstance></ActiveSubstances>
+  </Product>
+  <Product>
+    <LicenceNumber>PA3/1</LicenceNumber>
+    <ProductName>Codeine linctus</ProductName>
+    <MarketInfo>Marketed</MarketInfo>
+    <Status>Product not subject to medical prescription</Status>
+    <SupplyLegalStatus>Supply through pharmacies only</SupplyLegalStatus>
+    <SupplyComments>Schedule 5 controlled drug</SupplyComments>
+    <ATCs><ATC>R05DA04</ATC></ATCs>
+    <ActiveSubstances><ActiveSubstance>Codeine phosphate</ActiveSubstance></ActiveSubstances>
+  </Product>
+  <Product>
+    <LicenceNumber>PA4/1</LicenceNumber>
+    <ProductName>Hydro alone</ProductName>
+    <MarketInfo>Marketed</MarketInfo>
+    <Status>Product not subject to medical prescription</Status>
+    <SupplyLegalStatus>Supply through pharmacies only</SupplyLegalStatus>
+    <SupplyComments></SupplyComments>
+    <ATCs><ATC>R05DA03</ATC></ATCs>
+    <ActiveSubstances><ActiveSubstance>Hydrocodone</ActiveSubstance></ActiveSubstances>
+  </Product>
+  <Product>
+    <LicenceNumber>PA4/2</LicenceNumber>
+    <ProductName>Hydro para</ProductName>
+    <MarketInfo>Marketed</MarketInfo>
+    <Status>Product subject to prescription which may be renewed</Status>
+    <SupplyLegalStatus></SupplyLegalStatus>
+    <SupplyComments></SupplyComments>
+    <ATCs><ATC>N02AJ22</ATC></ATCs>
+    <ActiveSubstances><ActiveSubstance>Hydrocodone</ActiveSubstance><ActiveSubstance>Paracetamol</ActiveSubstance></ActiveSubstances>
+  </Product>
+  <Product>
+    <LicenceNumber>PA5/1</LicenceNumber>
+    <ProductName>Loratadine D</ProductName>
+    <MarketInfo>Marketed</MarketInfo>
+    <Status>Product subject to prescription which may be renewed</Status>
+    <SupplyLegalStatus></SupplyLegalStatus>
+    <SupplyComments></SupplyComments>
+    <ATCs><ATC>R01BA52</ATC></ATCs>
+    <ActiveSubstances><ActiveSubstance>Loratadine</ActiveSubstance><ActiveSubstance>Pseudoephedrine</ActiveSubstance></ActiveSubstances>
+  </Product>
+  <Product>
+    <LicenceNumber>PA6/1</LicenceNumber>
+    <ProductName>Zirtek</ProductName>
+    <MarketInfo>Not marketed</MarketInfo>
+    <Status>Product not subject to medical prescription</Status>
+    <SupplyLegalStatus></SupplyLegalStatus>
+    <SupplyComments></SupplyComments>
+    <ATCs><ATC>R06AE07</ATC></ATCs>
+    <ActiveSubstances><ActiveSubstance>Cetirizine</ActiveSubstance></ActiveSubstances>
+  </Product>
+  <Product>
+    <LicenceNumber>PA6/2</LicenceNumber>
+    <ProductName>Cetirizine unknown</ProductName>
+    <MarketInfo>Unknown</MarketInfo>
+    <Status>Product not subject to medical prescription</Status>
+    <SupplyLegalStatus></SupplyLegalStatus>
+    <SupplyComments></SupplyComments>
+    <ATCs><ATC>R06AE07</ATC></ATCs>
+    <ActiveSubstances><ActiveSubstance>Cetirizine</ActiveSubstance></ActiveSubstances>
+  </Product>
+  <Product>
+    <LicenceNumber>PA7/1</LicenceNumber>
+    <ProductName>Melatonin tablets</ProductName>
+    <MarketInfo>Marketed</MarketInfo>
+    <Status></Status>
+    <SupplyLegalStatus></SupplyLegalStatus>
+    <SupplyComments></SupplyComments>
+    <ATCs><ATC>N05CH01</ATC></ATCs>
+    <ActiveSubstances><ActiveSubstance>Melatonin</ActiveSubstance></ActiveSubstances>
+  </Product>
+</Products>
