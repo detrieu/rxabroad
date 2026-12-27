@@ -162,4 +162,19 @@ describe('GET /api/cron/rule-alerts', () => {
     const body = await (await ok()).text();
     for (const secret of [ADDR, 'user_a', T1]) expect(body).not.toContain(secret);
   });
+
+  it('emails the maintainer when loading fails, and only then', async () => {
+    process.env.ALERT_EMAIL = 'maintainer@example.com';
+    try {
+      mockSql.mockRejectedValue(new Error('column "depart_on" does not exist'));
+      expect((await ok()).status).toBe(503);
+      expect(sendMock).toHaveBeenCalledTimes(1);
+      expect(sendMock.mock.calls[0][0]).toMatchObject({ to: 'maintainer@example.com', subject: 'Rx Abroad job failed: rule-alerts' });
+      expect(slotMock).not.toHaveBeenCalled();
+      expect((await get('Bearer nope')).status).toBe(401);
+      expect(sendMock).toHaveBeenCalledTimes(1);
+    } finally {
+      delete process.env.ALERT_EMAIL;
+    }
+  });
 });

@@ -58,6 +58,7 @@ browser only.
 - `EMAIL_FROM`: sender for every email, e.g. `Rx Abroad <updates@rxabroad.com>`.
 - `UPDATES_TOKEN_SECRET`: long random string that signs the confirm and leave links and the trip-email stop links; changing it breaks links already sent.
 - `CRON_SECRET`: long random string; Vercel sends it as `Authorization: Bearer …` to `/api/cron/trip-reminders` (daily, `vercel.json`). Without it the route answers 401.
+- `ALERT_EMAIL`: where a failed daily job is reported, once a day per job. Set it in Vercel only. Without it, failures are only in the logs.
 - `src/proxy.ts` runs `clerkMiddleware()`; routes are public, and the trip server actions check the user.
 - Schema lives in `db/migrations/*.sql`; apply with `npm run db:migrate` (runs each file once).
   `trips.user_id` is the Clerk user id (`user_...`). User profiles stay in Clerk (not copied to Neon).
