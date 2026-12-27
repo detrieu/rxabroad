@@ -65,6 +65,7 @@ export function Footer() {
       </div>
       <div className="guilloche text-navy-foreground/70 py-4 text-center font-mono text-[0.65rem] tracking-[0.25em] uppercase">
         {SITE_NAME} · {SITE_TAGLINE} ·{' '}
+        <Link href="/banned-or-controlled" className="hover:text-gold underline-offset-4 hover:underline">Banned or controlled</Link> ·{' '}
         <Link href="/about" className="hover:text-gold underline-offset-4 hover:underline">About</Link> ·{' '}
         <Link href="/how-we-check" className="hover:text-gold underline-offset-4 hover:underline">How we check</Link> ·{' '}
         <Link href="/privacy" className="hover:text-gold underline-offset-4 hover:underline">Privacy</Link> ·{' '}
