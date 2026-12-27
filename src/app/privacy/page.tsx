@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/privacy' },
 };
 
-const UPDATED = '2026-12-09';
+const UPDATED = '2026-12-27';
 
 const LINK = 'text-primary underline underline-offset-4';
 const Email = () => <a href={`mailto:${CONTACT_EMAIL}`} className={LINK}>{CONTACT_EMAIL}</a>;
@@ -74,7 +74,7 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong>Page views.</strong> Counts of which pages are visited, in aggregate, with no cookies, IP address or
-            search terms. Visitors are told apart only by a code that resets every day. Used to see which pages help travelers and to improve the site. Page views aren&apos;t
+            search terms. Using Check my trip counts as a page view too, without your medicines or countries. Visitors are told apart only by a code that resets every day. Used to see which pages help travelers and to improve the site. Page views aren&apos;t
             counted when your browser sends Do Not Track or Global Privacy Control. Basis: our legitimate interest in
             improving the site (art. 6(1)(f)).
           </li>
