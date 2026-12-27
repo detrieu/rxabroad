@@ -2,7 +2,7 @@ import { entryFor, getDrug, isCountryCode, type CountryCode } from '@/data';
 import { carryRuleFor, type Rule } from '@/data/carry-rules';
 import { applyBy } from './trip-check';
 
-/** Days before the apply-by date when a reminder goes out. */
+/** Days before the apply-by date when a reminder goes out, furthest first. */
 export const REMINDER_DAYS = [30, 14] as const;
 
 export type ReminderTrip = {
@@ -56,8 +56,17 @@ export function countryDeadlines(trip: ReminderTrip, ruleFor: RuleFor = ruleForC
 }
 
 /**
+ * The nearest mark `today` has reached for a deadline, or null before the first mark and after the deadline. Reached,
+ * not exactly on: a trip saved late still gets its reminder, and so does one whose day the job missed.
+ */
+export function reachedMark(applyByDate: string, today: string): number | null {
+  if (today > applyByDate) return null;
+  return REMINDER_DAYS.filter((n) => applyBy(applyByDate, n) <= today).at(-1) ?? null;
+}
+
+/**
  * Which emails go out on `today`: for each trip that has a departure date, isn't over and belongs to a consented
- * owner, the countries whose deadline is exactly 30 or 14 days away and that weren't sent before.
+ * owner, the countries whose nearest reached mark (30 or 14 days before the deadline) wasn't sent before.
  */
 export function selectReminders(
   input: { trips: ReminderTrip[]; today: string; consented: ReadonlySet<string>; sent: ReadonlySet<string> },
@@ -69,11 +78,10 @@ export function selectReminders(
     if (tripIsOver(trip.depart, trip.days, input.today)) continue;
     const countries: DueCountry[] = [];
     for (const { code, applyBy: by } of countryDeadlines(trip, ruleFor)) {
-      for (const n of REMINDER_DAYS) {
-        if (applyBy(by, n) !== input.today) continue;
-        const kind = reminderKind(n, code, by);
-        if (!input.sent.has(sentKey(trip.id, kind))) countries.push({ code, applyBy: by, kind });
-      }
+      const mark = reachedMark(by, input.today);
+      if (mark === null) continue;
+      const kind = reminderKind(mark, code, by);
+      if (!input.sent.has(sentKey(trip.id, kind))) countries.push({ code, applyBy: by, kind });
     }
     if (countries.length) out.push({ tripId: trip.id, userId: trip.userId, depart: trip.depart, countries });
   }

@@ -8,7 +8,6 @@ import { SiteAnalytics } from '@/components/SiteAnalytics';
 import { Toaster } from 'sonner';
 import { headInitScript } from '@/lib/theme';
 import { SITE_NAME, SITE_TAGLINE, SITE_URL } from '@/lib/site';
-import { COUNTRIES } from '@/data';
 import { cn } from '@/lib/utils';
 import './globals.css';
 
@@ -20,8 +19,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: `${SITE_NAME} · ${SITE_TAGLINE}`, template: `%s · ${SITE_NAME}` },
   description:
-    'Look up what a medicine is called abroad. Search a brand, generic name, or destination to see the local brand, ' +
-    `prescription status, and travel cautions across ${COUNTRIES.length} countries.`,
+    'Check each medicine against the rules of every country on your trip: how much you can bring, what to carry, and what to ask for at the pharmacy there.',
   openGraph: { siteName: SITE_NAME, type: 'website' },
   icons: { apple: '/icons/apple-touch-icon.png' },
   appleWebApp: { title: SITE_NAME, statusBarStyle: 'black-translucent' },

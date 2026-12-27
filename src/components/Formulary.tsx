@@ -124,6 +124,9 @@ export function FormularyView({ initialQuery = '', initialCountries = [], initia
   const { meds } = useMyMeds();
   const [s1, s2, s3] = stepStates([!!query, active.length > 0, meds.length > 0]);
 
+  // The strip beside the headline follows the trip checker; the numbered labels below follow the search.
+  const [c1, c2, c3] = stepStates([meds.length > 0, active.length > 0, false]);
+
   const shouldOpen = !!query || active.length > 0;
   const filtering = !!query || active.length > 0;
 
@@ -137,11 +140,11 @@ export function FormularyView({ initialQuery = '', initialCountries = [], initia
             {DRUGS.length} medicines · {COUNTRIES.length} destinations
           </p>
           <h1 className="font-heading max-w-2xl text-4xl leading-[1.05] font-extrabold tracking-tight text-balance sm:text-5xl">
-            Know what to ask for, <span className="text-gold">wherever you land.</span>
+            Can you bring <span className="text-gold">your medicine?</span>
           </h1>
           <p className="text-navy-foreground/75 mt-4 max-w-xl text-[0.95rem] leading-relaxed text-pretty">
-            Every medicine has one international generic name and a different brand almost everywhere you go. Find the
-            name a local pharmacist will recognize.
+            Check each medicine against the rules of every country on your trip: how much you can bring and what to
+            carry. Then see what to ask for at the pharmacy.
           </p>
           <TripChecker className="mt-6" />
 
@@ -152,14 +155,15 @@ export function FormularyView({ initialQuery = '', initialCountries = [], initia
             vertical
             className="mt-2 hidden rounded-xl border border-white/12 bg-white/5 p-4 backdrop-blur-[1px] lg:block"
             steps={[
-              { title: 'Search a medicine', hint: 'A brand or generic you take, e.g. Zoloft', state: s1 },
-              { title: 'Pick where you’re going', hint: 'One or more destinations', state: s2 },
-              { title: 'Ask for the local name', hint: 'Show it at the pharmacy, or add it to your travel card', state: s3 },
+              { title: 'Add your medicines', hint: 'A brand or generic you take, e.g. Zoloft', state: c1 },
+              { title: 'Add every stop', hint: 'Layovers count too', state: c2 },
+              { title: 'Check your trip', hint: 'See what you can bring, and what to ask for there', state: c3 },
             ]}
           />
           </div>
 
-          <label htmlFor="search" className="text-navy-foreground mt-7 mb-2.5 flex items-center gap-2 text-sm font-semibold">
+          <h2 className="font-heading mt-10 text-xl font-bold">Or look up what to ask for</h2>
+          <label htmlFor="search" className="text-navy-foreground mt-3 mb-2.5 flex items-center gap-2 text-sm font-semibold">
             <StepNumber n={1} state={s1} tone="navy" />
             Search a medicine you take
           </label>
