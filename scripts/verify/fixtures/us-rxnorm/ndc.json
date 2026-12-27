@@ -1,0 +1,20 @@
+{
+  "ibuprofen": { "results": [
+    { "product_ndc": "0001-0001", "brand_name": "Advil", "generic_name": "IBUPROFEN", "product_type": "HUMAN OTC DRUG", "active_ingredients": [{ "name": "IBUPROFEN" }] },
+    { "product_ndc": "0001-0002", "generic_name": "IBUPROFEN", "product_type": "HUMAN PRESCRIPTION DRUG", "active_ingredients": [{ "name": "IBUPROFEN" }] },
+    { "product_ndc": "0001-0003", "brand_name": "Advil PM", "generic_name": "IBUPROFEN AND DIPHENHYDRAMINE", "product_type": "HUMAN OTC DRUG", "active_ingredients": [{ "name": "IBUPROFEN" }, { "name": "DIPHENHYDRAMINE CITRATE" }] },
+    { "product_ndc": "0001-0004", "generic_name": "IBUPROFEN", "product_type": "BULK INGREDIENT", "active_ingredients": [{ "name": "IBUPROFEN" }] },
+    { "product_ndc": "0001-0005", "brand_name": "Pain Kit", "generic_name": "IBUPROFEN, MENTHOL", "product_type": "HUMAN PRESCRIPTION DRUG" }
+  ] },
+  "oxycodone": { "results": [
+    { "product_ndc": "0002-0001", "brand_name": "OxyContin", "generic_name": "OXYCODONE HYDROCHLORIDE", "product_type": "HUMAN PRESCRIPTION DRUG", "dea_schedule": "CII", "active_ingredients": [{ "name": "OXYCODONE HYDROCHLORIDE" }] }
+  ] },
+  "loratadine": { "results": [
+    { "product_ndc": "0003-0001", "brand_name": "Claritin", "generic_name": "LORATADINE", "product_type": "HUMAN OTC DRUG", "active_ingredients": [{ "name": "LORATADINE" }] }
+  ] },
+  "hydrocodone": { "results": [
+    { "product_ndc": "0004-0001", "brand_name": "Hycodan", "generic_name": "HYDROCODONE BITARTRATE AND HOMATROPINE", "product_type": "HUMAN PRESCRIPTION DRUG", "dea_schedule": "CII", "active_ingredients": [{ "name": "HYDROCODONE BITARTRATE" }, { "name": "HOMATROPINE METHYLBROMIDE" }] },
+    { "product_ndc": "0004-0002", "brand_name": "Norco", "generic_name": "HYDROCODONE BITARTRATE AND ACETAMINOPHEN", "product_type": "HUMAN PRESCRIPTION DRUG", "dea_schedule": "CII", "active_ingredients": [{ "name": "HYDROCODONE BITARTRATE" }, { "name": "ACETAMINOPHEN" }] },
+    { "product_ndc": "0004-0003", "generic_name": "HYDROCODONE BITARTRATE", "product_type": "HUMAN PRESCRIPTION DRUG", "active_ingredients": [{ "name": "HYDROCODONE BITARTRATE" }] }
+  ] }
+}

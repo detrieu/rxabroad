@@ -1,10 +1,14 @@
 // United States: RxNorm (brand ↔ ingredient, ATC) plus openFDA's NDC directory (OTC vs prescription, DEA schedule).
 // Both are free and need no key. https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html · https://open.fda.gov/apis/drug/ndc/
 
-import { aggregateStatus, norm, primaryIngredient, statusPool } from './lib.mjs';
+import {
+  aggregateStatus, draftProducts, draftSuggestion, isCombo, norm, primaryIngredient, productStatus, statusPool,
+} from './lib.mjs';
 
 const RX = 'https://rxnav.nlm.nih.gov/REST';
 const NDC = 'https://api.fda.gov/drug/ndc.json';
+const NDC_LIMIT = 100;
+const HUMAN_DRUG = /^HUMAN (OTC|PRESCRIPTION) DRUG$/;
 // Where the FDA's generic name differs from RxNorm's ("insulin aspart, human", "insulin, regular, human").
 const FDA_GENERIC = { 'insulin-aspart': ['insulin aspart'], 'insulin-regular': ['insulin human', 'human insulin'], 'insulin-nph': ['insulin human', 'human insulin'] };
 
@@ -104,20 +108,68 @@ async function findBrand(name, ingredientId) {
   return { name, id: null, url: null, via: null, matched: null, ingredients: [], confirmed: false, note: 'not found in RxNorm' };
 }
 
+/** The openFDA generic-name query for the drug's ingredient. */
+function genericQuery(drug, ingredient) {
+  return `(${(FDA_GENERIC[drug.id] ?? [ingredient.name]).map((n) => `generic_name:"${q(n)}"`).join('+OR+')})`;
+}
+
 /** OTC / prescription / DEA schedule for the matching NDC products. */
 async function ndcProducts(search) {
-  const r = await fda.json(`${NDC}?search=${search}&limit=100`);
+  const r = await fda.json(`${NDC}?search=${search}&limit=${NDC_LIMIT}`);
   return (r?.results ?? []).map((p) => ({
     type: p.product_type, dea: p.dea_schedule ?? null, ingredients: (p.active_ingredients ?? []).length,
+    id: p.product_ndc, name: p.brand_name ?? p.generic_name,
+    // Kits have no active_ingredients list, only the joined generic name.
+    names: p.active_ingredients?.map((i) => i.name)
+      ?? (p.generic_name ?? '').split(/[,/+]|\band\b/i).map((n) => n.trim()).filter(Boolean),
   }));
 }
 
+const ndcClass = (p) => (p.dea ? 'CONTROLLED' : p.type === 'HUMAN OTC DRUG' ? 'OTC' : 'RX');
+
 function ndcStatus(drug, products) {
-  const pool = statusPool(drug, products.filter((p) => /^HUMAN (OTC|PRESCRIPTION) DRUG$/.test(p.type)), (p) => p.ingredients === 1);
-  const each = pool.map((p) => (p.dea ? 'CONTROLLED' : p.type === 'HUMAN OTC DRUG' ? 'OTC' : 'RX'));
+  const pool = statusPool(drug, products.filter((p) => HUMAN_DRUG.test(p.type)), (p) => p.ingredients === 1);
+  const each = pool.map(ndcClass);
   const tally = {};
   for (const s of each) tally[s] = (tally[s] ?? 0) + 1;
   return { status: aggregateStatus(each), tally };
+}
+
+/** A draft of the drug's entry from the registry alone, for scripts/propose.mjs. See the contract in lib.mjs. */
+export async function discover({ drug }) {
+  const ingredient = await findIngredient(drug);
+  if (!ingredient.registered) {
+    return {
+      searched: ingredient.searched, url: 'https://mor.nlm.nih.gov/RxNav/', products: [], registryStatus: null, statusEvidence: null,
+      ...draftSuggestion({ registryStatus: null, classes: [], blank: [`Ingredient "${ingredient.searched}" not found in RxNorm`], info: [] }),
+    };
+  }
+  const listings = await ndcProducts(genericQuery(drug, ingredient));
+  const { products, pool } = draftProducts(drug, listings.filter((p) => HUMAN_DRUG.test(p.type)), {
+    isSingle: (p) => p.ingredients === 1, namesOf: (p) => p.names,
+  });
+  const { status, tally } = ndcStatus(drug, pool);
+  const localName = !isCombo(drug) && norm(ingredient.name) !== norm(primaryIngredient(drug)) ? ingredient.name : null;
+  return {
+    searched: ingredient.searched,
+    url: ingredient.url,
+    ...(localName ? { localName } : {}),
+    products: products.map((p) => ({
+      name: p.name, id: p.id, url: ingredient.url, legalClass: p.dea ? `${p.type}, DEA ${p.dea}` : p.type, status: productStatus(ndcClass(p)),
+    })),
+    registryStatus: status,
+    statusEvidence: pool.length ? { source: 'openFDA NDC directory', scope: 'ingredient', products: tally } : null,
+    ...draftSuggestion({
+      registryStatus: status,
+      classes: pool.map(ndcClass),
+      blank: [
+        !products.length && `No products with this ingredient found in ${registry.name}`,
+        products.length && !pool.length && 'Only combination products found: they don\'t set the status of the single medicine',
+        status === 'OTC' && 'openFDA has no behind-the-counter class, so OTC could also mean pharmacy only: no status suggested',
+      ],
+      info: [listings.length >= NDC_LIMIT && `openFDA returned its limit of ${NDC_LIMIT} listings, so this is a sample`],
+    }),
+  };
 }
 
 export async function verify({ drug, parsed }) {
@@ -140,7 +192,7 @@ export async function verify({ drug, parsed }) {
   // Legal class from openFDA, scoped to the confirmed brands (or to the ingredient when there is no brand).
   let products = [];
   let scope = null;
-  const generic = ingredient.registered ? `(${(FDA_GENERIC[drug.id] ?? [ingredient.name]).map((n) => `generic_name:"${q(n)}"`).join('+OR+')})` : null;
+  const generic = ingredient.registered ? genericQuery(drug, ingredient) : null;
   if (generic) {
     for (const b of brands.filter((x) => x.confirmed)) {
       const brand = nameVariants(b.name).at(-1);

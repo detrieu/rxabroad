@@ -2,7 +2,9 @@
 // One XML file (~10,300 products), republished daily. Free, no key.
 // https://www.hpra.ie/img/uploaded/swedocuments/latestHMlist.xml
 
-import { aggregateStatus, brandMatches, hasIngredient, leadingNames, statusPool, unxml } from './lib.mjs';
+import {
+  aggregateStatus, brandMatches, draftProducts, draftSuggestion, hasIngredient, ingredientKeys, leadingNames, productStatus, statusPool, unxml,
+} from './lib.mjs';
 
 const XML = 'https://www.hpra.ie/img/uploaded/swedocuments/latestHMlist.xml';
 
@@ -47,11 +49,64 @@ export async function open({ createClient }) {
 const isSingle = (p) => p.substances.length === 1;
 const summarise = (p) => ({ licence: p.licence, product: p.name, marketed: p.marketed, legal: legalClass(p) });
 
-export async function verify({ drug, parsed, keys: baseKeys }) {
+/**
+ * Every authorised product with the drug's ingredient, and the names it was matched on. Matched on the ATC
+ * code or the ingredient name: some products (macrogol with salts, combinations) are filed under another
+ * code but still contain the ingredient.
+ */
+function productsWith(drug, baseKeys) {
   const keys = [...baseKeys, ...(ALIASES[drug.id] ?? [])];
-  // Match on the ATC code or the ingredient name: some products (macrogol with salts, combinations) are filed
-  // under another code but still contain the ingredient.
-  const withIngredient = products.filter((p) => p.atcs.some((a) => a.startsWith(drug.atc)) || hasIngredient(p.substances.join(' '), keys));
+  // A blank ATC code would match every product.
+  const found = products.filter((p) => (drug.atc && p.atcs.some((a) => a.startsWith(drug.atc))) || hasIngredient(p.substances.join(' '), keys));
+  return { keys, found };
+}
+
+/** The registry status of a pool of products, and the counts behind it. */
+function pooledStatus(pool) {
+  const tally = {};
+  for (const p of pool) {
+    const key = legalClass(p) ?? 'unknown';
+    tally[key] = (tally[key] ?? 0) + 1;
+  }
+  return {
+    registryStatus: aggregateStatus(pool.map(legalClass)),
+    statusEvidence: pool.length ? { source: 'HPRA dispensing and supply status', products: tally } : null,
+  };
+}
+
+/** A draft of the drug's entry from the registry alone, for scripts/propose.mjs. See the contract in lib.mjs. */
+export async function discover({ drug, keys: baseKeys = ingredientKeys(drug) }) {
+  const { keys, found } = productsWith(drug, baseKeys);
+  const options = { isSingle, namesOf: (p) => p.substances };
+  const authorised = draftProducts(drug, found, options).products;
+  const { products: marketed, pool } = draftProducts(drug, found.filter((p) => p.marketed === 'Marketed'), options);
+  const { registryStatus, statusEvidence } = pooledStatus(statusPool(drug, pool, isSingle));
+  const none = authorised.length
+    ? 'Authorised in Ireland, but no product is marked as marketed'
+    : `No products with this ingredient found in ${registry.name}`;
+  return {
+    searched: keys.join(', '),
+    url: registry.url,
+    products: marketed.map((p) => ({
+      name: p.name, id: p.licence, url: registry.url,
+      legalClass: [p.dispensing, p.supply, p.comment].filter(Boolean).join(', '), status: productStatus(legalClass(p)),
+    })),
+    registryStatus,
+    statusEvidence,
+    ...draftSuggestion({
+      registryStatus,
+      classes: pool.map(legalClass),
+      blank: [
+        !marketed.length && none,
+        marketed.length && !pool.length && 'Only combination products found: they don\'t set the status of the single medicine',
+      ],
+      info: [],
+    }),
+  };
+}
+
+export async function verify({ drug, parsed, keys: baseKeys }) {
+  const { keys, found: withIngredient } = productsWith(drug, baseKeys);
 
   const brands = parsed.names.map((name) => {
     const matched = withIngredient.filter((p) => brandMatches(p.name, name));
@@ -71,12 +126,7 @@ export async function verify({ drug, parsed, keys: baseKeys }) {
   });
 
   const scoped = parsed.kind === 'brand' ? brands.flatMap((b) => b.rows) : withIngredient;
-  const pool = statusPool(drug, scoped, isSingle);
-  const tally = {};
-  for (const p of pool) {
-    const key = legalClass(p) ?? 'unknown';
-    tally[key] = (tally[key] ?? 0) + 1;
-  }
+  const { registryStatus, statusEvidence } = pooledStatus(statusPool(drug, scoped, isSingle));
   const first = withIngredient.find((p) => p.marketed === 'Marketed') ?? withIngredient[0];
 
   return {
@@ -85,8 +135,8 @@ export async function verify({ drug, parsed, keys: baseKeys }) {
       registeredProducts: withIngredient.length, searched: keys.join(', '),
     },
     brands: brands.map(({ rows: matched, ...b }) => ({ ...b, products: matched.slice(0, 6).map(summarise) })),
-    registryStatus: aggregateStatus(pool.map(legalClass)),
-    statusEvidence: pool.length ? { source: 'HPRA dispensing and supply status', products: tally } : null,
+    registryStatus,
+    statusEvidence,
     flags: [],
   };
 }

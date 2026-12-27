@@ -16,14 +16,14 @@
 //                 In a blank or entry-rules sheet, a filled source_url protects it too.
 //
 // Three modes:
-//   registry      the country has a registry adapter with discover() (ES and IT so far). This calls the registry,
+//   registry      the country has a registry adapter with discover() (US, CA, GB, IE, AU, ES and IT so far). This calls the registry,
 //                 so only a person runs it, never an agent.
 //   entry-rules   the country is `kind: 'entry-rules'` in src/data/countries.ts. It makes no outside call, so an
 //                 agent may run it. Default scope is a missing or UNCONFIRMED entry (low confidence doesn't count).
 //                 Rows have no registry columns, and `brand` is prefilled as "Not known", which shows as "Local brand
 //                 not checked yet". That prefilled value is not a mark. The pharmacist fills `status` from the
 //                 national law, plus `source_url` (the law or official page) and `reviewed`.
-//   blank         `--blank` on any full country, including ES and IT. It makes no outside call, so an agent may run
+//   blank         `--blank` on any full country, including those with discover(). It makes no outside call, so an agent may run
 //                 it. Rows have no registry columns and an empty `brand`. The pharmacist fills `brand`, `status`,
 //                 `source_url` and `reviewed`. Use it with --new to draft the hidden medicines for a country.
 //                 In an entry-rules country --blank changes nothing.
@@ -40,7 +40,8 @@
 //   candidate_brands        names the registry lists most for this ingredient, for context
 //   registry_status         the legal class the registry shows
 //   suggested_status        starts as registry_status; used when `status` is left blank on an approve. Blank when the
-//                           registry's class can't rule out a controlled medicine (Italy), so `status` must be filled in
+//                           registry can't settle the status (a possible controlled medicine, no behind-the-counter
+//                           class, no products), so `status` must be filled in
 //   local_name              the ingredient's name in the country's language
 //   source_url              the registry page to cite as the entry's source
 //   discovered              the date this sheet was drafted
@@ -85,7 +86,7 @@ if (blank && country && !entryRules) {
   }
   adapter = await loadAdapter(code);
   if (!hasDiscover(adapter)) {
-    console.error(`${code}: the ${adapter.registry.name} adapter has no discover() yet, so there is nothing to propose. Only ES and IT have one. Pass --blank to draft an empty sheet instead.`);
+    console.error(`${code}: the ${adapter.registry.name} adapter has no discover() yet, so there is nothing to propose. Only US, CA, GB, IE, AU, ES and IT have one. Pass --blank to draft an empty sheet instead.`);
     process.exit(2);
   }
 }

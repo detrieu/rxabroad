@@ -1,0 +1,19 @@
+{
+  "substances": {
+    "ibuprofen": "100", "oxycodone": "200", "hydrocodone": "300", "paracetamol": "400", "salbutamol": "500",
+    "loratadine": "600", "cannabidiol": "700", "codeine": "800", "mystery": "900", "poison": "950", "sodium chloride": "960"
+  },
+  "products": {
+    "100": [{ "code": "1001", "display": "Nurofen 200 mg tablet" }, { "code": "1002", "display": "Brufen 400 mg tablet" }],
+    "200": [{ "code": "2001", "display": "OxyContin 10 mg tablet" }],
+    "300": [{ "code": "3001", "display": "Hydro 5 mg tablet" }, { "code": "3002", "display": "Hydro Para tablet" }],
+    "400": [{ "code": "3002", "display": "Hydro Para tablet" }, { "code": "4001", "display": "Panadol 500 mg tablet" }],
+    "500": [{ "code": "5001", "display": "Ventolin inhaler" }],
+    "600": [{ "code": "6001", "display": "Claratyne 10 mg tablet" }],
+    "700": [],
+    "800": [{ "code": "8001", "display": "Codeine 30 mg tablet" }],
+    "900": [{ "code": "9001", "display": "Mystery tablet" }],
+    "950": [{ "code": "9501", "display": "Poison tablet" }],
+    "960": [{ "code": "9601", "display": "Gastrolyte sachet" }]
+  }
+}

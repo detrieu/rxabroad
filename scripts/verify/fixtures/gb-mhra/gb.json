@@ -1,0 +1,33 @@
+{
+  "mhra": {
+    "ibuprofen": { "value": [
+      { "product_name": "NUROFEN 200MG TABLETS, NUROFEN MIGRAINE", "substance_name": ["IBUPROFEN"], "pl_number": ["PL000630001"] },
+      { "product_name": "BRUFEN 400MG TABLETS", "substance_name": ["IBUPROFEN"], "pl_number": ["PL000630002"] },
+      { "product_name": "NUROFEN PLUS TABLETS", "substance_name": ["IBUPROFEN", "CODEINE PHOSPHATE"], "pl_number": ["PL000630003"] }
+    ] },
+    "\"Nurofen\"": { "value": [
+      { "product_name": "NUROFEN 200MG TABLETS, NUROFEN MIGRAINE", "substance_name": ["IBUPROFEN"], "pl_number": ["PL000630001"] }
+    ] },
+    "oxycodone": { "value": [{ "product_name": "OXYCONTIN 10MG TABLETS", "substance_name": ["OXYCODONE HYDROCHLORIDE"], "pl_number": ["PL000000001"] }] },
+    "codeine": { "value": [{ "product_name": "CODEINE LINCTUS", "substance_name": ["CODEINE PHOSPHATE"], "pl_number": ["PL000000002"] }] },
+    "hydrocodone": { "value": [
+      { "product_name": "HYDRO ALONE", "substance_name": ["HYDROCODONE"], "pl_number": ["PL000000003"] },
+      { "product_name": "HYDRO PARA", "substance_name": ["HYDROCODONE", "PARACETAMOL"], "pl_number": ["PL000000004"] }
+    ] },
+    "nothing": {},
+    "hyoscine hydrobromide": { "value": [{ "product_name": "KWELLS TABLETS", "substance_name": ["HYOSCINE HYDROBROMIDE"], "pl_number": ["PL000000005"] }] }
+  },
+  "dmd": {
+    "releaseDate": "2026-01-01",
+    "products": [
+      { "name": "Nurofen 200mg tablets", "ingredients": ["Ibuprofen"], "legal": ["GSL"], "schedule": null },
+      { "name": "Brufen 400mg tablets", "ingredients": ["Ibuprofen"], "legal": ["POM"], "schedule": null },
+      { "name": "Nurofen Plus tablets", "ingredients": ["Ibuprofen", "Codeine phosphate"], "legal": ["P"], "schedule": "Schedule 5 (CD Inv)" },
+      { "name": "OxyContin 10mg tablets", "ingredients": ["Oxycodone hydrochloride"], "legal": ["POM"], "schedule": "Schedule 2 (CD)" },
+      { "name": "Codeine linctus", "ingredients": ["Codeine phosphate"], "legal": ["P"], "schedule": "Schedule 5 (CD Inv)" },
+      { "name": "Hydro alone", "ingredients": ["Hydrocodone"], "legal": ["P"], "schedule": null },
+      { "name": "Hydro para", "ingredients": ["Hydrocodone", "Paracetamol"], "legal": ["POM"], "schedule": null },
+      { "name": "Loratadine combo", "ingredients": ["Loratadine", "Pseudoephedrine"], "legal": ["P"], "schedule": null }
+    ]
+  }
+}
