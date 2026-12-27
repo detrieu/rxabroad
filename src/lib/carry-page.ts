@@ -7,6 +7,14 @@ import { dayLimitText } from '@/lib/trip-check';
 
 export const MAX_DESCRIPTION = 160;
 
+/** Shown where there is no carry answer: not sold there, status unknown, or no official rule for medicines like it. */
+export const NO_RULE_TEXT = 'We have no official rule for bringing this in. Ask the country’s embassy before you travel.';
+
+/** The line for a medicine with no carry answer, else null, so a missing rule never looks like permission. */
+export function noRuleText(carry: CarryRuleResult): string | null {
+  return hasCarryAnswer(carry) ? null : NO_RULE_TEXT;
+}
+
 /** The one name to put in a title: the first brand, or the local generic name. */
 export function askName(entry: CountryEntry) {
   if (!hasName(entry)) return null;

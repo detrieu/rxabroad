@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { PlaneIcon, Trash2Icon } from 'lucide-react';
 import { bannerNote, entryFor, hasName, isInProgress, type Country, type CountryEntry, type Drug } from '@/data';
 import { CAUTION_TEXT, carryRuleFor } from '@/data/carry-rules';
+import { noRuleText } from '@/lib/carry-page';
 import { carryVerdict } from '@/lib/carry-verdict';
 import { evidenceFor } from '@/lib/evidence';
 import { formatDate } from '@/lib/dates';
@@ -129,6 +130,7 @@ function CarryRow({ drug, country, onRemove, trip }: { drug: Drug; country: Coun
   const entry = entryFor(drug, country.code);
   const { rule, caution, kind } = carryRuleFor(drug, country.code, entry);
   const verdict = carryVerdict({ rule, caution, kind });
+  const noRule = noRuleText({ rule, caution, kind });
   const badge = verdict && <VerdictBadge verdict={verdict} className="mt-2 block w-fit" />;
   return (
     <li className="travel-card__row border-t px-5 py-4 first:border-t-0">
@@ -178,6 +180,7 @@ function CarryRow({ drug, country, onRemove, trip }: { drug: Drug; country: Coun
           <CautionBox caution="DEFAULT" className="mt-2 py-2 text-[0.8rem] leading-snug">{rule.text}</CautionBox>
         </>
       )}
+      {noRule && <CautionBox caution="DEFAULT" className="mt-2 py-2 text-[0.8rem] leading-snug">{noRule}</CautionBox>}
       {carryRowLines({ rule, caution, kind }, trip).map((line) => (
         <p key={line.kind} className="mt-2 text-[0.8rem] font-semibold leading-snug">
           {line.text}
