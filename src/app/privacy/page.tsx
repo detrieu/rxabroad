@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/privacy' },
 };
 
-const UPDATED = '2026-12-09';
+const UPDATED = '2026-12-27';
 
 const LINK = 'text-primary underline underline-offset-4';
 const Email = () => <a href={`mailto:${CONTACT_EMAIL}`} className={LINK}>{CONTACT_EMAIL}</a>;
