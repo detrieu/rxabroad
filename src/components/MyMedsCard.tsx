@@ -18,6 +18,7 @@ import { TravelPass } from './TravelPass';
 import { TripDatesFields } from './TripDatesFields';
 import { TripsPanel } from './TripsPanel';
 import { SaveExportGuide } from './SaveExportGuide';
+import { CopyTripLink, SharedTripNotice } from './SharedTrip';
 
 function matchesFilter(drug: Drug, q: string) {
   if (!q) return true;
@@ -39,6 +40,7 @@ export function MyMedsCard() {
 
   return (
     <>
+    <SharedTripNotice hasCard={meds.length > 0 || dests.length > 0} />
     <SaveExportGuide hasCard={legs.length > 0 && savedDrugs.length > 0} cardCount={legs.length} />
     <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-6 lg:grid-cols-[20rem_minmax(0,1fr)] print:block">
       {/* Saved trips + builder */}
@@ -186,7 +188,8 @@ export function MyMedsCard() {
           ))
         )}
 
-        <div className="no-print -mt-3 flex justify-end">
+        <div className="no-print -mt-3 flex flex-wrap items-start justify-end gap-x-2 gap-y-1">
+          {meds.length > 0 && <CopyTripLink trip={{ meds, dests, layovers: dests.filter((c) => layovers.has(c)), dates: trip }} />}
           <PrintButton label={legs.length > 1 ? `Print ${legs.length} cards / Save as PDF` : 'Print card / Save as PDF'} />
         </div>
       </div>

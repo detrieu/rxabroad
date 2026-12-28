@@ -90,6 +90,29 @@ export function useActiveTripId(): [string | null, (id: string | null) => void] 
 }
 
 /**
+ * Replaces everything on the card with a shared trip. The open saved trip is closed first: autosave writes the card into
+ * whichever trip is open, so it must not see the new medicines while the old trip is still active.
+ */
+export function useReplaceCard() {
+  const [, setActiveId] = useActiveTripId();
+  const [, setMeds] = useStoredString(MEDS_KEY);
+  const [, setDests] = useStoredString(DEST_KEY);
+  const [, setDates] = useStoredString(TRIP_DATES_KEY);
+  const [, setLayovers] = useStoredString(LAYOVERS_KEY);
+  return useCallback(
+    (t: { meds: string[]; dests: CountryCode[]; layovers: CountryCode[]; dates: TripDates }) => {
+      setActiveId(null);
+      // Stops go in before layovers, because flags for stops not on the trip are removed.
+      setDests(t.dests.join(',') || null);
+      setLayovers(t.layovers.join(',') || null);
+      setDates(serializeTripDates(t.dates));
+      setMeds(t.meds.join(',') || null);
+    },
+    [setActiveId, setMeds, setDests, setDates, setLayovers],
+  );
+}
+
+/**
  * Opening a saved trip copies its medicines into this browser. Once no one is signed in, that copy is removed, so the
  * next person on a shared computer doesn't see it. A list made without an account (no open trip) is left alone, and
  * nothing is cleared offline, where Clerk can't say who is signed in and the card must keep working.
