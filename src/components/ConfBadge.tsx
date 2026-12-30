@@ -2,8 +2,8 @@
 
 import { BadgeCheckIcon, UserRoundCheckIcon } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
-import type { Confidence, CountryEntry, Verification } from '@/data';
-import { REVIEWED, TIPS, evidenceFor, whatWasChecked } from '@/lib/evidence';
+import type { Confidence, Verification } from '@/data';
+import { REVIEWED, TIPS, whatWasChecked } from '@/lib/evidence';
 import { formatDate } from '@/lib/dates';
 
 
@@ -31,7 +31,7 @@ export function ConfBadge({ confidence }: { confidence: Confidence }) {
 }
 
 /** Check mark for an entry that scripts/verify confirmed against the country's official registry. */
-function VerifiedBadge({ verified }: { verified: Verification }) {
+export function VerifiedBadge({ verified }: { verified: Verification }) {
   const date = formatDate(verified.checked);
   return (
     <Popover>
@@ -54,7 +54,7 @@ function VerifiedBadge({ verified }: { verified: Verification }) {
 }
 
 /** Mark for an entry a pharmacist reviewed because no registry record confirms it. */
-function ReviewedBadge({ reviewed }: { reviewed: string }) {
+export function ReviewedBadge({ reviewed }: { reviewed: string }) {
   return (
     <Popover>
       <PopoverTrigger asChild>
@@ -68,12 +68,4 @@ function ReviewedBadge({ reviewed }: { reviewed: string }) {
       </PopoverContent>
     </Popover>
   );
-}
-
-/** The marker after an entry's "Ask for" name: the registry check mark, else the pharmacist review, else the confidence hint. */
-export function EntryBadges({ entry }: { entry: CountryEntry }) {
-  const evidence = evidenceFor(entry);
-  if (evidence.kind === 'verified') return <VerifiedBadge verified={evidence.verified} />;
-  if (evidence.kind === 'reviewed') return <ReviewedBadge reviewed={evidence.reviewed} />;
-  return <ConfBadge confidence={evidence.confidence} />;
 }

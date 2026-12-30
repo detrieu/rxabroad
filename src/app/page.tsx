@@ -7,7 +7,7 @@ export default function Home() {
   return (
     <main>
       <JsonLd data={websiteJsonLd()} />
-      {/* The fallback is the full, unfiltered list, so the prerendered HTML is complete;
+      {/* The fallback is the unfiltered list, so the prerendered HTML names and links every essential medicine;
           the URL-aware version takes over on the client. */}
       <Suspense fallback={<FormularyView />}>
         <Formulary />

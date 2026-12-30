@@ -3,13 +3,21 @@
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
-import type { Country, Drug } from '@/data';
+import type { CountryCode } from '@/data';
 import { REPORT_MAX_LENGTH, REPORT_MIN_LENGTH } from '@/lib/feedback';
 
 type State = { kind: 'idle' } | { kind: 'sending' } | { kind: 'sent' } | { kind: 'error'; message: string };
 
-/** A small link under an entry that opens a form to report something wrong with it. Anonymous. */
-export function ReportProblem({ drug, country }: { drug: Drug; country: Country }) {
+/**
+ * A small link under an entry that opens a form to report something wrong with it. Anonymous. It takes names and ids, not
+ * the whole medicine: a server page sends every prop to the browser, once per entry.
+ */
+export function ReportProblem({ drugId, generic, country, countryName }: {
+  drugId: string;
+  generic: string;
+  country: CountryCode;
+  countryName: string;
+}) {
   const [message, setMessage] = useState('');
   const [state, setState] = useState<State>({ kind: 'idle' });
 
@@ -21,7 +29,7 @@ export function ReportProblem({ drug, country }: { drug: Drug; country: Country 
       const res = await fetch('/api/feedback', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ drugId: drug.id, country: country.code, message, website }),
+        body: JSON.stringify({ drugId, country, message, website }),
       });
       if (res.ok) {
         setState({ kind: 'sent' });
@@ -49,11 +57,11 @@ export function ReportProblem({ drug, country }: { drug: Drug; country: Country 
           <p>Thanks. We read every report and fix the entry if it’s wrong.</p>
         ) : (
           <form onSubmit={send} className="grid gap-2">
-            <label htmlFor={`report-${drug.id}-${country.code}`} className="font-heading font-semibold">
-              {drug.generic} in {country.name}
+            <label htmlFor={`report-${drugId}-${country}`} className="font-heading font-semibold">
+              {generic} in {countryName}
             </label>
             <textarea
-              id={`report-${drug.id}-${country.code}`}
+              id={`report-${drugId}-${country}`}
               value={message}
               onChange={(e) => setMessage(e.target.value)}
               rows={4}
